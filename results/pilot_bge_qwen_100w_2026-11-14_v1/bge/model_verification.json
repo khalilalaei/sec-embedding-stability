@@ -1,0 +1,66 @@
+{
+  "model": {
+    "key": "bge",
+    "model_id": "BAAI/bge-base-en-v1.5",
+    "prefix": "",
+    "max_length": 512,
+    "role": "Independent English encoder comparator",
+    "revision": "a5beb1e3e68b9ab74eb54cfd186867f64f240e1a",
+    "training_cutoff": "unknown; independently review training and fine-tuning documentation"
+  },
+  "at": "2026-11-14T16:53:37.254252+00:00",
+  "status": "verified",
+  "files": [
+    {
+      "path": "1_Pooling/config.json",
+      "expected": "da5bfd57e34ca45582e4bdbaa3e6deb9efffa08d",
+      "action": "downloaded_separately"
+    },
+    {
+      "path": "config.json",
+      "expected": "09a8200d8a549a3b9dba53b67156ca26810cc720",
+      "action": "downloaded_separately"
+    },
+    {
+      "path": "config_sentence_transformers.json",
+      "expected": "dcb0c0d97d09b930d13600b1a773ddb27e441aab",
+      "action": "downloaded_separately"
+    },
+    {
+      "path": "model.safetensors",
+      "expected": "c7c1988aae201f80cf91a5dbbd5866409503b89dcaba877ca6dba7dd0a5167d7",
+      "action": "downloaded_separately"
+    },
+    {
+      "path": "modules.json",
+      "expected": "952a9b81c0bfd99800fabf352f69c7ccd46c5e43",
+      "action": "downloaded_separately"
+    },
+    {
+      "path": "sentence_bert_config.json",
+      "expected": "ea85692bff64b0d1917833c31ddbca8ab10f5455",
+      "action": "downloaded_separately"
+    },
+    {
+      "path": "special_tokens_map.json",
+      "expected": "a8b3208c2884c4efb86e49300fdd3dc877220cdf",
+      "action": "verified_original_copy"
+    },
+    {
+      "path": "tokenizer.json",
+      "expected": "688882a79f44442ddc1f60d70334a7ff5df0fb47",
+      "action": "verified_original_copy"
+    },
+    {
+      "path": "tokenizer_config.json",
+      "expected": "37fca74771bc76a8e01178ce3a6055a0995f8093",
+      "action": "verified_original_copy"
+    },
+    {
+      "path": "vocab.txt",
+      "expected": "fb140275c155a9c7c5a3b3e0e77a9e839594a938",
+      "action": "verified_original_copy"
+    }
+  ],
+  "preparation_seconds": 123.29164289999972
+}
