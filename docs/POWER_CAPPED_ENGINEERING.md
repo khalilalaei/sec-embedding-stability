@@ -14,3 +14,7 @@ User-directed configuration, November 14, 2026. This supersedes the batch grid i
 Commands use explicit `.venv-gpu/Scripts/python.exe`. Verify/create the separate model copy with `scripts/repair_checkpoint_model_cache.py`, then run `scripts/checkpoint_gpu_power_capped.py --output runs/<new-version>`. Resume only the identical runner/contract with `--resume` and the same output path. Preserve failed attempts in separate output directories.
 
 No corpus admission decisions or financial evaluation are performed by either utility.
+
+## Authorized one-document continuation
+
+The subsequent user instruction authorizes exactly one complete existing pilot document. Run `scripts/complete_pilot_document_power_capped.py --output runs/<new-version>` with the explicit GPU environment. It validates and copies the prior 16 E5/192 batches, encodes only the remaining chunks of the first original pilot section, and saves the normalized equal-mean document vector. All earlier restrictions and prior artifacts remain in force. Use the identical command plus `--resume` for that output; a complete resume validates all vectors and aggregation and skips model loading/inference. Stop after this document. Measurement receipt: `reports/pilot_document_100w_2026-11-14.md`.
