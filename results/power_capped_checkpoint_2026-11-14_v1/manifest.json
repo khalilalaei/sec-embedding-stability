@@ -1,0 +1,167 @@
+{
+  "contract": {
+    "model": {
+      "key": "e5",
+      "model_id": "intfloat/e5-base-v2",
+      "prefix": "query: ",
+      "max_length": 512,
+      "role": "Primary encoder; symmetric semantic similarity convention",
+      "revision": "f52bf8ec8c7124536f0efb74aca902b2995e5bcd",
+      "training_cutoff": "unknown; independently review training and fine-tuning documentation"
+    },
+    "budget": 192,
+    "batch_size": 1,
+    "cpu_threads": 2,
+    "dtype": "float32",
+    "chunk_count": 16,
+    "document_id": "0001193125-26-323660",
+    "chunk_cache_key": "9a24da70b0172acd58e55275372da9d51765fe150431f7d14c033f945aa3afdd",
+    "scope": "partial-document engineering only; power-capped throughput; no admission or financial evaluation",
+    "script_sha256": "a9074c8f0432d03e8360108471eb800632e105f4f814de6d06f1144d5ccbe618",
+    "model_verification_sha256": "1343584724945329b34b60e9b9df7fc891e2b94cc3cc6ddf368d6b4d046be9b4"
+  },
+  "batches": [
+    {
+      "index": 0,
+      "file": "batch_0000.npy",
+      "sha256": "3cd61ecaf0bda23e72f1d29d7c83a5ece889c7d2500875cf5ee20ced687b2a98",
+      "inference_seconds": 0.011712799999941126,
+      "tokens": 165,
+      "chunks_per_second": 85.37668192106298
+    },
+    {
+      "index": 1,
+      "file": "batch_0001.npy",
+      "sha256": "69e41d4b88802bda0a69f2bf0fd2fbf5e3558c284b3553737d460d0f272fdc18",
+      "inference_seconds": 0.012061000000016975,
+      "tokens": 177,
+      "chunks_per_second": 82.91186468772014
+    },
+    {
+      "index": 2,
+      "file": "batch_0002.npy",
+      "sha256": "99460fca49c955a3ecf721714bc562f2391da2a97276f499d534d8c6af0bcc72",
+      "inference_seconds": 0.011867700000038894,
+      "tokens": 177,
+      "chunks_per_second": 84.26232547138221
+    },
+    {
+      "index": 3,
+      "file": "batch_0003.npy",
+      "sha256": "6a394822eeb1681166c4feb2f4f586ea8f2d3be21d2ae8d5d849a67c4f03ccb9",
+      "inference_seconds": 0.01207010000007358,
+      "tokens": 174,
+      "chunks_per_second": 82.84935501726613
+    },
+    {
+      "index": 4,
+      "file": "batch_0004.npy",
+      "sha256": "a82d7a21e5a7b526c20e62a61842c24c97c33c7d676acbe25fa3368dec5633d7",
+      "inference_seconds": 0.011805199999912475,
+      "tokens": 174,
+      "chunks_per_second": 84.70843357227443
+    },
+    {
+      "index": 5,
+      "file": "batch_0005.npy",
+      "sha256": "394e7036741afff33a2a32e7af28d7138c83be2caeae0eb2e1e6ac9fa5d6248e",
+      "inference_seconds": 0.011857799999916097,
+      "tokens": 179,
+      "chunks_per_second": 84.33267553906086
+    },
+    {
+      "index": 6,
+      "file": "batch_0006.npy",
+      "sha256": "417a6cd5276ef9394100629404674643f7375d43a52534d6eaddb42edfbeb3ad",
+      "inference_seconds": 0.01192300000002433,
+      "tokens": 181,
+      "chunks_per_second": 83.87150884827302
+    },
+    {
+      "index": 7,
+      "file": "batch_0007.npy",
+      "sha256": "d10ab45a231cb26052db115ee3d927a170b51a633a1673ad77a48569eedbf0d1",
+      "inference_seconds": 0.011721899999997731,
+      "tokens": 181,
+      "chunks_per_second": 85.31040189731985
+    },
+    {
+      "index": 8,
+      "file": "batch_0008.npy",
+      "sha256": "1635a7900c892b6df43371893d91684edec5e787e9dcc8949ff15f4f77cde1bf",
+      "inference_seconds": 0.011850200000026234,
+      "tokens": 175,
+      "chunks_per_second": 84.38676140468398
+    },
+    {
+      "index": 9,
+      "file": "batch_0009.npy",
+      "sha256": "2828fc67d1f2e6cec01a5b498ba21974696f272888b10e9a2a3fe1658e0c6b4b",
+      "inference_seconds": 0.014787500000011278,
+      "tokens": 182,
+      "chunks_per_second": 67.62468300924682
+    },
+    {
+      "index": 10,
+      "file": "batch_0010.npy",
+      "sha256": "7a81c9edd1b10235560000d1d379b5ebe73a6b00aee2865130beeb3b741146ec",
+      "inference_seconds": 0.011992799999916315,
+      "tokens": 179,
+      "chunks_per_second": 83.38336335192598
+    },
+    {
+      "index": 11,
+      "file": "batch_0011.npy",
+      "sha256": "68dfdca7390cb88d500de8b8304bb1544f939d957f8df4461f865195f294231b",
+      "inference_seconds": 0.01197429999990618,
+      "tokens": 178,
+      "chunks_per_second": 83.51218860458107
+    },
+    {
+      "index": 12,
+      "file": "batch_0012.npy",
+      "sha256": "06bbadd176fbcf2756e9ad7863ff5adc598ad28f4df8062d48a761e69b6c3aa1",
+      "inference_seconds": 0.011970499999961248,
+      "tokens": 178,
+      "chunks_per_second": 83.53869930272229
+    },
+    {
+      "index": 13,
+      "file": "batch_0013.npy",
+      "sha256": "4ffb487391f88dbf23a29650ae39ecf9b3b7240cc49e80208dcae4e5ffdedf6e",
+      "inference_seconds": 0.011949299999969298,
+      "tokens": 178,
+      "chunks_per_second": 83.68691053053897
+    },
+    {
+      "index": 14,
+      "file": "batch_0014.npy",
+      "sha256": "cc49eec231da13377618f2e07a2d4c4364e8af65bef76b0ae997a53bf4aa79de",
+      "inference_seconds": 0.012179099999912069,
+      "tokens": 176,
+      "chunks_per_second": 82.10787332456584
+    },
+    {
+      "index": 15,
+      "file": "batch_0015.npy",
+      "sha256": "4d86140aad74ea9d87d009e716a4b9176f9e8d5788a06a6e698cf34a02ba6428",
+      "inference_seconds": 0.011989900000003217,
+      "tokens": 179,
+      "chunks_per_second": 83.40353130549309
+    }
+  ],
+  "status": "engineering_checkpoint_complete",
+  "started_at": "2026-11-14T15:52:48.083119+00:00",
+  "model_load_seconds": 0.5698333999999932,
+  "warmup_seconds": 0.31807000000003427,
+  "completed_at": "2026-11-14T15:52:51.332041+00:00",
+  "checkpoint_loop_seconds": 2.2192717000000357,
+  "peak_allocated_bytes": 453744128,
+  "peak_reserved_bytes": 499122176,
+  "torch": "2.14.1+cu130",
+  "cuda": "13.0",
+  "device": "NVIDIA GeForce RTX 3070",
+  "power_capped_chunks_per_second": 82.59637577443551,
+  "inference_seconds": 0.19371309999962705,
+  "original_outputs_unchanged": true
+}
