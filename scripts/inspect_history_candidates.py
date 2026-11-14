@@ -40,7 +40,7 @@ def main():
                        rejected_candidates=mapping['rejected_candidates'],
                        text_start=text[:1000], text_end=text[-1000:])
             groups[row['ticker']].append(row)
-            if key == '0000070858/0000070858-17-000013':
+            if any(x['text'] == '16 Bank of America 2016' for x in mapping['retained_lines']):
                 exceptions.append({**row, 'reason': 'AI-observed retained footer: 16 Bank of America 2016; inspect cleanup in a new extraction version'})
         rows.append(row)
     samples = []
