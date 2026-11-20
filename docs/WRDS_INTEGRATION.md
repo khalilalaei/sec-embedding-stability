@@ -156,3 +156,37 @@ was performed while authentication remained pending.
 Only code, tests and documentation enter Git. All catalogs, licensed observations,
 mapping outputs, source snapshots, partial results and authentication artifacts
 stay local under ignored paths; `.pgpass` and `pgpass.conf` are additionally ignored.
+
+## Completed v2 collection and reproducible continuation
+
+The authenticated November 19 continuation is documented in
+[the retrieval report](../reports/wrds_retrieval_2026-11-19.md). Quarterly CIZ
+retrieval succeeded; the newer monthly product denied effective access. Final
+coverage is September 30, 2026, with 11 resolved issuers and XOM excluded pending
+entity continuity review. The v2 session closed cleanly, and its raw outputs and
+all failures remain untouched.
+
+`queue_wrds_initial_panel.py` verifies observed columns, queues explicit source
+tables, and retains all candidate raw fields. The executed quarterly command was:
+
+```powershell
+.\.venv\Scripts\python.exe scripts/queue_wrds_initial_panel.py --session data/market/wrds_2026-11-19_v2 --stock-schema crsp_q_stock --prefix 130_ --skip 010_company 020_comp_security 030_ccm 090_factors
+```
+
+This command is a receipt, not a resume command: its request names already exist.
+New collections need new output directories and inspected entitlements. Preserve
+failed attempts; separately entitled annual/quarterly products can be checked
+without attempting to evade a denied monthly entitlement.
+
+`validate_wrds_retrieval.py` consumes explicit local analyst decisions and validates
+exact CIK, primary CCM links, CUSIPs, dated common-equity history and source hashes.
+It adds source/XNYS calendar checks and output hashes. The executed final command:
+
+```powershell
+.\.venv\Scripts\python.exe scripts/validate_wrds_retrieval.py --session data/market/wrds_2026-11-19_v2 --decisions data/market/wrds_2026-11-19_v2/analyst_mapping_decisions.json --output data/market/wrds_validation_2026-11-19_v2
+```
+
+That output also already exists. The identity decisions are explicitly AI-assisted
+integration review; passing them does not approve historical text or a financial
+experiment. Integration QA is complete within observed source coverage; October 1
+through November 2 and XOM continuity remain unresolved.
