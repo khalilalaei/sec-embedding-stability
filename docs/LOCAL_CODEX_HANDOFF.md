@@ -1,5 +1,7 @@
 # Local Codex handoff - start here
 
+**Current direction, November 22, 2026:** returns primary, volatility secondary, covariance a secondary extension. December 5 is a progress milestone; research continues next quarter. Read the current amendment in THREE_WEEK_SPRINT.md and RETURN_EXPERIMENT_PROPOSAL.md before the historical instructions below. Saved CRSP endpoint is September 30, 2026; offline work requires no login. Pending candidates remain excluded. Older deadline/task priorities below are superseded history.
+
 User: Khalil Alaei. Independent UCLA SEC embedding stability project. User deadline: December 5, 2026. User wants local terminal execution and batch progress with minimal command relay. The project is GitHub-backed at https://github.com/khalilalaei/sec-embedding-stability . Preserve original work; do not import another student's repository or results.
 
 ## First local session

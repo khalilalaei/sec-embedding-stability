@@ -1,6 +1,6 @@
 # SEC embedding stability research
 
-Independent project owned by Khalil Alaei. Read docs/LOCAL_CODEX_HANDOFF.md and docs/THREE_WEEK_SPRINT.md before changing the research workflow. Current primary deadline: December 5, 2026; aim for a scoped empirical research draft, not guaranteed publication or positive performance.
+Independent project owned by Khalil Alaei. Read docs/LOCAL_CODEX_HANDOFF.md and docs/THREE_WEEK_SPRINT.md before changing the research workflow. Faculty direction updated November 22, 2026: returns primary, volatility secondary, covariance a secondary extension; robustness across models/processing remains central. December 5 is a progress milestone; research continues next quarter. No guaranteed publication or positive performance.
 
 ## Work autonomously within the requested task
 

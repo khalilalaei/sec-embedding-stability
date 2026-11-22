@@ -1,5 +1,11 @@
 # Proposed financial study protocol for faculty review
 
+**November 22, 2026 amendment:** the active proposal is [Return experiment proposal](RETURN_EXPERIMENT_PROPOSAL.md). Returns replace correlation/covariance as the primary financial outcome; volatility is secondary and covariance is a secondary extension. Robustness remains central. December 5 is a progress milestone, with research continuing next quarter. This is a proposed design, not approval to compare outcomes or admit pending text.
+
+The previous protocol is preserved verbatim in [superseded history](history/FINANCIAL_STUDY_PROTOCOL_superseded_2026-11-22.md). The text below is superseded historical rationale, including its co-primary risk tasks, deadline and multiplicity families; use the linked current proposal for all new work.
+
+## Superseded November 14 proposal
+
 Draft dated November 14, 2026. Owner: Khalil Alaei. **Proposed, not preregistered, approved, implemented, or completed.** This document authorizes no financial execution and changes no corpus admission decisions. The proposed choices below must be reviewed, converted into a versioned configuration, tested and committed before inspecting any new outcome or loss. Amendments must state what evidence was already seen. A December 5 draft can report feasibility and limitations if these gates are not met; it need not claim predictive success.
 
 ## Questions and interpretation

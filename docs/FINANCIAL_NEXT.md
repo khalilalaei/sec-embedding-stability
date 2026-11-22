@@ -1,3 +1,10 @@
+# Current next action - November 22, 2026
+
+Use [the return proposal](RETURN_EXPERIMENT_PROPOSAL.md), [coverage verification report](../reports/financial_readiness_2026-11-22.md) and [next human review batch](../reports/human_review_batch_2026-11-22.md). Exact next research action: human review the two JNJ referral/exhibit candidates first, recording boundary/cleanup, exhibit comparability and availability decisions with reviewer/role/date; do not admit from an unchecked worksheet. Then review the remaining batch and freeze the return configuration/expanded frame before any outcome comparison. No WRDS login is needed for this work. Endpoint September 30, 2026. Returns primary; volatility secondary; covariance extension; December 5 progress milestone, next-quarter continuation.
+
+The original contents below are superseded history, also preserved in [an exact archive](history/FINANCIAL_NEXT_superseded_2026-11-22.md).
+
+
 # Financial phase — roadmap
 
 The first stability pilot is complete. Numerical financial foundations and schemas are now implemented; see [financial pilot protocol draft](FINANCIAL_PILOT_PROTOCOL.md). The Yahoo market audit and first retrospective mechanical covariance/risk snapshot have run; see [results and scope](../reports/risk_snapshot_2026-11-14.md). The first [three-window subsequent-risk loss diagnostic](../reports/risk_accuracy_2026-11-14.md) has also run under explicit retrospective timing assumptions. Permanent historical links, prospective testing and portfolio optimization remain unrun. The remaining sections are broader design proposals; the first draft preserves baseline marginal variances when adding text.

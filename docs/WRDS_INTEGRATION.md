@@ -1,3 +1,8 @@
+# Current offline continuation - November 22, 2026
+
+Saved quarterly CIZ data are verified through **September 30, 2026**. November 2 was the request cutoff, not actual source coverage. Do not splice Yahoo observations into CRSP or require another login for saved-data verification, coverage manifests, review or design. See [offline receipt and coverage](../reports/financial_readiness_2026-11-22.md), [XOM evidence](../reports/xom_identity_2026-11-22.md) and [return proposal](RETURN_EXPERIMENT_PROPOSAL.md). Earlier login/extension instructions below are conditional future retrieval steps, not current blockers to offline work. XOM remains excluded pending explicit dated successor/text policy approval.
+
+
 # WRDS integration runbook
 
 Scope: the existing 12 selected companies, January 1, 2014 through November 2,
