@@ -1,0 +1,618 @@
+{
+  "selection": "Five pending non-exhibit entries with fewest removal lines; queue order breaks ties. Evidence presentation only.",
+  "entries": [
+    {
+      "ticker": "CVX",
+      "accession": "0000093410-15-000010",
+      "filing_date": "2015-02-20",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/93410/000009341015000010/cvx-123114x10kdoc.htm",
+      "candidate_path": "data\\history\\corpus_v2\\text\\0000093410\\0000093410-15-000010\\item1a.txt",
+      "candidate_sha256": "1c0519ad2a52c71865e80e778720d961d0f3d6699dac768c026aa6334e185584",
+      "source_map_path": "data\\history\\corpus_v2\\maps\\0000093410\\0000093410-15-000010\\source_map.json",
+      "source_map_sha256": "4724dcdfcada907422431a7820d57230ea9d77b28ebafb1743dce73c674808ef",
+      "source_sha256": "faade0b5e98b39a2aadad90ffa74cb6d307220dd904eebfec9dd23198ab0222e",
+      "boundary": {
+        "start_line": 1216,
+        "heading_end_line": 1216,
+        "end_line": 1234,
+        "candidate_characters": 12002
+      },
+      "previous_item_heading": [
+        173,
+        "Item 1. Business"
+      ],
+      "preceding_context": [
+        "ber of the Subsea Well Response Project (SWRP). SWRP’s objective is to further develop the industry’s capability to contain and shut in subsea well control incidents in different regions of the world.",
+        "a discussion of environmental remediation provisions and year-end reserves. Refer also to Item 1A. Risk Factors on pages 22 through 24 for a discussion of greenhouse gas regulation and climate change."
+      ],
+      "beginning": "Item 1A. Risk Factors\n\nChevron is a global energy company with a diversified business portfolio, a strong balance sheet, and a history of generating sufficient cash to pay dividends and fund capital and exploratory expenditures. Nevertheless, some inherent risks could materially impact the company’s results of operations or financial condition.\n\nChevron is exposed to the effects of changing commodity prices: Chevron is primarily in a commodities ",
+      "ending": "t obligations for pension and other postretirement benefit plans; estimates of crude oil and natural gas recoverable reserves; accruals for estimated liabilities, including litigation reserves; and impairments to property, plant and equipment. Changes in estimates or assumptions or the information underlying the assumptions, such as changes in the company’s business plans, general market conditions or changes in commodity prices, could affect reported amounts of assets, liabilities or expenses.\n",
+      "following_context": [
+        "Item 1B. Unresolved Staff Comments",
+        "None.",
+        "Item 2. Properties"
+      ],
+      "cleanup_counts": {
+        "standalone_page_number": 2
+      },
+      "removals": [
+        {
+          "line_index": 1223,
+          "text": "22",
+          "visible_start": 112575,
+          "visible_end": 112577,
+          "reason": "standalone_page_number",
+          "before_line": 1222,
+          "before_tail": "frequency or severity of such events, any of which could have a material adverse effect on the company's results of operations or financial condition.",
+          "after_line": 1224,
+          "after_head": "The company’s operations have inherent risks and hazards that require significant and continuous oversight: Chevron’s results depend on its ability to"
+        },
+        {
+          "line_index": 1231,
+          "text": "23",
+          "visible_start": 119099,
+          "visible_end": 119101,
+          "reason": "standalone_page_number",
+          "before_line": 1230,
+          "before_tail": " company’s products, as well as actions taken by the company’s competitors in response to such laws and regulations, are beyond the company’s control.",
+          "after_line": 1232,
+          "after_head": "The effect of regulation on the company’s financial performance will depend on a number of factors including, among others, the sectors covered, the g"
+        }
+      ],
+      "rejected_candidates": [],
+      "hidden_exclusions": {
+        "nonvisible_tag:script": 1
+      },
+      "decision": "pending",
+      "exact_decision_requested": "Approve/reject body Item 1A start and end before Item 1B; separately approve/reject only listed cleanup removals. State review scope; no full-section audit, availability approval or admission inferred."
+    },
+    {
+      "ticker": "TGT",
+      "accession": "0000027419-15-000012",
+      "filing_date": "2015-03-13",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/27419/000002741915000012/tgt-20150131x10k.htm",
+      "candidate_path": "data\\history\\corpus_v2\\text\\0000027419\\0000027419-15-000012\\item1a.txt",
+      "candidate_sha256": "afd20416baf3577d943fe533c11016da94534a8868f1e61bfc3c99fefb7c824a",
+      "source_map_path": "data\\history\\corpus_v2\\maps\\0000027419\\0000027419-15-000012\\source_map.json",
+      "source_map_sha256": "e1e4c97e469d327f9110e3188273547ae10fcf2ed9c9cbaa8305b91531e4bd88",
+      "source_sha256": "69fc57ec52593b99c49d5908c3bfce3d0dbc0197fbab17bfe5da6993162f2b23",
+      "boundary": {
+        "start_line": 197,
+        "heading_end_line": 197,
+        "end_line": 255,
+        "candidate_characters": 30674
+      },
+      "previous_item_heading": [
+        125,
+        "Item 1. Business"
+      ],
+      "preceding_context": [
+        "e, Corporate Responsibility Report and the position descriptions for our Board of Directors and Board committees are also available free of charge in print upon request or at www.Target.com/Investors.",
+        "4"
+      ],
+      "beginning": "Item 1A. Risk Factors\n\nOur business is subject to many risks. Set forth below are the most significant risks that we face. For the convenience of the reader, the risks are listed in the categories where those risks primarily apply, but they may also apply to other categories.\n\nCompetitive and Reputational Risks\n\nOur continued success is substantially dependent on positive perceptions of Target which, if eroded, could adversely affect our business",
+      "ending": "Our reserves relating to these matters may not be adequate to cover our ultimate liability, and amounts beyond our reserves could have a material adverse effect on our financial condition and results of operations. In addition, we may suffer other losses for which we have not established reserves, although we believe that possibility is not probable. If we are unable to effectively and efficiently execute the wind-down of our Canadian operations, we may incur additional costs and cash outflows.\n",
+      "following_context": [
+        "Item 1B. Unresolved Staff Comments",
+        "Not applicable.",
+        "10"
+      ],
+      "cleanup_counts": {
+        "standalone_page_number": 5
+      },
+      "removals": [
+        {
+          "line_index": 206,
+          "text": "5",
+          "visible_start": 19144,
+          "visible_end": 19145,
+          "reason": "standalone_page_number",
+          "before_line": 205,
+          "before_tail": "could hurt our ability to differentiate ourselves from other retailers and, as a result, have an adverse effect on sales, gross margins, and expenses.",
+          "after_line": 207,
+          "after_head": "If we are unable to successfully develop and maintain a relevant and reliable omnichannel experience for our guests, our sales, results of operations "
+        },
+        {
+          "line_index": 214,
+          "text": "6",
+          "visible_start": 24320,
+          "visible_end": 24321,
+          "reason": "standalone_page_number",
+          "before_line": 213,
+          "before_tail": "y above or below our needs could result in the loss of our competitive position and adversely impact our financial condition or results of operations.",
+          "after_line": 215,
+          "after_head": "A significant disruption in our computer systems and our inability to adequately maintain and update those systems could adversely affect our operatio"
+        },
+        {
+          "line_index": 224,
+          "text": "7",
+          "visible_start": 29702,
+          "visible_end": 29703,
+          "reason": "standalone_page_number",
+          "before_line": 223,
+          "before_tail": "our network and collect and use guest information, and put us at a competitive disadvantage with other retailers. Furthermore, three of the four major",
+          "after_line": 225,
+          "after_head": "payment card networks, which between them represent a substantial majority of the payment cards potentially impacted by the Data Breach, have made wri"
+        },
+        {
+          "line_index": 235,
+          "text": "8",
+          "visible_start": 34972,
+          "visible_end": 34973,
+          "reason": "standalone_page_number",
+          "before_line": 234,
+          "before_tail": "onfidence could negatively affect our business in many ways, including slowing sales growth or reduction in overall sales, and reducing gross margins.",
+          "after_line": 236,
+          "after_head": "These same considerations impact the success of our credit card program. Even though we no longer own a consumer credit card receivables portfolio, we"
+        },
+        {
+          "line_index": 246,
+          "text": "9",
+          "visible_start": 40403,
+          "visible_end": 40404,
+          "reason": "standalone_page_number",
+          "before_line": 245,
+          "before_tail": "rgaining agreements are negotiated or imposed, minimum wage requirements, and health care mandates. In addition, changes in the regulatory environment",
+          "after_line": 247,
+          "after_head": "affecting Medicare reimbursements, privacy and information security, product safety, payment methods and related fees, responsible sourcing, supply ch"
+        }
+      ],
+      "rejected_candidates": [
+        {
+          "start_line": 55,
+          "heading_end_line": 56,
+          "end_line": 58,
+          "candidate_characters": 23,
+          "reason": "short_span_likely_table_of_contents"
+        }
+      ],
+      "hidden_exclusions": {
+        "nonvisible_tag:script": 1
+      },
+      "decision": "pending",
+      "exact_decision_requested": "Approve/reject body Item 1A start and end before Item 1B; separately approve/reject only listed cleanup removals. State review scope; no full-section audit, availability approval or admission inferred."
+    },
+    {
+      "ticker": "DE",
+      "accession": "0001047469-15-009300",
+      "filing_date": "2015-12-18",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/315189/000104746915009300/a2226814z10-k.htm",
+      "candidate_path": "data\\history\\corpus_v2\\text\\0000315189\\0001047469-15-009300\\item1a.txt",
+      "candidate_sha256": "ab3e0acf36be2c9a81ca4be2aea9002b0330158c32ed73e5dee8cb84b6b9a626",
+      "source_map_path": "data\\history\\corpus_v2\\maps\\0000315189\\0001047469-15-009300\\source_map.json",
+      "source_map_sha256": "83416f7a906c51b8164e404351f5dd81a14ecd97182ef0905bd87e2af63af603",
+      "source_sha256": "eb8d7228ea00554b13e51b2e5c2e7abbca46fb6de2e9e64b211f7107ae5bbea4",
+      "boundary": {
+        "start_line": 261,
+        "heading_end_line": 261,
+        "end_line": 315,
+        "candidate_characters": 33008
+      },
+      "previous_item_heading": [
+        116,
+        "ITEM 1. BUSINESS."
+      ],
+      "preceding_context": [
+        "2012",
+        "2009 – 2012 President, Agriculture & Turf Division-Europe, CIS, Northern Africa, Middle East, Latin America, and Global Harvesting, Crop Care, Hay & Forage Products"
+      ],
+      "beginning": "ITEM 1A. RISK FACTORS.\n\nThe following risks are considered the most significant to John Deere’s business based upon current knowledge, information and assumptions. This discussion of risk factors should be considered closely in conjunction with Management’s Discussion and Analysis beginning on page 21, including the risks and uncertainties described in the Safe Harbor Statement on pages 23 through 24, and the Notes to Consolidated Financial State",
+      "ending": "stomers, the inability to use high-precision augmented GPS signals or other RF signals could result in lower crop yields and higher equipment maintenance, seed, fertilizer, fuel and wage costs. For construction customers, disrupting GPS or RF applications could result in higher fuel and equipment maintenance costs, as well as lower construction design and project management efficiencies. These cost increases could significantly reduce customers’ profitability and demand for John Deere products.\n",
+      "following_context": [
+        "ITEM 1B. UNRESOLVED STAFF COMMENTS.",
+        "None.",
+        "ITEM 2. PROPERTIES."
+      ],
+      "cleanup_counts": {
+        "standalone_page_number": 6
+      },
+      "removals": [
+        {
+          "line_index": 263,
+          "text": "10",
+          "visible_start": 50900,
+          "visible_end": 50902,
+          "reason": "standalone_page_number",
+          "before_line": 262,
+          "before_tail": "se. The risks described in this Annual Report on Form 10-K and the “Safe Harbor Statement” in this report are not the only risks faced by the Company.",
+          "after_line": 264,
+          "after_head": "International, national and regional trade laws, regulations and policies (particularly those related to or restricting global trade) and government f"
+        },
+        {
+          "line_index": 272,
+          "text": "11",
+          "visible_start": 57305,
+          "visible_end": 57307,
+          "reason": "standalone_page_number",
+          "before_line": 271,
+          "before_tail": "ting and seeking to expand business in a number of different regions and countries exposes John Deere to multiple and potentially conflicting cultural",
+          "after_line": 273,
+          "after_head": "practices, business practices and legal and regulatory requirements that are subject to change, including those related to tariffs and trade barriers,"
+        },
+        {
+          "line_index": 281,
+          "text": "12",
+          "visible_start": 62973,
+          "visible_end": 62975,
+          "reason": "standalone_page_number",
+          "before_line": 280,
+          "before_tail": " to access liquidity at acceptable financing costs, if at all, the availability of supplies and materials and on the demand for John Deere’s products.",
+          "after_line": 282,
+          "after_head": "The Company’s consolidated financial results are reported in U.S. dollars while certain assets and other reported items are denominated in the currenc"
+        },
+        {
+          "line_index": 293,
+          "text": "13",
+          "visible_start": 69274,
+          "visible_end": 69276,
+          "reason": "standalone_page_number",
+          "before_line": 292,
+          "before_tail": " prevent farmers from planting new crops and may cause growing crops to die or result in lower yields. Excessive rain or flooding can prevent planting",
+          "after_line": 294,
+          "after_head": "from occurring at optimal times, and may cause crop loss through increased disease or mold growth. Temperatures outside normal ranges can also cause c"
+        },
+        {
+          "line_index": 303,
+          "text": "14",
+          "visible_start": 75297,
+          "visible_end": 75299,
+          "reason": "standalone_page_number",
+          "before_line": 302,
+          "before_tail": "hn Deere has developed and is executing comprehensive plans to meet these requirements and does not currently foresee significant obstacles that would",
+          "after_line": 304,
+          "after_head": "prevent timely compliance, these plans are subject to many variables that could delay or otherwise affect John Deere’s ability to manufacture and dist"
+        },
+        {
+          "line_index": 312,
+          "text": "15",
+          "visible_start": 81170,
+          "visible_end": 81172,
+          "reason": "standalone_page_number",
+          "before_line": 311,
+          "before_tail": "ificantly increase the Company’s payment obligations under the plans and adversely affect its business, results of operations and financial condition.",
+          "after_line": 313,
+          "after_head": "The reallocation of radio frequency (RF) spectrums could disrupt or degrade the reliability of John Deere’s high precision augmented Global Positionin"
+        }
+      ],
+      "rejected_candidates": [
+        {
+          "start_line": 55,
+          "heading_end_line": 56,
+          "end_line": 58,
+          "candidate_characters": 25,
+          "reason": "short_span_likely_table_of_contents"
+        }
+      ],
+      "hidden_exclusions": {
+        "nonvisible_tag:script": 1
+      },
+      "decision": "pending",
+      "exact_decision_requested": "Approve/reject body Item 1A start and end before Item 1B; separately approve/reject only listed cleanup removals. State review scope; no full-section audit, availability approval or admission inferred."
+    },
+    {
+      "ticker": "WMT",
+      "accession": "0000104169-15-000011",
+      "filing_date": "2015-04-01",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/104169/000010416915000011/wmtform10-kx13115.htm",
+      "candidate_path": "data\\history\\corpus_v2\\text\\0000104169\\0000104169-15-000011\\item1a.txt",
+      "candidate_sha256": "b9b0ddfba3aa48b503d0582242432fa7e2820a70a053c1fa7a633fc1cbd04894",
+      "source_map_path": "data\\history\\corpus_v2\\maps\\0000104169\\0000104169-15-000011\\source_map.json",
+      "source_map_sha256": "5cb9b136d5337e0e22536fe8a31db06476136ccab22a673f6a246b3133fbf609",
+      "source_sha256": "4675bea9730ee4015ccde62b2286fce0897868aad02b93808338fb08ca0ef140",
+      "boundary": {
+        "start_line": 1066,
+        "heading_end_line": 1067,
+        "end_line": 1129,
+        "candidate_characters": 43927
+      },
+      "previous_item_heading": [
+        252,
+        "ITEM 1."
+      ],
+      "preceding_context": [
+        "ns page of our website at www.stock.walmart.com under the Corporate Governance section. Any such description will be located on our website for a period of 12 months following the amendment or waiver.",
+        "19"
+      ],
+      "beginning": "ITEM 1A.\n\nRISK FACTORS\n\nThe risks described below could materially and adversely affect our business, results of operations, financial condition and liquidity. Our business operations could also be affected by additional factors that apply to all companies operating in the U.S. and globally.\n\nGlobal and Domestic Economic Risks and Consumer Demand Risks\n\nGeneral or macro-economic factors, both domestically and internationally, may materially adver",
+      "ending": " it is probable that we will incur a loss from these matters, given the on-going nature and complexity of the review, inquiries and investigations, we cannot reasonably estimate any loss or range of loss that may arise from these matters. Although we do not presently believe that these matters will have a material adverse affect on our business, given the inherent uncertainties in such situations, we can provide no assurance that these matters will not be material to our business in the future.\n",
+      "following_context": [
+        "ITEM 1B.",
+        "UNRESOLVED STAFF COMMENTS",
+        "None."
+      ],
+      "cleanup_counts": {
+        "standalone_page_number": 6
+      },
+      "removals": [
+        {
+          "line_index": 1077,
+          "text": "20",
+          "visible_start": 74091,
+          "visible_end": 74094,
+          "reason": "standalone_page_number",
+          "before_line": 1076,
+          "before_tail": "d financial statements reflecting significant adverse period-over-period changes in our financial performance. Such unfavorable currency exchange rate",
+          "after_line": 1078,
+          "after_head": "fluctuations will adversely affect the reported performance of our Walmart International operating segment and have a corresponding adverse affect on "
+        },
+        {
+          "line_index": 1088,
+          "text": "21",
+          "visible_start": 80563,
+          "visible_end": 80566,
+          "reason": "standalone_page_number",
+          "before_line": 1087,
+          "before_tail": " associates. If our information systems and our back-up systems are damaged, breached or cease to function properly, we may have to make a significant",
+          "after_line": 1089,
+          "after_head": "investment to repair or replace them, and we may suffer interruptions in our operations in the interim. Any material interruption in both our informat"
+        },
+        {
+          "line_index": 1096,
+          "text": "22",
+          "visible_start": 86527,
+          "visible_end": 86530,
+          "reason": "standalone_page_number",
+          "before_line": 1095,
+          "before_tail": "a wider variety of products and services at competitive prices by such consolidated companies, which could adversely affect our financial performance.",
+          "after_line": 1097,
+          "after_head": "If the technology-based systems that give our customers the ability to shop with us online do not function effectively, our operating results, as well"
+        },
+        {
+          "line_index": 1105,
+          "text": "23",
+          "visible_start": 93033,
+          "visible_end": 93036,
+          "reason": "standalone_page_number",
+          "before_line": 1104,
+          "before_tail": "rattacks and other attempts to access such information and could result in a disruption of our operations, particularly our digital retail operations.",
+          "after_line": 1106,
+          "after_head": "As a retailer who accepts debit and credit cards for payment, we are subject to the Payment Card Industry Data Security Standard (\"PCI DSS\"), issued b"
+        },
+        {
+          "line_index": 1116,
+          "text": "24",
+          "visible_start": 99407,
+          "visible_end": 99410,
+          "reason": "standalone_page_number",
+          "before_line": 1115,
+          "before_tail": "uffered from high rates of inflation and currency devaluations, which, if they occurred again, could adversely affect our financial performance. Other",
+          "after_line": 1117,
+          "after_head": "factors which may impact our Walmart International operations include foreign trade, monetary and fiscal policies both of the U.S. and of other countr"
+        },
+        {
+          "line_index": 1124,
+          "text": "25",
+          "visible_start": 106240,
+          "visible_end": 106243,
+          "reason": "standalone_page_number",
+          "before_line": 1123,
+          "before_tail": "imum of six years under the statute of limitations; and (ii) an increase in the store rate prospectively, to match that paid in the warehouses and the",
+          "after_line": 1125,
+          "after_head": "distribution facilities. On January 30, 2015, the Employment Tribunal held a case management conference in order to set a schedule for addressing juri"
+        }
+      ],
+      "rejected_candidates": [],
+      "hidden_exclusions": {
+        "nonvisible_tag:script": 1
+      },
+      "decision": "pending",
+      "exact_decision_requested": "Approve/reject body Item 1A start and end before Item 1B; separately approve/reject only listed cleanup removals. State review scope; no full-section audit, availability approval or admission inferred."
+    },
+    {
+      "ticker": "BAC",
+      "accession": "0000070858-15-000008",
+      "filing_date": "2015-02-25",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/70858/000007085815000008/bac-12312014x10k.htm",
+      "candidate_path": "data\\history\\corpus_v2\\text\\0000070858\\0000070858-15-000008\\item1a.txt",
+      "candidate_sha256": "f9974399950309c607d3c970c0594a40df193c66e96f7241c75f36dc15c766b6",
+      "source_map_path": "data\\history\\corpus_v2\\maps\\0000070858\\0000070858-15-000008\\source_map.json",
+      "source_map_sha256": "bacb6ae14411373d0a4570f8172867aff35bd11e4bdbbcc489cfb318cfe84657",
+      "source_sha256": "50d2e1d590eff299f8f73f98432ec106261856b5636c4c5831931e7c44fabad2",
+      "boundary": {
+        "start_line": 252,
+        "heading_end_line": 252,
+        "end_line": 429,
+        "candidate_characters": 93943
+      },
+      "previous_item_heading": [
+        191,
+        "Item 1. Business"
+      ],
+      "preceding_context": [
+        "er records and information. These security and privacy policies and procedures for the protection of personal and confidential information are in effect across all businesses and geographic locations.",
+        "5 Bank of America 2014"
+      ],
+      "beginning": "Item 1A. Risk Factors\n\nIn the course of conducting our business operations, we are exposed to a variety of risks, some of which are inherent in the financial services industry and others of which are more specific to our own businesses. The discussion below addresses the most significant factors, of which we are currently aware, that could affect our businesses, results of operations and financial condition. Additional factors that could affect o",
+      "ending": "loss” model. The FASB has not yet established a proposed effective date but a final standard is expected to be issued in the second half of 2015. The final standard may materially reduce retained earnings in the period of adoption.\n\nFor more information on some of our critical accounting policies and standards and recent accounting changes, see Complex Accounting Estimates in the MD&A on page 109 and Note 1 – Summary of Significant Accounting Principles to the Consolidated Financial Statements.\n",
+      "following_context": [
+        "Item 1B. Unresolved Staff Comments",
+        "None",
+        "Bank of America 2014 18"
+      ],
+      "cleanup_counts": {
+        "company_page_footer": 12
+      },
+      "removals": [
+        {
+          "line_index": 269,
+          "text": "Bank of America 2014 6",
+          "visible_start": 42754,
+          "visible_end": 42776,
+          "reason": "company_page_footer",
+          "before_line": 268,
+          "before_tail": " a result of a determination to no longer incorporate an uplift for U.S. government support. There can be no assurance that downgrades will not occur.",
+          "after_line": 270,
+          "after_head": "A reduction in certain of our credit ratings could negatively affect our liquidity, access to credit markets, the related cost of funds, our businesse"
+        },
+        {
+          "line_index": 282,
+          "text": "7 Bank of America 2014",
+          "visible_start": 49644,
+          "visible_end": 49667,
+          "reason": "company_page_footer",
+          "before_line": 281,
+          "before_tail": "uidity requirements, as well as restrictions on their ability to use funds deposited with them in bank or brokerage accounts to fund their businesses.",
+          "after_line": 283,
+          "after_head": "Additional restrictions on related party transactions, increased capital and liquidity requirements and additional limitations on the use of funds on "
+        },
+        {
+          "line_index": 298,
+          "text": "Bank of America 2014 8",
+          "visible_start": 57034,
+          "visible_end": 57056,
+          "reason": "company_page_footer",
+          "before_line": 297,
+          "before_tail": " and other trading agreements provide that upon the occurrence of certain specified events, such as a change in our credit ratings, we may be required",
+          "after_line": 299,
+          "after_head": "to provide additional collateral or to provide other remedies, or our counterparties may have the right to terminate or otherwise diminish our rights "
+        },
+        {
+          "line_index": 313,
+          "text": "9 Bank of America 2014",
+          "visible_start": 64295,
+          "visible_end": 64318,
+          "reason": "company_page_footer",
+          "before_line": 312,
+          "before_tail": "dy’s revised its outlook on the U.S. government to stable from negative and affirmed its Aaa long-term sovereign credit rating on the U.S. government.",
+          "after_line": 314,
+          "after_head": "The ratings and perceived creditworthiness of instruments issued, insured or guaranteed by institutions, agencies or instrumentalities directly linked"
+        },
+        {
+          "line_index": 327,
+          "text": "Bank of America 2014 10",
+          "visible_start": 71830,
+          "visible_end": 71853,
+          "reason": "company_page_footer",
+          "before_line": 326,
+          "before_tail": "n asset values can reduce the value of our clients’ portfolios or fund assets, which in turn can result in lower fees earned for managing such assets.",
+          "after_line": 328,
+          "after_head": "For more information about fair value measurements, see Note 20 – Fair Value Measurements to the Consolidated Financial Statements. For more informati"
+        },
+        {
+          "line_index": 339,
+          "text": "11 Bank of America 2014",
+          "visible_start": 79104,
+          "visible_end": 79128,
+          "reason": "company_page_footer",
+          "before_line": 338,
+          "before_tail": " the BNY Mellon Settlement, see Note 7 – Representations and Warranties Obligations and Corporate Guarantees to the Consolidated Financial Statements.",
+          "after_line": 340,
+          "after_head": "Failure to satisfy our obligations as servicer for residential mortgage securitizations, along with other losses we could incur in our capacity as ser"
+        },
+        {
+          "line_index": 352,
+          "text": "Bank of America 2014 12",
+          "visible_start": 86573,
+          "visible_end": 86596,
+          "reason": "company_page_footer",
+          "before_line": 351,
+          "before_tail": "d amended. It is possible that increases in regulatory capital requirements, changes in how regulatory capital is calculated or increases to liquidity",
+          "after_line": 353,
+          "after_head": "requirements could cause us to increase our capital levels by issuing additional common stock, thus diluting our existing shareholders, or by taking o"
+        },
+        {
+          "line_index": 365,
+          "text": "13 Bank of America 2014",
+          "visible_start": 94351,
+          "visible_end": 94375,
+          "reason": "company_page_footer",
+          "before_line": 364,
+          "before_tail": "s or operations of the Corporation, and we could be required to take certain actions that could impose operating costs and could potentially result in",
+          "after_line": 366,
+          "after_head": "the divestiture or restructuring of certain businesses and subsidiaries. In August 2014, the Federal Reserve and the FDIC completed their reviews of t"
+        },
+        {
+          "line_index": 377,
+          "text": "Bank of America 2014 14",
+          "visible_start": 101791,
+          "visible_end": 101814,
+          "reason": "company_page_footer",
+          "before_line": 376,
+          "before_tail": "year. Absent an extension, active financing income earned by certain non-U.S. subsidiaries will generally be subject to a tax provision that considers",
+          "after_line": 378,
+          "after_head": "incremental U.S. income tax. The impact of the expiration of these provisions would depend upon the amount, composition and geographic mix of our futu"
+        },
+        {
+          "line_index": 393,
+          "text": "15 Bank of America 2014",
+          "visible_start": 109350,
+          "visible_end": 109374,
+          "reason": "company_page_footer",
+          "before_line": 392,
+          "before_tail": "and is expected to continue to be, intense. Our competitors include non-U.S. based institutions and institutions subject to different compensation and",
+          "after_line": 394,
+          "after_head": "hiring regulations than those imposed on U.S. institutions and financial institutions. The difficulty we face in competing for key personnel is exacer"
+        },
+        {
+          "line_index": 407,
+          "text": "Bank of America 2014 16",
+          "visible_start": 116713,
+          "visible_end": 116736,
+          "reason": "company_page_footer",
+          "before_line": 406,
+          "before_tail": "al risk exposures could adversely impact our results of operations, cash flows, liquidity and financial condition, as well as cause reputational harm.",
+          "after_line": 408,
+          "after_head": "A cyber attack, information or security breach, or a technology failure of ours or of a third party could adversely affect our ability to conduct our "
+        },
+        {
+          "line_index": 414,
+          "text": "17 Bank of America 2014",
+          "visible_start": 124299,
+          "visible_end": 124323,
+          "reason": "company_page_footer",
+          "before_line": 413,
+          "before_tail": "osts. In addition, any of the matters described above could adversely impact our results of operations, cash flows, liquidity and financial condition.",
+          "after_line": 415,
+          "after_head": "Risk of Being an International Business"
+        }
+      ],
+      "rejected_candidates": [
+        {
+          "start_line": 127,
+          "heading_end_line": 128,
+          "end_line": 130,
+          "candidate_characters": 24,
+          "reason": "short_span_likely_table_of_contents"
+        }
+      ],
+      "hidden_exclusions": {
+        "nonvisible_tag:script": 1
+      },
+      "decision": "pending",
+      "exact_decision_requested": "Approve/reject body Item 1A start and end before Item 1B; separately approve/reject only listed cleanup removals. State review scope; no full-section audit, availability approval or admission inferred."
+    }
+  ],
+  "jpm_timing": {
+    "header_record": {
+      "document_id": "0000019617-15-000272",
+      "ticker": "JPM",
+      "cik": "0000019617",
+      "form": "10-K",
+      "filing_date": "2015-02-24",
+      "report_date": "2014-12-31",
+      "accepted_at_api": "2015-02-24T21:04:18.000Z",
+      "acceptance_clock_unzoned": "20150224160418",
+      "source_header_block_count": 2,
+      "header_field_formats": [
+        "colon_fields",
+        "tag_fields"
+      ],
+      "header_copies_consistent": true,
+      "source_url": "https://www.sec.gov/Archives/edgar/data/19617/000001961715000272/0000019617-15-000272-index-headers.html",
+      "review_status": "header_identity_fields_matched_not_availability_approved",
+      "timing_status": "raw_header_clock_preserved_pending_timezone_and_public_availability_review",
+      "header_path": "headers/0000019617/0000019617-15-000272.html",
+      "header_sha256": "4964492a14120e3dd469ec330db828117292193a72217e1024fc5a553032582c"
+    },
+    "header_sha256": "4964492a14120e3dd469ec330db828117292193a72217e1024fc5a553032582c",
+    "api_as_New_York": "2015-02-24T16:04:18-05:00",
+    "interpretation": "Conditional America/New_York interpretation; header itself has no timezone label. Offset agreement does not verify first-public availability.",
+    "proposed_eligibility_close": "2015-02-25",
+    "next_daily_label_session": "2015-02-26",
+    "first_calendar_month_end_formation": "2015-02-27",
+    "first_calendar_month_end_label_session": "2015-03-02",
+    "first_proposed_training_formation": "2016-01-29",
+    "first_proposed_training_label_session": "2016-02-01",
+    "caveat": "All dates conditional on approved original public availability, admission, eligible latest filing, dated mappings and full data/design gates. 2015 formation is outside proposed 2016-start training sample. No returns or losses calculated."
+  }
+}
