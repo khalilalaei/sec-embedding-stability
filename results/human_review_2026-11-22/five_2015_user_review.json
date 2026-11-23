@@ -1,0 +1,61 @@
+{
+    "reviewer":  "Khalil Alaei",
+    "reviewer_role":  "Project owner / author; not independent review",
+    "reviewed_on":  "2026-11-22",
+    "date_basis":  "Session date; exact review time not supplied",
+    "statement":  "I reviewed the five presented filings—Chevron, Target, Deere, Walmart, and Bank of America, all 2015—against the supplied source/evidence packet and found no issues.",
+    "scope":  "Review against supplied source/evidence packet; no issues reported. No word-by-word audit or additional checks inferred. This is not a separately itemized assertion that every check in the packet was performed.",
+    "sample_evidence_scope":  "source_evidence_packet",
+    "decision":  "no_issues_reported",
+    "availability_decision":  "unchanged_pending",
+    "financial_admission":  "unchanged_not_admitted",
+    "evidence_packet_path":  "results/human_review_2026-11-22/next_five_evidence.json",
+    "evidence_packet_sha256":  "a82a303a8571ade860ba5f549822b41b39c3d0508aac76715c6817736fd4af73",
+    "entries":  [
+                    {
+                        "ticker":  "CVX",
+                        "accession":  "0000093410-15-000010",
+                        "candidate_path":  "data\\history\\corpus_v2\\text\\0000093410\\0000093410-15-000010\\item1a.txt",
+                        "candidate_sha256":  "1c0519ad2a52c71865e80e778720d961d0f3d6699dac768c026aa6334e185584",
+                        "source_map_path":  "data\\history\\corpus_v2\\maps\\0000093410\\0000093410-15-000010\\source_map.json",
+                        "source_map_sha256":  "4724dcdfcada907422431a7820d57230ea9d77b28ebafb1743dce73c674808ef",
+                        "source_sha256":  "faade0b5e98b39a2aadad90ffa74cb6d307220dd904eebfec9dd23198ab0222e"
+                    },
+                    {
+                        "ticker":  "TGT",
+                        "accession":  "0000027419-15-000012",
+                        "candidate_path":  "data\\history\\corpus_v2\\text\\0000027419\\0000027419-15-000012\\item1a.txt",
+                        "candidate_sha256":  "afd20416baf3577d943fe533c11016da94534a8868f1e61bfc3c99fefb7c824a",
+                        "source_map_path":  "data\\history\\corpus_v2\\maps\\0000027419\\0000027419-15-000012\\source_map.json",
+                        "source_map_sha256":  "e1e4c97e469d327f9110e3188273547ae10fcf2ed9c9cbaa8305b91531e4bd88",
+                        "source_sha256":  "69fc57ec52593b99c49d5908c3bfce3d0dbc0197fbab17bfe5da6993162f2b23"
+                    },
+                    {
+                        "ticker":  "DE",
+                        "accession":  "0001047469-15-009300",
+                        "candidate_path":  "data\\history\\corpus_v2\\text\\0000315189\\0001047469-15-009300\\item1a.txt",
+                        "candidate_sha256":  "ab3e0acf36be2c9a81ca4be2aea9002b0330158c32ed73e5dee8cb84b6b9a626",
+                        "source_map_path":  "data\\history\\corpus_v2\\maps\\0000315189\\0001047469-15-009300\\source_map.json",
+                        "source_map_sha256":  "83416f7a906c51b8164e404351f5dd81a14ecd97182ef0905bd87e2af63af603",
+                        "source_sha256":  "eb8d7228ea00554b13e51b2e5c2e7abbca46fb6de2e9e64b211f7107ae5bbea4"
+                    },
+                    {
+                        "ticker":  "WMT",
+                        "accession":  "0000104169-15-000011",
+                        "candidate_path":  "data\\history\\corpus_v2\\text\\0000104169\\0000104169-15-000011\\item1a.txt",
+                        "candidate_sha256":  "b9b0ddfba3aa48b503d0582242432fa7e2820a70a053c1fa7a633fc1cbd04894",
+                        "source_map_path":  "data\\history\\corpus_v2\\maps\\0000104169\\0000104169-15-000011\\source_map.json",
+                        "source_map_sha256":  "5cb9b136d5337e0e22536fe8a31db06476136ccab22a673f6a246b3133fbf609",
+                        "source_sha256":  "4675bea9730ee4015ccde62b2286fce0897868aad02b93808338fb08ca0ef140"
+                    },
+                    {
+                        "ticker":  "BAC",
+                        "accession":  "0000070858-15-000008",
+                        "candidate_path":  "data\\history\\corpus_v2\\text\\0000070858\\0000070858-15-000008\\item1a.txt",
+                        "candidate_sha256":  "f9974399950309c607d3c970c0594a40df193c66e96f7241c75f36dc15c766b6",
+                        "source_map_path":  "data\\history\\corpus_v2\\maps\\0000070858\\0000070858-15-000008\\source_map.json",
+                        "source_map_sha256":  "bacb6ae14411373d0a4570f8172867aff35bd11e4bdbbcc489cfb318cfe84657",
+                        "source_sha256":  "50d2e1d590eff299f8f73f98432ec106261856b5636c4c5831931e7c44fabad2"
+                    }
+                ]
+}

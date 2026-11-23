@@ -1,4 +1,9 @@
 param([string]$Output = 'data/market/filing_coverage_2026-11-22_v1')
+# Historical blanket-pending worksheet builder, superseded by sampling QA.
+# Preserve existing outputs; use the policy-aware Python preparation route.
+if (Test-Path -LiteralPath (Join-Path $PSScriptRoot '../configs/corpus_qa.sampling_v1.json')) {
+    throw 'Superseded review policy: run python -m secstab.corpus_qa, then python -m secstab.dataset_prepare. See docs/CORPUS_QA_POLICY.md.'
+}
 # Offline coverage only. Never computes targets, predictions or outcome comparisons.
 $ErrorActionPreference = 'Stop'
 Set-StrictMode -Version Latest

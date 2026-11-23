@@ -1,5 +1,7 @@
 # Proposed return experiment - November 22, 2026
 
+**Project-owner QA amendment:** [sampling policy v1](CORPUS_QA_POLICY.md) replaces blanket individual-human text approval. Require all-candidate checks and corpus sample criteria, targeted anomalies, honest labels and class quarantine. Keep JNJ exhibits/XOM excluded. [Acceptance availability](ACCEPTANCE_AVAILABILITY_PROPOSAL.md) is separately proposed, not approved. Historical blanket-pending and JNJ-first next-action wording below describes the prior state; use current versioned QA receipts instead. No faculty endorsement; all other financial/design gates remain. Previous file archived in history/pre_sampling_qa_2026-11-22.
+
 Owner: Khalil Alaei. Faculty-review proposal only: not preregistered, approved, implemented or executed. Supersedes the November 14 risk-first protocol and its multiplicity hierarchy. Returns are primary, volatility secondary, covariance a secondary extension. December 5 is a progress milestone; research continues next quarter. No new outcome comparisons in this task.
 
 The question is whether approved Risk Factors text adds conditional out-of-sample information about subsequent total returns beyond simple past-price information, and whether that conclusion survives model and processing choices. This is a selected-sample retrospective predictive association, not a causal disclosure effect or demonstrated trading alpha.

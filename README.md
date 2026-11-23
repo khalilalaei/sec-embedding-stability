@@ -1,5 +1,7 @@
 # SEC Embedding Stability
 
+Historical study QA now follows [project-owner-authorized sampling policy](docs/CORPUS_QA_POLICY.md): all-candidate automated checks, targeted anomalies, reproducible issuer/year/method sample coverage and distinct human-scoped/automated-only labels. No faculty endorsement. [Acceptance availability](docs/ACCEPTANCE_AVAILABILITY_PROPOSAL.md) remains proposed; JNJ exhibits/XOM remain excluded and no financial comparisons are authorized. Historical blanket individual-review wording is superseded within this policy; original README archived in docs/history/pre_sampling_qa_2026-11-22.
+
 Independent research starter by Khalil Alaei. Built from an empty project: no external team repository, saved embeddings, or previous empirical results are inputs.
 
 **Research question:** How much do SEC-filing company similarities and financial conclusions change across embedding models and processing choices, and does text add value beyond price and industry information?

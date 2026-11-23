@@ -1,0 +1,42 @@
+[
+    {
+        "file":  "AGENTS.pre_sampling.txt",
+        "sha256":  "a8101b5b71ae5bd0305c0bf0ec6bcca08d69ba11be31077af41babb576ecaaad"
+    },
+    {
+        "file":  "build_financial_coverage.pre_sampling.ps1",
+        "sha256":  "e5067bd7c7531877cfb569deac38f96ef0730a4551835aa6a272ecd4a7acad4b"
+    },
+    {
+        "file":  "DATA_REVIEW.md",
+        "sha256":  "7a02b4088e371a066df51ce899a06f2fe70058876508a38e9e556fad8d9ec62c"
+    },
+    {
+        "file":  "FINANCIAL_NEXT.md",
+        "sha256":  "0662013c26d3bad4c33308f61fed02a256af50174650e4de2e3180a9790cfd07"
+    },
+    {
+        "file":  "FINANCIAL_STUDY_PROTOCOL.md",
+        "sha256":  "49cb84da22963bd0b723c61e8f6321364247e104ce2822bd938de224bdd7eac9"
+    },
+    {
+        "file":  "LOCAL_CODEX_HANDOFF.md",
+        "sha256":  "e6794dac93d54a02a61f566889ca38d72af3a7576d49e355f38c174911edcb55"
+    },
+    {
+        "file":  "README.pre_sampling.txt",
+        "sha256":  "5b4ad7668a9404c6cde27a01dfd26cf93f39684845b864c850f4dc85d8c23c04"
+    },
+    {
+        "file":  "RETURN_EXPERIMENT_PROPOSAL.md",
+        "sha256":  "7cdd21cba557cd8884c317a268bd121edf0eda95e300147b3329445ce2dbef89"
+    },
+    {
+        "file":  "REVIEW_TEMPLATE.md",
+        "sha256":  "940c2073791d58f613ce945b95d5ada2c9f68aad8e45bdc93c52829cd560bc79"
+    },
+    {
+        "file":  "THREE_WEEK_SPRINT.md",
+        "sha256":  "2595343ba91cb99ae10abb67e93699deecf20c0e5b9fc42c56ba01787f7ede89"
+    }
+]

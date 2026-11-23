@@ -1,0 +1,19 @@
+{
+  "policy_id": "sampling_qa_v1_2026-11-22",
+  "authority": "Explicit project-owner authorization in conversation; no faculty endorsement asserted",
+  "sample_coverage": ["issuer", "filing_year", "cleanup_reason", "heading_layout", "character_method"],
+  "sample_design": "Marginal coverage, not issuer-by-year cross-product. At least one passing recorded source/evidence review per nonempty in-scope stratum. Existing reviews count only for their recorded scope. Exact minimum additional set cover; then minimize maximum issuer review count including existing reviews; accession ordering resolves remaining ties.",
+  "sample_success": "All required strata covered, targeted exceptions resolved, no unresolved systematic defects, and every included candidate passes all automated checks. Any reported defect triggers class quarantine and versioned repair/recheck; zero observed defects is not proof of correctness.",
+  "excluded_tickers": ["XOM"],
+  "excluded_accessions": ["0000200406-15-000004", "0000200406-16-000071"],
+  "targeted_accessions": ["0000019617-16-000902"],
+  "targeted_reason": "Recovered primary section was originally flagged; JPM 2015 has a recorded targeted review, JPM 2016 does not.",
+  "human_review_records": [
+    "results/human_review_2026-11-22/jpm_2015_boundary_cleanup.json",
+    "results/human_review_2026-11-22/five_2015_user_review.json"
+  ],
+  "required_review_scope_for_new_sample": "Original source/evidence boundary and cleanup inspection, with findings, reviewer role/date, exact candidate/source-map hashes and limitations. For samples selected to cover character conversion, explicitly inspect affected punctuation against source. Not a word-by-word audit or independent audit unless actually performed.",
+  "quarantined_method_classes": [],
+  "availability_rule_status": "proposed_not_approved",
+  "financial_use_authorized": false
+}

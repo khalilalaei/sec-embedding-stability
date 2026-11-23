@@ -1,5 +1,7 @@
 # Proposed financial study protocol for faculty review
 
+**Active review rules:** [sampling QA](CORPUS_QA_POLICY.md), authorized by the project owner, supersedes blanket individual-human text approval below. [Acceptance availability](ACCEPTANCE_AVAILABILITY_PROPOSAL.md) remains proposed and financial identity/design gates remain. No faculty endorsement. Prior file archived in history/pre_sampling_qa_2026-11-22.
+
 **November 22, 2026 amendment:** the active proposal is [Return experiment proposal](RETURN_EXPERIMENT_PROPOSAL.md). Returns replace correlation/covariance as the primary financial outcome; volatility is secondary and covariance is a secondary extension. Robustness remains central. December 5 is a progress milestone, with research continuing next quarter. This is a proposed design, not approval to compare outcomes or admit pending text.
 
 The previous protocol is preserved verbatim in [superseded history](history/FINANCIAL_STUDY_PROTOCOL_superseded_2026-11-22.md). The text below is superseded historical rationale, including its co-primary risk tasks, deadline and multiplicity families; use the linked current proposal for all new work.

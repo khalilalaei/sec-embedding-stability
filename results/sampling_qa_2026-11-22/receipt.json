@@ -1,0 +1,78 @@
+{
+    "scope":  "Offline sampling QA and conditional dataset preparation; no outcomes; no faculty endorsement",
+    "summary":  {
+                    "policy_id":  "sampling_qa_v1_2026-11-22",
+                    "candidates":  143,
+                    "automated_pass":  143,
+                    "policy_excluded":  14,
+                    "automated_failed":  0,
+                    "in_scope":  129,
+                    "scoped_human_reviewed":  6,
+                    "automated_only":  123,
+                    "text_qa_included":  0,
+                    "sample_complete":  false,
+                    "sample_missing_strata":  [
+                                                  "character:html5_c1_numeric",
+                                                  "cleanup:navigation_label",
+                                                  "cleanup:repeated_company_footer",
+                                                  "cleanup:repeated_report_footer",
+                                                  "cleanup:repeated_section_header",
+                                                  "cleanup:running_item_header",
+                                                  "cleanup:running_section_header",
+                                                  "issuer:0000018230",
+                                                  "issuer:0000200406",
+                                                  "issuer:0000310158",
+                                                  "issuer:0000789019",
+                                                  "issuer:0001341439",
+                                                  "year:2016",
+                                                  "year:2017",
+                                                  "year:2018",
+                                                  "year:2019",
+                                                  "year:2020",
+                                                  "year:2021",
+                                                  "year:2022",
+                                                  "year:2023",
+                                                  "year:2024",
+                                                  "year:2025",
+                                                  "year:2026"
+                                              ],
+                    "minimum_additional_reviews":  11,
+                    "quarantined_method_classes":  [
+
+                                                   ],
+                    "financial_admitted":  0,
+                    "runtime_seconds":  164.1539731999992
+                },
+    "policy_path":  "configs\\corpus_qa.sampling_v1.json",
+    "policy_sha256":  "39e55315ddb1e79f3a11e4857409568eabf4b88f89d8e32702d337e21d35fe1d",
+    "automated_limitations":  "Same-parser reconstruction and documented pattern checks; not independent semantic verification. Sample coverage is a quality gate, not statistical proof of document correctness. Original manifests/admission states are unchanged.",
+    "qa_receipt_path":  "data/history/sampling_qa_2026-11-22_v2/receipt.json",
+    "qa_receipt_sha256":  "d5c636f8706ecb8babf1d809a931545c8a961c64455e72f92c3ed536a53d54ad",
+    "qa_output_hashes":  {
+                             "candidate_ledger.json":  "c767cdd21dc3f03e1d956f987bc7109583ccc28a4a63e3d6169a6c629662d490",
+                             "minimum_review_batch.json":  "1eae2fc60093b3a0600fa67eedad55254d8f2a5876e1a6567918a709186a5112",
+                             "text_qa_corpus.json":  "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f",
+                             "offline_preparation.json":  "687641f7bc61dcee48662ca54545cdc07ac26aa9b9fa93e81489496ff9c6d836"
+                         },
+    "preparation_path":  "data/market/sampling_preparation_2026-11-22_v1",
+    "preparation_receipt_sha256":  "ceb596d9d25b222508d4fcbc92f6d0a3ef5b1bca057ec2fb0c1d7b6bbcf5a4a2",
+    "preparation_summary":  {
+                                "filings":  143,
+                                "conditional_in_scope":  129,
+                                "formations":  92,
+                                "issuers":  11,
+                                "conditional_assignments":  1012,
+                                "missing_candidate_assignments":  13,
+                                "mapping_window_pass":  999,
+                                "financial_eligible":  0,
+                                "returns_loaded":  false,
+                                "outcome_comparisons":  false
+                            },
+    "missing_assignment_explanation":  "13 JNJ month ends from January 2016 through January 2017 have no eligible primary candidate because the 2015/2016 exhibit cases remain excluded; no substitute or backfill",
+    "tests":  {
+                  "command":  ".venv/Scripts/python.exe -m unittest discover -s tests -q",
+                  "passed":  156,
+                  "seconds":  19.431
+              },
+    "approvals":  "Only explicit user statements recorded; all new sample decisions pending; acceptance rule proposed; financial eligibility false"
+}

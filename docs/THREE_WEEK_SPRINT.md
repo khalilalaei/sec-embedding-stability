@@ -1,5 +1,7 @@
 # Research roadmap: December progress milestone and next quarter
 
+**QA amendment:** project-owner-authorized [sampling policy](CORPUS_QA_POLICY.md) replaces blanket individual review with every-candidate automated checks, targeted anomalies and reproducible issuer/year/method sample coverage. No faculty endorsement. Continue offline preparation without JNJ exhibits/XOM and preserve review labels. Text QA and [proposed acceptance availability](ACCEPTANCE_AVAILABILITY_PROPOSAL.md) are separate; no outcome comparisons until remaining gates. This supersedes conflicting review/next-action wording below; prior file archived in history/pre_sampling_qa_2026-11-22.
+
 Updated November 22, 2026 under faculty direction. **Returns are the primary financial outcome. Volatility is secondary; covariance/correlation is a secondary extension. Robustness across embedding models and processing choices remains central. Research continues next quarter. December 5 is a progress milestone, not a final-paper deadline.**
 
 The [return experiment proposal](RETURN_EXPERIMENT_PROPOSAL.md) supersedes the old risk-first experiment hierarchy, multiplicity plan and rushed evaluation schedule. Previous plans are preserved verbatim in [history](history/THREE_WEEK_SPRINT_superseded_2026-11-22.md) and below; none is evidence of completed work.

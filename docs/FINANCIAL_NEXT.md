@@ -1,5 +1,7 @@
 # Current next action - November 22, 2026
 
+**Updated action:** follow [sampling QA](CORPUS_QA_POLICY.md), complete only its reproducible uncovered-strata/targeted batch, and continue offline preparation without JNJ exhibits/XOM. [Acceptance availability](ACCEPTANCE_AVAILABILITY_PROPOSAL.md) is a separate pending decision. Earlier JNJ-first blanket review wording below is superseded; no outcome comparisons. Prior file archived in history/pre_sampling_qa_2026-11-22.
+
 Use [the return proposal](RETURN_EXPERIMENT_PROPOSAL.md), [coverage verification report](../reports/financial_readiness_2026-11-22.md) and [next human review batch](../reports/human_review_batch_2026-11-22.md). Exact next research action: human review the two JNJ referral/exhibit candidates first, recording boundary/cleanup, exhibit comparability and availability decisions with reviewer/role/date; do not admit from an unchecked worksheet. Then review the remaining batch and freeze the return configuration/expanded frame before any outcome comparison. No WRDS login is needed for this work. Endpoint September 30, 2026. Returns primary; volatility secondary; covariance extension; December 5 progress milestone, next-quarter continuation.
 
 The original contents below are superseded history, also preserved in [an exact archive](history/FINANCIAL_NEXT_superseded_2026-11-22.md).
