@@ -1,6 +1,6 @@
 # SEC embedding stability research
 
-Independent project owned by Khalil Alaei. Read docs/LOCAL_CODEX_HANDOFF.md and docs/THREE_WEEK_SPRINT.md before changing the research workflow. Current primary deadline: December 5, 2026; aim for a scoped empirical research draft, not guaranteed publication or positive performance.
+Independent project owned by Khalil Alaei. Read docs/CURRENT_RESEARCH_STATUS.md, docs/RESEARCH_ROADMAP.md and docs/LOCAL_CODEX_HANDOFF.md before changing the workflow. Returns are the primary planned financial outcome; volatility and covariance are secondary, with robustness throughout. Research continues next quarter; December 5, 2026 is a progress milestone, not a final-paper deadline. The old THREE_WEEK_SPRINT.md is historical. Later work reported from the local sprint must be synchronized before it is treated as remotely inspectable evidence.
 
 ## Work autonomously within the requested task
 
@@ -21,6 +21,8 @@ Use local code and terminal tools to implement, test and execute authorized reve
 ## Environment and execution
 
 Windows project currently uses .venv (CPU Python 3.11.9) and .venv-gpu (CUDA). Recreate environments on a new computer; do not assume copied environments are portable. Confirm actual GPU/VRAM with nvidia-smi and torch. Run SEC requests sequentially under the existing delay/contact policy. Do not bypass a provider block.
+
+For this desktop, preserve the locally verified 100 W GPU cap before inference, one model/process, float32, batch size 1 and two CPU threads. Do not silently reset the cap or launch concurrent heavy jobs. Provisional historical embedding computation may proceed on explicitly labeled pending candidates when authorized; it must not promote corpus or financial eligibility.
 
 Run meaningful tests for changed behavior: python -m unittest discover -s tests -q. Use the explicit environment python executable in PowerShell. Do not repeatedly rerun expensive inference unless changes or failures justify it. Use checkpoints/caches and log runtime/chunks/peak VRAM so scale estimates are measured.
 

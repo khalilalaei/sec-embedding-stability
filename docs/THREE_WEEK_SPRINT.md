@@ -1,3 +1,5 @@
+> **Historical plan — superseded.** As of the researcher’s November faculty update, research continues next quarter and December 5 is a progress milestone, not a final empirical-paper deadline. Returns are the primary planned outcome. Use [RESEARCH_ROADMAP.md](RESEARCH_ROADMAP.md) and [CURRENT_RESEARCH_STATUS.md](CURRENT_RESEARCH_STATUS.md) for current direction and evidence. The November 14 plan below is preserved unchanged as scheduling history.
+
 # Three-week research sprint
 
 Revised November 14, 2026 after the user set a three-week deadline. Target date: **December 5, 2026**. This replaces the earlier broad 4-8 week scheduling assumption for the immediate deliverable; it does not retrospectively turn planning targets into completed evidence.
