@@ -1,37 +1,37 @@
-# Synchronize local research progress
+# Keep the local research checkout synchronized
 
-At the November 27 documentation refresh, the remote main branch was at `73c1dfc` and only main was visible. The researcher reported local sprint work through `569ac4a`. Those local objects were unavailable through GitHub. This documentation refresh describes that work as locally reported; it does not substitute for publishing the implementation.
+Updated December 1, 2026.
 
-## Safe local-agent task
+The sprint branch `sprint/2026-11-14-local-rtx3070` through `569ac4a` was successfully pushed. Its code, reports, execution logs, scoped review records and QA receipts are now integrated with main's November 27 documentation refresh, retaining both histories.
 
-Give the local session this instruction:
+## Next local session
 
-> Inspect git status, branch, remote URLs and local commit graph. Preserve unrelated/uncommitted changes. Confirm the research sprint contains the reported commits through 569ac4a, or explain the actual state. Audit all commits to be published for credentials, licensed datasets, raw bundles, environments and weights, including tracked history rather than only the staged diff. Do not delete or rewrite research history silently. Push the existing sprint branch to origin without force. Fetch origin/main and integrate its latest documentation refresh on the sprint branch. Resolve documentation conflicts around the return-first direction, next-quarter continuation, December 5 progress milestone, current QA policy, 100 W execution constraint and truthful evidence/admission status. Preserve newer local implementations, exact review records, original results and all valid history. Update the README/current-status ledger from actual artifacts, replacing the local-only synchronization caveat only when appropriate. Run relevant checks and verify documentation links. Open a pull request to main with a concise summary and actual validation. Do not merge automatically if the diff includes unresolved research decisions or unexpected tracked data. Return the branch/PR URL and any remaining blocker. Do not launch inference or financial experiments as part of this sync task.
+Give local Codex this task:
 
-## Minimal manual first step
+> Inspect git status and preserve unrelated or uncommitted changes. Fetch origin. On the existing research sprint branch, merge origin/main without force or history rewriting. The integration preserves the sprint implementation and current sampling QA policy while updating the README, evidence ledger, roadmap, handoff and power-cap instructions. Inspect any conflicts instead of choosing one whole side blindly. Verify the resulting history and code state, and report the checked-out commit. Do not rerun source collection, inference or financial experiments as part of synchronization. Once synchronized, resume the owner's authorized provisional historical embedding task from the current handoff, preserving pending-QA/financial-ineligible labels and the 100 W cap.
 
-From the repository folder in PowerShell:
+If doing this manually, run one command at a time in the project folder:
 
 ```powershell
 git status
 ```
 
-If the displayed branch is the intended research sprint branch, publish that branch:
+If there are uncommitted changes, preserve them before proceeding; ask local Codex to handle that safely. From the intended sprint branch with a clean worktree:
 
 ```powershell
-git push -u origin HEAD
+git fetch origin
 ```
 
-Do not use this command blindly from a different branch. Authenticate through GitHub's normal prompt. Never put a password/token into the remote URL or command. If a push is rejected, inspect/fetch the remote state; do not force-push.
+```powershell
+git merge origin/main
+```
 
-This publishes committed files only. Ignored datasets and model caches must remain local; an uncommitted execution log is not automatically included. Preserve data backups separately according to licensing.
+Do not use force-push or hard reset. The merged main history contains the original sprint tip, so a clean local branch at that tip can normally fast-forward. If it has later local work, a normal merge may be required.
 
-## Integration checks
+## Data and evidence boundaries
 
-- All intended local code and sanitized evidence reachable from the PR.
-- Original pilot and later null/adverse results preserved.
-- New clone instructions match the code actually on main.
-- Test results attributed to the actual checkout, not copied as a fresh test claim.
-- Local report paths replaced with working relative links only when files exist remotely.
-- No false human-review, admission, availability or faculty-approval claims.
-- Both histories preserved; avoid overwriting main with an old local README.
+Git does not transfer ignored source data, CRSP query outputs, environments, model weights or complete vectors. Preserve those local copies and backups. Code/report publication is not a new raw-data or outcome audit.
+
+The integration source snapshot passed 153 Python tests on Linux/Python 3.12. The local Windows QA receipt records 157 passes; both are retained with their execution context. GPU and PowerShell runtime checks were not repeated during integration.
+
+Future commits should update docs/LOCAL_EXECUTION_LOG.md and the current status ledger from actual completed work. Do not promote planned inference, conditional slots or pending qualification into completed research findings.

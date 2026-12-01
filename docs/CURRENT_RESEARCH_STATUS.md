@@ -1,12 +1,12 @@
 # Current research status and evidence ledger
 
-Updated November 27, 2026. Owner: Khalil Alaei. Independent UCLA research project.
+Updated December 1, 2026. Owner: Khalil Alaei. Independent UCLA research project.
 
 ## Evidence levels and synchronization
 
-This update separates (A) artifacts already present in GitHub at commit `73c1dfc0f38e6e6442ebcfdcd625441e24771bc7`, (B) later local execution reports supplied by the researcher, and (C) planned work. It does not manufacture missing local files or rerun experiments.
+The local sprint through `569ac4a3bfce09e8c83d7ef3eb683423a3806af1` is now pushed and integrated with main's documentation. Code, curated receipts, scoped review records and execution logs are inspectable remotely. Original ignored sources, CRSP rows and full model outputs remain on the user's computer; publishing reports is not a fresh independent audit of those raw data.
 
-At documentation refresh, GitHub exposed only `main`; the local sprint branch and commit `569ac4a` were not available remotely. The local code, logs, QA receipts and review records must be pushed before a fresh clone reproduces the later work. Local Windows paths in chat are not GitHub artifact links.
+During integration, all 226 downloaded sprint files matched GitHub blob hashes. The source snapshot passed **153 tests in 7.964 seconds** under Linux/Python 3.12 with the source directory on PYTHONPATH. The existing local Windows receipt reports **157 tests in 18.986 seconds**. Preserve both results; the count difference remains unexplained and the older 157 must not be presented as independently reproduced here. GPU inference and PowerShell runtime checks were not rerun. See [integration report](../reports/github_integration_2026-12-01.md).
 
 ## A. Remotely inspectable completed pilot
 
@@ -34,7 +34,7 @@ Evidence:
 
 The three risk windows contain only 63 evaluation dates. None of the primary calibrated representations beat the text-free diagonal target on aggregate portfolio/covariance loss. This is a small exploratory finding, not proof that text is universally uninformative.
 
-## B. Later completed work reported from local execution
+## B. Historical data and engineering: committed execution reports
 
 ### Source processing and quality control
 
@@ -64,31 +64,33 @@ There are 23 requested sessions through November 2 outside available coverage; m
 
 ### Execution
 
+The newly published report also confirms complete BGE and Qwen runs on the same MSFT section, 82 shared chunks each, at 192 total tokens and 100 W. BGE full process time was 25.509 s; Qwen 31.090 s. Sampled maxima were 51.38/75.50 W and 1,395/3,391 MiB respectively. These one-document timings do not establish corpus-scale throughput. Native pooling/prefix semantics and no-inference complete resume were checked. [Detailed report](../reports/pilot_bge_qwen_100w_2026-11-14.md).
+
 - Desktop RTX 3070 verified with 8 GB VRAM, Python 3.11.9 and CUDA execution.
 - Resumable GPU inference at an enforced 100 W cap, float32, batch size 1 and two CPU threads.
 - Complete MSFT pilot E5 run: 82 chunks, 16 reused and 66 newly encoded; new inference 0.832 s, total completion 31.412 s. Sampled maxima: 51.76 W, 49.03 C; 1,413 MiB total GPU memory, 433.01 MiB CUDA peak allocated.
 - A short checkpoint does not establish sustained performance or electrical safety.
 - Python sandbox-access issue resolved without dependency changes; both environments' pip checks passed.
-- Latest reported suite: **157 tests passed in 18.986 seconds**. This was run locally, not rerun as part of this documentation refresh.
+- Historical Windows suite: **157 tests passed in 18.986 seconds**, as recorded in the QA receipt. Integration verification separately reproduced **153 passing tests** from the pushed snapshot; see the evidence-level note above.
 
-### Local commit / artifact locator
+### Commit / artifact locator
 
-These short SHAs were supplied by the local session and are not yet resolvable GitHub links:
+These execution commits are now reachable from GitHub history:
 
 | Commit | Reported milestone |
 | --- | --- |
-| e3271a9, 9521a16 | Source batch and extraction QA repairs |
-| 55fcbac | Small power-capped checkpoint |
-| fdd72a4 | Complete MSFT E5 document |
-| 9a81a9f | WRDS integration preparation |
-| 363a656 | CRSP retrieval and validation |
-| 0f75a19 | Return-first roadmap and coverage manifest |
-| 359271e | Environment restoration and focused review packet |
-| b0f0665 | Scoped JPM 2015 author review |
-| aaf8959 | Five-review evidence and timing analysis |
-| 569ac4a | Sampling policy and current corpus QA audit |
+| [e3271a9](https://github.com/khalilalaei/sec-embedding-stability/commit/e3271a9), [9521a16](https://github.com/khalilalaei/sec-embedding-stability/commit/9521a16) | Source batch and extraction QA repairs |
+| [55fcbac](https://github.com/khalilalaei/sec-embedding-stability/commit/55fcbac) | Small power-capped checkpoint |
+| [fdd72a4](https://github.com/khalilalaei/sec-embedding-stability/commit/fdd72a4) | Complete MSFT E5 document |
+| [9a81a9f](https://github.com/khalilalaei/sec-embedding-stability/commit/9a81a9f) | WRDS integration preparation |
+| [363a656](https://github.com/khalilalaei/sec-embedding-stability/commit/363a656) | CRSP retrieval and validation |
+| [0f75a19](https://github.com/khalilalaei/sec-embedding-stability/commit/0f75a19) | Return-first roadmap and coverage manifest |
+| [359271e](https://github.com/khalilalaei/sec-embedding-stability/commit/359271e) | Environment restoration and focused review packet |
+| [b0f0665](https://github.com/khalilalaei/sec-embedding-stability/commit/b0f0665) | Scoped JPM 2015 author review |
+| [aaf8959](https://github.com/khalilalaei/sec-embedding-stability/commit/aaf8959) | Five-review evidence and timing analysis |
+| [569ac4a](https://github.com/khalilalaei/sec-embedding-stability/commit/569ac4a) | Sampling policy and current corpus QA audit |
 
-Expected local reports include `reports/wrds_retrieval_2026-11-19.md`, `reports/pilot_document_100w_2026-11-14.md`, `docs/LOCAL_EXECUTION_LOG.md`, `docs/CORPUS_QA_POLICY.md` and versioned review/QA receipts. Their contents have not been fetched remotely during this update.
+Published evidence: [WRDS retrieval](../reports/wrds_retrieval_2026-11-19.md), [E5 document](../reports/pilot_document_100w_2026-11-14.md), [BGE/Qwen documents](../reports/pilot_bge_qwen_100w_2026-11-14.md), [execution log](LOCAL_EXECUTION_LOG.md), [QA policy](CORPUS_QA_POLICY.md), [final QA summary receipt](../results/sampling_qa_2026-11-22_v2/receipt.json), and [scoped review records](../results/human_review_2026-11-22/).
 
 ## C. Approved direction and unexecuted work
 

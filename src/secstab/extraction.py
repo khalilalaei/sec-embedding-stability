@@ -12,7 +12,7 @@ import json
 from pathlib import Path
 import re
 
-VERSION = "item1a-dom-v1"
+VERSION = "item1a-dom-v2"
 BLOCK = {'p','div','section','article','header','footer','li','ul','ol','tr','table',
          'h1','h2','h3','h4','h5','h6','br','hr'}
 
@@ -29,6 +29,20 @@ def save(path, obj):
 
 def visible_document(raw):
     from lxml import html
+    # HTML5 interprets numeric references in the C1 range as Windows-1252.
+    # libxml leaves these as controls. Normalize references only, not source bytes
+    # or literal characters; source lines and DOM paths remain traceable.
+    def numeric_reference(match):
+        value = match.group(1)
+        number = int(value[1:], 16) if value[:1].lower() == b'x' else int(value)
+        if 128 <= number <= 159:
+            try:
+                mapped = bytes([number]).decode('cp1252')
+            except UnicodeDecodeError:
+                return match.group()
+            return ('&#'+str(ord(mapped))+';').encode('ascii')
+        return match.group()
+    raw = re.sub(rb'&#(x[0-9a-f]+|[0-9]+);', numeric_reference, raw, flags=re.I)
     root = html.fromstring(raw)
     tree = root.getroottree()
     fragments, pieces, length = [], [], 0
@@ -84,8 +98,8 @@ def visible_document(raw):
 
 def heading_at(lines, index, item):
     value = lines[index]['text']
-    title = 'risk factors' if item == 'A' else 'unresolved staff comments'
-    stem = rf'item\s*1\s*{item}\s*\.?\s*'
+    title = 'risk factors' if item == 'A' else r'unresolved (?:sec )?staff comments'
+    stem = rf'item\s*1\s*{item}\s*[.:]?\s*'
     if re.fullmatch(stem+title+r'\.?', value, re.I):
         return index
     if re.fullmatch(stem, value, re.I) and index+1 < len(lines):
@@ -124,9 +138,9 @@ def artifact_reason(text, counts):
         return 'navigation_label'
     if re.fullmatch(r'parts?\s+i(?:\s+and\s+ii)?',text,re.I):
         return 'running_part_header'
-    if re.fullmatch(r'item\s+1[a-c](?:,\s*1[a-c])*',text,re.I):
+    if re.fullmatch(r'item\s+1[a-c](?:,\s*(?:1[a-c]|[234]))*',text,re.I):
         return 'running_item_header'
-    if re.fullmatch(r'(?:bank of america\s+\d{1,3}|\d{1,3}\s+bank of america)',text,re.I):
+    if re.fullmatch(r'(?:bank of america(?:\s+(?:19|20)\d{2})?\s+\d{1,3}|\d{1,3}\s+bank of america(?:\s+(?:19|20)\d{2})?)',text,re.I):
         return 'company_page_footer'
     if text == 'TARGET CORPORATION' and counts[text] > 1:
         return 'repeated_company_footer'
@@ -164,6 +178,7 @@ def extract(raw):
     mapping = [fragment for fragment in fragments if fragment['end'] > lo and fragment['start'] < hi]
     return text, {
         'extractor_version':VERSION,
+        'character_reference_policy':'HTML5 Windows-1252 mapping for defined C1 numeric references only; original source bytes preserved',
         'offset_units':'zero-based Unicode characters, end exclusive; visible offsets are not HTML byte offsets',
         'boundary':bounds,
         'start_heading':lines[start]['text'],

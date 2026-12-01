@@ -1,5 +1,7 @@
 # Filing review — fill in before admission
 
+**Historical sampling policy:** follow [CORPUS_QA_POLICY.md](CORPUS_QA_POLICY.md). Fill only checks actually performed; the optional expanded checklist below does not imply they were all completed. Record exact reviewer statement, role/date, source/evidence-packet scope, candidate/map hashes, supported sample strata, findings and limitations. Distinguish author from independent review and human-scoped from automated-only. “Reviewed packet, no issues” stays that statement, not an invented checklist assertion. For a systematic defect record its affected class and quarantine/repair/recheck; availability and financial admission remain separate. Previous template preserved in history/pre_sampling_qa_2026-11-22.
+
 - Reviewer / review date:
 - Company name / ticker / CIK:
 - Accession / form / reporting period:

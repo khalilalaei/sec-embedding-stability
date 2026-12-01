@@ -1,0 +1,8 @@
+﻿{
+    "model":  "qwen",
+    "exit_code":  0,
+    "wall_seconds":  14.365995,
+    "all_run_files_unchanged":  true,
+    "files_checked":  87,
+    "stdout":  "RESUME VALIDATED: all batches and aggregate; no model load or inference"
+}

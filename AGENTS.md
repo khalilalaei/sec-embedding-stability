@@ -1,6 +1,6 @@
 # SEC embedding stability research
 
-Independent project owned by Khalil Alaei. Read docs/CURRENT_RESEARCH_STATUS.md, docs/RESEARCH_ROADMAP.md and docs/LOCAL_CODEX_HANDOFF.md before changing the workflow. Returns are the primary planned financial outcome; volatility and covariance are secondary, with robustness throughout. Research continues next quarter; December 5, 2026 is a progress milestone, not a final-paper deadline. The old THREE_WEEK_SPRINT.md is historical. Later work reported from the local sprint must be synchronized before it is treated as remotely inspectable evidence.
+Independent project owned by Khalil Alaei. Read docs/CURRENT_RESEARCH_STATUS.md, docs/RESEARCH_ROADMAP.md and docs/LOCAL_CODEX_HANDOFF.md before changing the research workflow. docs/THREE_WEEK_SPRINT.md preserves historical plans and amendments. Faculty direction updated November 22, 2026: returns primary, volatility secondary, covariance a secondary extension; robustness across models/processing remains central. December 5 is a progress milestone; research continues next quarter. No guaranteed publication or positive performance.
 
 ## Work autonomously within the requested task
 
@@ -11,6 +11,7 @@ Use local code and terminal tools to implement, test and execute authorized reve
 - Preserve all original pilot runs, source bytes, manifests and results. New experiments/configs get new versioned outputs; only documented --resume paths may append to incomplete work.
 - Raw/provider data, credentials, virtual environments and model caches remain outside Git. data/history and data/market are ignored.
 - Extraction candidates are not admitted text. Record flags/exclusions and review scope truthfully. Source provenance and original public availability are distinct from fiscal/report dates.
+- Historical QA follows docs/CORPUS_QA_POLICY.md and configs/corpus_qa.sampling_v1.json, authorized by the project owner, not faculty. Run automated checks on every candidate, target unresolved anomalies/exceptional methods, and require reproducible stratified sample coverage before automated-only text inclusion. Preserve scoped-human versus automated-only labels; quarantine defective classes; keep JNJ exhibits/XOM excluded. Text QA never implies financial availability/admission. Prior blanket individual-review instructions are superseded within this policy's scope.
 - Historic identifiers, corporate actions and any XOM predecessor/successor assumptions require explicit treatment. Do not claim the selected cohort is representative or point-in-time S&P 500 membership.
 - All currently inspected 2024-2026 observations and three pilot evaluation blocks are development evidence. Freeze the expanded design before inspecting new financial losses.
 - Unknown model training cutoffs remain unknown. November embeddings on old outcomes are retrospective; timing-clock agreement is not proof against look-ahead.
@@ -22,7 +23,7 @@ Use local code and terminal tools to implement, test and execute authorized reve
 
 Windows project currently uses .venv (CPU Python 3.11.9) and .venv-gpu (CUDA). Recreate environments on a new computer; do not assume copied environments are portable. Confirm actual GPU/VRAM with nvidia-smi and torch. Run SEC requests sequentially under the existing delay/contact policy. Do not bypass a provider block.
 
-For this desktop, preserve the locally verified 100 W GPU cap before inference, one model/process, float32, batch size 1 and two CPU threads. Do not silently reset the cap or launch concurrent heavy jobs. Provisional historical embedding computation may proceed on explicitly labeled pending candidates when authorized; it must not promote corpus or financial eligibility.
+Preserve the desktop's verified 100 W GPU cap before inference, one model/process, float32, batch size 1 and two CPU threads. Provisional historical embeddings are authorized on explicitly labeled in-scope candidates before financial qualification, without bypassing financial-use gates or mislabeling human review. Check actual completed jobs before launching work; the 129-document historical run was not started in the last confirmed researcher update.
 
 Run meaningful tests for changed behavior: python -m unittest discover -s tests -q. Use the explicit environment python executable in PowerShell. Do not repeatedly rerun expensive inference unless changes or failures justify it. Use checkpoints/caches and log runtime/chunks/peak VRAM so scale estimates are measured.
 

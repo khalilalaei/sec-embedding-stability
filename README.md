@@ -8,18 +8,18 @@ The study connects **models → representation stability → financial outcomes*
 
 ## Current progress
 
-Updated November 27, 2026. See the [research status and evidence ledger](docs/CURRENT_RESEARCH_STATUS.md) for provenance, exclusions, local commit references, and pending decisions.
+Updated December 1, 2026. See the [research status and evidence ledger](docs/CURRENT_RESEARCH_STATUS.md) for provenance, exclusions, local commit references, and pending decisions.
 
 | Workstream | Completed | Remaining |
 | --- | --- | --- |
 | Pilot representations | 12 company Risk Factors sections; E5, BGE, Qwen and TF–IDF; neural models at 192/320 total-token budgets | Expanded historical inference |
 | Pilot stability | Similarity-rank correlations, top-k overlap/Jaccard, peer margins; CPU/GPU-environment diagnostic | Longitudinal stability and uncertainty |
-| Historical text, locally reported | 143 filings preserved; 129 in-scope candidates after 12 XOM and two JNJ exclusions | Complete corpus qualification under the sampling QA policy |
-| Financial data, locally reported | 35,255 CRSP company-day rows for 11 issuers; 3,205 market-return rows and 3,205 factor rows; Jan. 2, 2014–Sept. 30, 2026 | Availability/design decisions and expanded universe |
-| Engineering, locally reported | Resumable capped-GPU inference; latest reported suite: 157 tests passed | Sync local sprint code/evidence to GitHub |
+| Historical text | 143 filings preserved; 129 in-scope candidates after 12 XOM and two JNJ exclusions | Complete corpus qualification under the sampling QA policy |
+| Financial data | 35,255 CRSP company-day rows for 11 issuers; 3,205 market-return rows and 3,205 factor rows; Jan. 2, 2014–Sept. 30, 2026 | Availability/design decisions and expanded universe |
+| Engineering | Resumable capped-GPU inference for E5/BGE/Qwen on one complete MSFT document each; 153 tests reproduced on the pushed snapshot | Provisional historical inference and remaining QA |
 | Formal financial study | Return-first protocol preparation | New CRSP outcome experiments have not run |
 
-**Synchronization note:** GitHub was still at the November 14 implementation when this update was prepared. Later work was committed on the user's local sprint branch through `569ac4a`, but those objects were not available remotely. Later counts above are explicitly local execution reports, not independently revalidated remote artifacts. See [safe synchronization instructions](docs/SYNC_LOCAL_PROGRESS.md). No licensed data, source bundles, environments, credentials, or model weights belong in Git.
+**Repository synchronization:** the local sprint through `569ac4a` is now published and integrated with the documentation refresh. Its implementation, execution log, QA receipts and review records are available in GitHub. Raw CRSP rows, original filing bundles and full inference vectors remain ignored and were not reretrieved or recomputed during integration. The earlier local receipt reports 157 tests; a separate Linux/Python 3.12 run reproduced 153 passing tests from the pushed snapshot. See the [integration report](reports/github_integration_2026-12-01.md). No licensed data, source bundles, environments, credentials, or model weights belong in Git.
 
 ## Models and stability measurements
 
@@ -68,11 +68,12 @@ See the [current roadmap](docs/RESEARCH_ROADMAP.md). Historic evaluation with mo
 
 - [Current research status](docs/CURRENT_RESEARCH_STATUS.md): completed work, evidence levels, exclusions and pending tasks.
 - [Research roadmap](docs/RESEARCH_ROADMAP.md): return-first continuation plan.
-- [Local synchronization](docs/SYNC_LOCAL_PROGRESS.md): publish the local sprint history safely.
+- [Local synchronization](docs/SYNC_LOCAL_PROGRESS.md): bring the desktop checkout up to date safely.
 - [Model design](docs/MODELS.md), [original pilot protocol](docs/PROTOCOL.md), [review instructions](docs/DATA_REVIEW.md).
 - [Historical inventory](docs/HISTORICAL_INVENTORY.md), [header audit](reports/history_headers_audit_2026-11-14.md), [source batch](docs/HISTORICAL_CORPUS_BATCH.md).
-- [Local execution handoff](docs/LOCAL_CODEX_HANDOFF.md).
-- The [November 14 sprint](docs/THREE_WEEK_SPRINT.md) and [faculty brief](reports/research_progress_brief_2026-11-14.pdf) are historical snapshots, not the current schedule.
+- [Local execution handoff](docs/LOCAL_CODEX_HANDOFF.md) and [execution log](docs/LOCAL_EXECUTION_LOG.md).
+- [CRSP retrieval](reports/wrds_retrieval_2026-11-19.md), [corpus QA policy](docs/CORPUS_QA_POLICY.md), [QA receipt](results/sampling_qa_2026-11-22_v2/receipt.json), and [return experiment proposal](docs/RETURN_EXPERIMENT_PROPOSAL.md).
+- The [sprint history and amendments](docs/THREE_WEEK_SPRINT.md) and [faculty brief](reports/research_progress_brief_2026-11-14.pdf) are historical snapshots, not the current schedule.
 
 ## Installation and reproduction
 
@@ -85,7 +86,7 @@ py -3.11 -m venv .venv
 .\.venv\Scripts\secstab.exe --help
 ```
 
-These commands install the code present in the checked-out branch; the reported 157-test local suite requires the later sprint code to be synchronized. Dependency ranges are not an exact environment lock. Retain tested package/CUDA snapshots and the pinned model lock; do not silently upgrade models or refit preprocessing on future observations.
+These commands install the code present in the checked-out branch. The historical 157-test receipt and the integration's reproduced 153-test result are separately attributed; the count difference has not been reconciled. Dependency ranges are not an exact environment lock. Retain tested package/CUDA snapshots and the pinned model lock; do not silently upgrade models or refit preprocessing on future observations.
 
 Ignored source data and full inference outputs are not supplied by a clone. Use preserved local inputs, manifests and run records. The historical source batch is resumable; incomplete runs must be inspected before resuming. Never relabel pending candidates as reviewed text to bypass analysis checks.
 

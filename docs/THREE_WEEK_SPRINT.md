@@ -1,4 +1,24 @@
-> **Historical plan — superseded.** As of the researcher’s November faculty update, research continues next quarter and December 5 is a progress milestone, not a final empirical-paper deadline. Returns are the primary planned outcome. Use [RESEARCH_ROADMAP.md](RESEARCH_ROADMAP.md) and [CURRENT_RESEARCH_STATUS.md](CURRENT_RESEARCH_STATUS.md) for current direction and evidence. The November 14 plan below is preserved unchanged as scheduling history.
+> **Navigation update — December 1, 2026:** [RESEARCH_ROADMAP.md](RESEARCH_ROADMAP.md) is the concise current roadmap and [CURRENT_RESEARCH_STATUS.md](CURRENT_RESEARCH_STATUS.md) tracks evidence. The amendments and original plan below remain preserved. The next authorized processing task is provisional historical embeddings with truthful pending-QA labels; no financial outcomes are authorized by this integration.
+
+# Research roadmap: December progress milestone and next quarter
+
+**QA amendment:** project-owner-authorized [sampling policy](CORPUS_QA_POLICY.md) replaces blanket individual review with every-candidate automated checks, targeted anomalies and reproducible issuer/year/method sample coverage. No faculty endorsement. Continue offline preparation without JNJ exhibits/XOM and preserve review labels. Text QA and [proposed acceptance availability](ACCEPTANCE_AVAILABILITY_PROPOSAL.md) are separate; no outcome comparisons until remaining gates. This supersedes conflicting review/next-action wording below; prior file archived in history/pre_sampling_qa_2026-11-22.
+
+Updated November 22, 2026 under faculty direction. **Returns are the primary financial outcome. Volatility is secondary; covariance/correlation is a secondary extension. Robustness across embedding models and processing choices remains central. Research continues next quarter. December 5 is a progress milestone, not a final-paper deadline.**
+
+The [return experiment proposal](RETURN_EXPERIMENT_PROPOSAL.md) supersedes the old risk-first experiment hierarchy, multiplicity plan and rushed evaluation schedule. Previous plans are preserved verbatim in [history](history/THREE_WEEK_SPRINT_superseded_2026-11-22.md) and below; none is evidence of completed work.
+
+| Gate | Work | Completion evidence |
+|---|---|---|
+| Before December 5 | Verify saved WRDS evidence; document the September 30 endpoint; join inventory, dated mappings and pending text; prepare focused source-linked review and return design | Offline verification receipt, 143-filing manifest, blank review batch, proposed protocol and unresolved decisions |
+| December 5 progress discussion | Present sample flow, source/identity exceptions, measured compute feasibility and model/processing robustness design | Progress memo with completed/pending counts; faculty choices on review scope, universe and inspection audit; no requirement for financial results or a final paper |
+| Next quarter, gate 1 | Complete human boundary/availability review, resolve identity exceptions, freeze expanded universe and inspected-period ledger | Signed review records, approved dated links, archived selection frame and frozen configuration |
+| Next quarter, gate 2 | Implement and synthetically test time-varying filing selection, training-only transforms, chronological purge and dependence-aware evaluation; checkpoint admitted-text embeddings | Timing/leakage tests, input hashes, common arm coverage and reproducible configuration |
+| Next quarter, gate 3 | Only after gates, run the locked return experiment and robustness grid; assess secondary volatility; consider covariance extension | Every arm including null/adverse results, uncertainty and limitations; paper schedule agreed separately |
+
+Do not extend CRSP with Yahoo. October-November coverage is unnecessary for current offline feasibility/design work. The 11 resolved companies support pipeline feasibility, not a representative universe or adequately powered confirmatory study. All 143 historical candidates remain pending financial admission. No outcome comparisons are authorized by this update.
+
+## Superseded November 14 sprint (historical text)
 
 # Three-week research sprint
 

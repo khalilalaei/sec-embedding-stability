@@ -1,0 +1,19 @@
+# XOM dated entity/security investigation - November 22, 2026
+
+Status: legal succession is supported by authoritative filings; **XOM remains excluded** from the resolved panel and all financial experiments until a dated entity-to-security and text-carryover policy is explicitly reviewed. No mapping artifacts or admission decisions were changed. A constant PERMNO alone is insufficient to equate registrants.
+
+| Effective date / interval | Evidence | Interpretation |
+|---|---|---|
+| Through July 1, 2026 trading record | Saved `crsp_q_stock.stksecurityinfohist`, PERMNO 11850, CUSIP8 30231G10, Exxon Mobil Corp | Historical issuer associated with inventory CIK 0000034088 |
+| July 1, 2026 legal effective time | [Predecessor 8-K, accession 0001193125-26-291986](https://www.sec.gov/Archives/edgar/data/34088/000119312526291986/d70995d8k.htm), explanatory note and Items 2.01/3.01 | Completed reorganization; outstanding common shares exchanged one-for-one; predecessor requested suspension after the July 1 close |
+| July 1, 2026 successor registration | [Successor 8-K12B, accession 0001193125-26-291990](https://www.sec.gov/Archives/edgar/data/2115436/000119312526291990/d71068d8k12b.htm), explanatory note and Item 2.01 | CIK 0002115436, ExxonMobil Holdings Corporation, established as successor common-stock registrant; July 2 trading under XOM was expected |
+| July 2-September 30, 2026 observed security history | Saved same PERMNO 11850, new CUSIP8 30233Q10, ExxonMobil Holdings Corp | Observed CIZ effective-date change corroborates the expected trading transition; this is separate from the legal effective date |
+| September 30, 2026 quarter report | [Successor 10-Q, Note 1](https://www.sec.gov/Archives/edgar/data/2115436/000211543626000020/xom-20260930.htm) | Confirms completed parent-company change and share exchange after the event; this later report is retrospective verification evidence, not information available before July 1 |
+
+The saved current Compustat XOM company record uses CIK 0002115436, while the 12 historical inventory 10-Ks use CIK 0000034088. The SEC evidence explains the mismatch. The earlier 1999 Exxon/Mobil merger does not resolve this 2026 registrant transition and is not the basis for a stitch.
+
+Local authoritative vendor evidence: ignored `data/market/wrds_2026-11-19_v2/010_company.csv`, `030_ccm.csv`, `130_040_security_history.csv`, their exact saved SQL and `manifest.json`; the offline verification receipt hashes these files. Existing `data/market/wrds_validation_2026-11-19_v2/decision_ledger.json` still excludes PERMNO 11850. All 3,205 raw XOM daily rows are retained, none admitted; 12 XOM inventory rows remain explicit exclusions in the new manifest.
+
+Proposed review resolution, not implemented: distinguish predecessor CIK 0000034088 through the July 1 trading close from successor CIK 0002115436 beginning July 2; preserve the one-for-one corporate-action event and both CUSIPs while retaining PERMNO 11850 only where dated vendor evidence agrees. Verify CCM issue/link dates and class against both entities, and decide whether a predecessor's approved annual Risk Factors section may remain eligible after succession or must expire at the event. Document how a predictor/label crossing the event is treated. Do not overwrite the current-CIK company record or assign that CIK backwards. Reviewer/role/date, source hashes, interval overlap/gap tests and explicit financial-use approval are required before rebuilding a new versioned panel. The current 11-company scope is retained regardless of whether including XOM later helps performance.
+
+Public sources were inspected November 22, 2026. This is AI-assisted evidence review, not independent human approval. No return values or performance comparisons were used to decide the exclusion.

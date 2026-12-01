@@ -1,0 +1,325 @@
+{
+  "selection": "Exact minimum set cover conditional on policy/scopes; then minimize maximum issuer review count including existing reviews, then accession tie break. Cardinality proven by MILP.",
+  "missing_strata": [
+    "character:html5_c1_numeric",
+    "cleanup:navigation_label",
+    "cleanup:repeated_company_footer",
+    "cleanup:repeated_report_footer",
+    "cleanup:repeated_section_header",
+    "cleanup:running_item_header",
+    "cleanup:running_section_header",
+    "issuer:0000018230",
+    "issuer:0000200406",
+    "issuer:0000310158",
+    "issuer:0000789019",
+    "issuer:0001341439",
+    "year:2016",
+    "year:2017",
+    "year:2018",
+    "year:2019",
+    "year:2020",
+    "year:2021",
+    "year:2022",
+    "year:2023",
+    "year:2024",
+    "year:2025",
+    "year:2026"
+  ],
+  "entries": [
+    {
+      "accession": "0000019617-16-000902",
+      "ticker": "JPM",
+      "filing_date": "2016-02-23",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/19617/000001961716000902/corp10k2015.htm",
+      "candidate_path": "data\\history\\corpus_v2\\text\\0000019617\\0000019617-16-000902\\item1a.txt",
+      "candidate_sha256": "9c0cfcdb305bedaaa7168fde9a5e5174f3fd1053c4f896788975ef7624445dea",
+      "source_map_path": "data\\history\\corpus_v2\\maps\\0000019617\\0000019617-16-000902\\source_map.json",
+      "source_map_sha256": "15abb1f349162d2448ea5eaa74751dcc3c51c97e0c2de0e2111dcaa278b0010a",
+      "strata": [
+        "issuer:0000019617",
+        "year:2016",
+        "extractor:item1a-dom-v2",
+        "heading:colon",
+        "character:html5_c1_numeric",
+        "cleanup:running_part_header",
+        "cleanup:standalone_page_number"
+      ],
+      "fills": [
+        "character:html5_c1_numeric",
+        "year:2016"
+      ],
+      "targeted_pending": true,
+      "decision": "pending",
+      "required_review_scope": "Original source/evidence boundary and cleanup inspection, with findings, reviewer role/date, exact candidate/source-map hashes and limitations. For samples selected to cover character conversion, explicitly inspect affected punctuation against source. Not a word-by-word audit or independent audit unless actually performed."
+    },
+    {
+      "accession": "0000018230-17-000041",
+      "ticker": "CAT",
+      "filing_date": "2017-02-15",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/18230/000001823017000041/cat_10-kx12312016.htm",
+      "candidate_path": "data\\history\\corpus_v2\\text\\0000018230\\0000018230-17-000041\\item1a.txt",
+      "candidate_sha256": "baed9d5f58afc07f1cd96840be0bbee0f2d405ad2e0de9a4e748582087957d82",
+      "source_map_path": "data\\history\\corpus_v2\\maps\\0000018230\\0000018230-17-000041\\source_map.json",
+      "source_map_sha256": "67b0501010999665e42721043a759af487235fa47888515f10fb795b08befd26",
+      "strata": [
+        "issuer:0000018230",
+        "year:2017",
+        "extractor:item1a-dom-v2",
+        "heading:split",
+        "character:no_c1_numeric",
+        "cleanup:navigation_label",
+        "cleanup:standalone_page_number"
+      ],
+      "fills": [
+        "cleanup:navigation_label",
+        "issuer:0000018230",
+        "year:2017"
+      ],
+      "targeted_pending": false,
+      "decision": "pending",
+      "required_review_scope": "Original source/evidence boundary and cleanup inspection, with findings, reviewer role/date, exact candidate/source-map hashes and limitations. For samples selected to cover character conversion, explicitly inspect affected punctuation against source. Not a word-by-word audit or independent audit unless actually performed."
+    },
+    {
+      "accession": "0000018230-18-000042",
+      "ticker": "CAT",
+      "filing_date": "2018-02-15",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/18230/000001823018000042/cat_10-kx12312017.htm",
+      "candidate_path": "data\\history\\corpus_v2\\text\\0000018230\\0000018230-18-000042\\item1a.txt",
+      "candidate_sha256": "5bcc0eaadc63208924e915b0e4d08dc97b7ec7e9f9d6d34c2abe90f34cc8bfb1",
+      "source_map_path": "data\\history\\corpus_v2\\maps\\0000018230\\0000018230-18-000042\\source_map.json",
+      "source_map_sha256": "7245e901427a428645ad5e5fdd3e9f68f45b3a2201da29bb1f40d101664e42df",
+      "strata": [
+        "issuer:0000018230",
+        "year:2018",
+        "extractor:item1a-dom-v2",
+        "heading:split",
+        "character:no_c1_numeric",
+        "cleanup:navigation_label",
+        "cleanup:standalone_page_number"
+      ],
+      "fills": [
+        "cleanup:navigation_label",
+        "issuer:0000018230",
+        "year:2018"
+      ],
+      "targeted_pending": false,
+      "decision": "pending",
+      "required_review_scope": "Original source/evidence boundary and cleanup inspection, with findings, reviewer role/date, exact candidate/source-map hashes and limitations. For samples selected to cover character conversion, explicitly inspect affected punctuation against source. Not a word-by-word audit or independent audit unless actually performed."
+    },
+    {
+      "accession": "0000070858-19-000012",
+      "ticker": "BAC",
+      "filing_date": "2019-02-26",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/70858/000007085819000012/bac-1231201810xk.htm",
+      "candidate_path": "data\\history\\corpus_v2\\text\\0000070858\\0000070858-19-000012\\item1a.txt",
+      "candidate_sha256": "274dc7724b651c8997218b4c94b220129cc880626aaa53bf442f46a134308728",
+      "source_map_path": "data\\history\\corpus_v2\\maps\\0000070858\\0000070858-19-000012\\source_map.json",
+      "source_map_sha256": "e2574ec432501f1fcc15993dfa7bb6374443bcb1e7b8b6636800fec48fa51b96",
+      "strata": [
+        "issuer:0000070858",
+        "year:2019",
+        "extractor:item1a-dom-v2",
+        "heading:combined",
+        "character:html5_c1_numeric",
+        "cleanup:company_page_footer"
+      ],
+      "fills": [
+        "character:html5_c1_numeric",
+        "year:2019"
+      ],
+      "targeted_pending": false,
+      "decision": "pending",
+      "required_review_scope": "Original source/evidence boundary and cleanup inspection, with findings, reviewer role/date, exact candidate/source-map hashes and limitations. For samples selected to cover character conversion, explicitly inspect affected punctuation against source. Not a word-by-word audit or independent audit unless actually performed."
+    },
+    {
+      "accession": "0000027419-20-000008",
+      "ticker": "TGT",
+      "filing_date": "2020-03-11",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/27419/000002741920000008/tgt-20200201.htm",
+      "candidate_path": "data\\history\\corpus_v2\\text\\0000027419\\0000027419-20-000008\\item1a.txt",
+      "candidate_sha256": "27b0c2d1b79988b99cbb3c2834a37976e5e9442ad9a9281496321f1a2fa2109b",
+      "source_map_path": "data\\history\\corpus_v2\\maps\\0000027419\\0000027419-20-000008\\source_map.json",
+      "source_map_sha256": "586ec6ba1e22717b2c91469260d92b331bc8f6be44b8397e3d99d8c324e92f44",
+      "strata": [
+        "issuer:0000027419",
+        "year:2020",
+        "extractor:item1a-dom-v2",
+        "heading:combined",
+        "character:no_c1_numeric",
+        "cleanup:navigation_label",
+        "cleanup:repeated_company_footer",
+        "cleanup:repeated_report_footer",
+        "cleanup:repeated_section_header",
+        "cleanup:running_section_header",
+        "cleanup:standalone_page_number"
+      ],
+      "fills": [
+        "cleanup:navigation_label",
+        "cleanup:repeated_company_footer",
+        "cleanup:repeated_report_footer",
+        "cleanup:repeated_section_header",
+        "cleanup:running_section_header",
+        "year:2020"
+      ],
+      "targeted_pending": false,
+      "decision": "pending",
+      "required_review_scope": "Original source/evidence boundary and cleanup inspection, with findings, reviewer role/date, exact candidate/source-map hashes and limitations. For samples selected to cover character conversion, explicitly inspect affected punctuation against source. Not a word-by-word audit or independent audit unless actually performed."
+    },
+    {
+      "accession": "0000093410-21-000009",
+      "ticker": "CVX",
+      "filing_date": "2021-02-25",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/93410/000009341021000009/cvx-20201231.htm",
+      "candidate_path": "data\\history\\corpus_v2\\text\\0000093410\\0000093410-21-000009\\item1a.txt",
+      "candidate_sha256": "4e63ac2effbf76447eb3aa40f37343b8d60b8ada704f505339b3867fd9bc8032",
+      "source_map_path": "data\\history\\corpus_v2\\maps\\0000093410\\0000093410-21-000009\\source_map.json",
+      "source_map_sha256": "69f2d43ede2c79a5d1c023d91bfa68bace3ae1bd135385584afa47dd422d2515",
+      "strata": [
+        "issuer:0000093410",
+        "year:2021",
+        "extractor:item1a-dom-v2",
+        "heading:combined",
+        "character:no_c1_numeric",
+        "cleanup:standalone_page_number"
+      ],
+      "fills": [
+        "year:2021"
+      ],
+      "targeted_pending": false,
+      "decision": "pending",
+      "required_review_scope": "Original source/evidence boundary and cleanup inspection, with findings, reviewer role/date, exact candidate/source-map hashes and limitations. For samples selected to cover character conversion, explicitly inspect affected punctuation against source. Not a word-by-word audit or independent audit unless actually performed."
+    },
+    {
+      "accession": "0000104169-22-000012",
+      "ticker": "WMT",
+      "filing_date": "2022-03-18",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/104169/000010416922000012/wmt-20220131.htm",
+      "candidate_path": "data\\history\\corpus_v2\\text\\0000104169\\0000104169-22-000012\\item1a.txt",
+      "candidate_sha256": "4b9915b0dd333e3c3ca74d6df3a45739d1ba96b354984ea2b3033c004bdf8aca",
+      "source_map_path": "data\\history\\corpus_v2\\maps\\0000104169\\0000104169-22-000012\\source_map.json",
+      "source_map_sha256": "19f81c4e4e76cf8f694304ec1a9b6d843fc69c1de551e265b94845281f87f0b3",
+      "strata": [
+        "issuer:0000104169",
+        "year:2022",
+        "extractor:item1a-dom-v2",
+        "heading:combined",
+        "character:no_c1_numeric",
+        "cleanup:standalone_page_number"
+      ],
+      "fills": [
+        "year:2022"
+      ],
+      "targeted_pending": false,
+      "decision": "pending",
+      "required_review_scope": "Original source/evidence boundary and cleanup inspection, with findings, reviewer role/date, exact candidate/source-map hashes and limitations. For samples selected to cover character conversion, explicitly inspect affected punctuation against source. Not a word-by-word audit or independent audit unless actually performed."
+    },
+    {
+      "accession": "0000200406-23-000016",
+      "ticker": "JNJ",
+      "filing_date": "2023-02-16",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/200406/000020040623000016/jnj-20230101.htm",
+      "candidate_path": "data\\history\\corpus_v2\\text\\0000200406\\0000200406-23-000016\\item1a.txt",
+      "candidate_sha256": "368b7ec21f893fcd203e6922595610569166ca1c8a29e4d28be04f62d8a1f5d0",
+      "source_map_path": "data\\history\\corpus_v2\\maps\\0000200406\\0000200406-23-000016\\source_map.json",
+      "source_map_sha256": "aa027883504edeb6979782d0dfdc4faee2684971408bd3f4061fbea5a4da14c4",
+      "strata": [
+        "issuer:0000200406",
+        "year:2023",
+        "extractor:item1a-dom-v2",
+        "heading:combined",
+        "character:no_c1_numeric",
+        "cleanup:standalone_page_number"
+      ],
+      "fills": [
+        "issuer:0000200406",
+        "year:2023"
+      ],
+      "targeted_pending": false,
+      "decision": "pending",
+      "required_review_scope": "Original source/evidence boundary and cleanup inspection, with findings, reviewer role/date, exact candidate/source-map hashes and limitations. For samples selected to cover character conversion, explicitly inspect affected punctuation against source. Not a word-by-word audit or independent audit unless actually performed."
+    },
+    {
+      "accession": "0000950170-24-075605",
+      "ticker": "ORCL",
+      "filing_date": "2024-06-20",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1341439/000095017024075605/orcl-20240531.htm",
+      "candidate_path": "data\\history\\corpus_v2\\text\\0001341439\\0000950170-24-075605\\item1a.txt",
+      "candidate_sha256": "710306d870b512962786903e68f2cce206ee2550d45ada60d8e4b4ca02733d95",
+      "source_map_path": "data\\history\\corpus_v2\\maps\\0001341439\\0000950170-24-075605\\source_map.json",
+      "source_map_sha256": "991f1d1fbf256ae7a4bf765d17ee00307d6817de834f6e5e0cea31a1df8d2c49",
+      "strata": [
+        "issuer:0001341439",
+        "year:2024",
+        "extractor:item1a-dom-v2",
+        "heading:combined",
+        "character:html5_c1_numeric",
+        "cleanup:navigation_label",
+        "cleanup:standalone_page_number"
+      ],
+      "fills": [
+        "character:html5_c1_numeric",
+        "cleanup:navigation_label",
+        "issuer:0001341439",
+        "year:2024"
+      ],
+      "targeted_pending": false,
+      "decision": "pending",
+      "required_review_scope": "Original source/evidence boundary and cleanup inspection, with findings, reviewer role/date, exact candidate/source-map hashes and limitations. For samples selected to cover character conversion, explicitly inspect affected punctuation against source. Not a word-by-word audit or independent audit unless actually performed."
+    },
+    {
+      "accession": "0000950170-25-100235",
+      "ticker": "MSFT",
+      "filing_date": "2025-07-30",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/789019/000095017025100235/msft-20250630.htm",
+      "candidate_path": "data\\history\\corpus_v2\\text\\0000789019\\0000950170-25-100235\\item1a.txt",
+      "candidate_sha256": "d476cc3109af3921ee54abbf35f61359f3535de46cc6e971e242e1c6db9eccb1",
+      "source_map_path": "data\\history\\corpus_v2\\maps\\0000789019\\0000950170-25-100235\\source_map.json",
+      "source_map_sha256": "2aac5c86ecb2872b29828789425e086b3e9804fd68ab920194647896a146a1ed",
+      "strata": [
+        "issuer:0000789019",
+        "year:2025",
+        "extractor:item1a-dom-v2",
+        "heading:combined",
+        "character:no_c1_numeric",
+        "cleanup:running_item_header",
+        "cleanup:running_part_header",
+        "cleanup:standalone_page_number"
+      ],
+      "fills": [
+        "cleanup:running_item_header",
+        "issuer:0000789019",
+        "year:2025"
+      ],
+      "targeted_pending": false,
+      "decision": "pending",
+      "required_review_scope": "Original source/evidence boundary and cleanup inspection, with findings, reviewer role/date, exact candidate/source-map hashes and limitations. For samples selected to cover character conversion, explicitly inspect affected punctuation against source. Not a word-by-word audit or independent audit unless actually performed."
+    },
+    {
+      "accession": "0000310158-26-000063",
+      "ticker": "MRK",
+      "filing_date": "2026-02-24",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/310158/000031015826000063/mrk-20251231.htm",
+      "candidate_path": "data\\history\\corpus_v2\\text\\0000310158\\0000310158-26-000063\\item1a.txt",
+      "candidate_sha256": "15d6f547365534af7a84e6c6a2580058033498cf453532baff12ae02336fdb8b",
+      "source_map_path": "data\\history\\corpus_v2\\maps\\0000310158\\0000310158-26-000063\\source_map.json",
+      "source_map_sha256": "855d1f92d476842ac95db877bd4d8ae8cab8fc5eb5b9c8cb5125d417b8c4ea79",
+      "strata": [
+        "issuer:0000310158",
+        "year:2026",
+        "extractor:item1a-dom-v2",
+        "heading:combined",
+        "character:no_c1_numeric",
+        "cleanup:navigation_label",
+        "cleanup:standalone_page_number"
+      ],
+      "fills": [
+        "cleanup:navigation_label",
+        "issuer:0000310158",
+        "year:2026"
+      ],
+      "targeted_pending": false,
+      "decision": "pending",
+      "required_review_scope": "Original source/evidence boundary and cleanup inspection, with findings, reviewer role/date, exact candidate/source-map hashes and limitations. For samples selected to cover character conversion, explicitly inspect affected punctuation against source. Not a word-by-word audit or independent audit unless actually performed."
+    }
+  ]
+}

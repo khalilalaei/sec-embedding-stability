@@ -1,0 +1,75 @@
+{
+  "model": {
+    "key": "e5",
+    "model_id": "intfloat/e5-base-v2",
+    "prefix": "query: ",
+    "max_length": 512,
+    "role": "Primary encoder; symmetric semantic similarity convention",
+    "revision": "f52bf8ec8c7124536f0efb74aca902b2995e5bcd",
+    "training_cutoff": "unknown; independently review training and fine-tuning documentation"
+  },
+  "at": "2026-11-14T15:49:51.845730+00:00",
+  "files": [
+    {
+      "path": "config.json",
+      "expected": "24b4776266ab6abf7a9d6672f42b77f06ef77b87",
+      "previous": "24b4776266ab6abf7a9d6672f42b77f06ef77b87",
+      "action": "verified_copy"
+    },
+    {
+      "path": "model.safetensors",
+      "expected": "d0d559c47d5f71b1d280b13b62a2657f3e3bc70c0786f9ab91a36545e6a8f693",
+      "previous": "fd46eb02d2935b4932165c3c0c46dddd6159c033d3dc18fe76fa0bce8ae8f516",
+      "action": "downloaded_to_separate_cache"
+    },
+    {
+      "path": "modules.json",
+      "expected": "ac2039abdf6ff023b27c919bb9675cfe378cb10f",
+      "previous": "c9cfa10846c71e0e696bf7a32f839ca563a68f0b",
+      "action": "downloaded_to_separate_cache"
+    },
+    {
+      "path": "README.md",
+      "expected": "8129f8744fe3605534961d7585b4826052818e49",
+      "previous": "8129f8744fe3605534961d7585b4826052818e49",
+      "action": "verified_copy"
+    },
+    {
+      "path": "sentence_bert_config.json",
+      "expected": "4eca68d85ecd3034cf4174d8a4033a75344ea62d",
+      "previous": "6067bc0d83cdb62561a6548bac013a220d968fb2",
+      "action": "downloaded_to_separate_cache"
+    },
+    {
+      "path": "special_tokens_map.json",
+      "expected": "a8b3208c2884c4efb86e49300fdd3dc877220cdf",
+      "previous": "a8b3208c2884c4efb86e49300fdd3dc877220cdf",
+      "action": "verified_copy"
+    },
+    {
+      "path": "tokenizer.json",
+      "expected": "688882a79f44442ddc1f60d70334a7ff5df0fb47",
+      "previous": "688882a79f44442ddc1f60d70334a7ff5df0fb47",
+      "action": "verified_copy"
+    },
+    {
+      "path": "tokenizer_config.json",
+      "expected": "8046d4d4aff4529a10e0ad47043bdabd6304fb58",
+      "previous": "8046d4d4aff4529a10e0ad47043bdabd6304fb58",
+      "action": "verified_copy"
+    },
+    {
+      "path": "vocab.txt",
+      "expected": "fb140275c155a9c7c5a3b3e0e77a9e839594a938",
+      "previous": "fb140275c155a9c7c5a3b3e0e77a9e839594a938",
+      "action": "verified_copy"
+    },
+    {
+      "path": "1_Pooling/config.json",
+      "expected": "2a824fa43c359360ecddb16808b539c6be892fef",
+      "previous": "5037586ef5626ed7f7d64601bf08ac7f925c0c31",
+      "action": "downloaded_to_separate_cache"
+    }
+  ],
+  "status": "verified"
+}

@@ -1,0 +1,708 @@
+{
+  "contract": {
+    "model": {
+      "key": "qwen",
+      "model_id": "Qwen/Qwen3-Embedding-0.6B",
+      "prefix": "Instruct: Represent this SEC filing passage for comparing companies by business activities and risk exposures.\nQuery: ",
+      "max_length": 32768,
+      "role": "LLM-based instruction-aware embedding comparator; symmetric instruction is a study choice",
+      "revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+      "training_cutoff": "unknown; independently review training and fine-tuning documentation"
+    },
+    "document": {
+      "ticker": "MSFT",
+      "cik": "0000789019",
+      "sector_pair": "technology",
+      "sec_name": "MICROSOFT CORP",
+      "sec_tickers": [
+        "MSFT"
+      ],
+      "document_id": "0001193125-26-323660",
+      "accession": "0001193125-26-323660",
+      "form": "10-K",
+      "filing_date": "2026-07-29",
+      "accepted_at": "2026-07-29T20:08:01.000Z",
+      "report_date": "2026-06-30",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm",
+      "raw_path": "data/raw/0000789019/filing.html",
+      "raw_sha256": "1794e4290cb6bb1c92eeb0d40d2f8cba113cb5afe717adbab2e043eaaaa08d56",
+      "submissions_path": "data/raw/0000789019/submissions.json",
+      "submissions_sha256": "5c93fe7c62627741a3bd1ff48b9ce38e68be07f03c0b452624316f68ba69b068",
+      "downloaded_at": "2026-11-03T13:27:48.965792+00:00",
+      "section": "Item 1A Risk Factors",
+      "review_status": "ai_assisted_passed",
+      "text_path": "data/text/extracted_v1/MSFT_item1a.txt",
+      "text_sha256": "3e56f1d26cb8d38defd2c714a5ecd564a02ca9257730cf741d267340d42f6d26",
+      "note": "Descriptive as-of-date pilot; availability lag and security mapping not approved for financial backtesting",
+      "extraction_version": "item1a-dom-v1",
+      "source_map_path": "data/extraction_v1/MSFT_source_map.json",
+      "source_map_sha256": "5fdad4192c627c4b9702d5d2ad951c01d19ccb9522f749265abdf8f6a2db3090",
+      "review_notes": "Original source hashes/identities, section boundaries, removed page artifacts and second-parser non-whitespace equality checked. Same-assistant AI review; no independent human or full semantic audit. Only descriptive pilot use.",
+      "review_scope": "descriptive_pilot_only",
+      "reviewer": "ChatGPT (AI-assisted source and boundary review)",
+      "reviewed_at": "2026-11-03",
+      "review_report_path": "data/extraction_v1/review.json",
+      "review_report_sha256": "1c1486e2e183e2527194d02b3de6c372dca0cbbdd18e3e595e406fb322f33c95"
+    },
+    "chunk_cache_key": "9a24da70b0172acd58e55275372da9d51765fe150431f7d14c033f945aa3afdd",
+    "chunk_cache_sha256": "ae2e10db0b5f4758ddae7bb4e591f4870307cdeace0d4cccb92e76d3315a6b7c",
+    "chunk_count": 82,
+    "budget": 192,
+    "dtype": "float32",
+    "batch_size": 1,
+    "cpu_threads": 2,
+    "dimension": 1024,
+    "pooling": {
+      "word_embedding_dimension": 1024,
+      "pooling_mode_cls_token": false,
+      "pooling_mode_mean_tokens": false,
+      "pooling_mode_max_tokens": false,
+      "pooling_mode_mean_sqrt_len_tokens": false,
+      "pooling_mode_weightedmean_tokens": false,
+      "pooling_mode_lasttoken": true,
+      "include_prompt": true
+    },
+    "modules": [
+      {
+        "idx": 0,
+        "name": "0",
+        "path": "",
+        "type": "sentence_transformers.models.Transformer"
+      },
+      {
+        "idx": 1,
+        "name": "1",
+        "path": "1_Pooling",
+        "type": "sentence_transformers.models.Pooling"
+      },
+      {
+        "idx": 2,
+        "name": "2",
+        "path": "2_Normalize",
+        "type": "sentence_transformers.models.Normalize"
+      }
+    ],
+    "chunk_normalization": "L2",
+    "document_aggregation": "equal mean of normalized chunks in float64, then L2 normalize",
+    "verification_sha256": "2a15380e1238adccf48cf921025820ff9fb4bc959dfd1adb730560f9e489fe09",
+    "script_sha256": "2eab51dbf1d254d05ba93b46bdcc378540df54911a7a372c8ed33b4e9b80e51d",
+    "helper_sha256": "48dc1b9e72015a5550c7fef69483fcd125a37954644d995041da82ebd82f0b98",
+    "scope": "one existing descriptive pilot section; no admission or financial evaluation"
+  },
+  "batches": [
+    {
+      "index": 0,
+      "file": "batch_0000.npy",
+      "sha256": "044e06f39d14da9e3938ae1ccbb10520b2bcaf4275eae412e14b845f95172030",
+      "tokens": 192,
+      "inference_seconds": 0.04958840000017517
+    },
+    {
+      "index": 1,
+      "file": "batch_0001.npy",
+      "sha256": "0bd8076dafeb7f6a3030ab331baa13c9b263564fa6bfbfb43fb59d28f27be32a",
+      "tokens": 192,
+      "inference_seconds": 0.04917390000082378
+    },
+    {
+      "index": 2,
+      "file": "batch_0002.npy",
+      "sha256": "ecb0082b30d09344ebeebd0e1d13df6ff150a01ff108830c2b19b8082022d3f0",
+      "tokens": 192,
+      "inference_seconds": 0.0545256999994308
+    },
+    {
+      "index": 3,
+      "file": "batch_0003.npy",
+      "sha256": "de9c8dd5cac2cde5e8b5b103aab19b62ce3002bfa1927aaf608fe34f854d17d8",
+      "tokens": 192,
+      "inference_seconds": 0.05241829999977199
+    },
+    {
+      "index": 4,
+      "file": "batch_0004.npy",
+      "sha256": "55b04946d128c3dbf97ed257f203db0aadd2bbb126a0be436146abf29f04350c",
+      "tokens": 192,
+      "inference_seconds": 0.050411999999596446
+    },
+    {
+      "index": 5,
+      "file": "batch_0005.npy",
+      "sha256": "a96eb62b6698a43da88f34d980b57fc940b5d5308225e07d834a2bf0c96da7c0",
+      "tokens": 192,
+      "inference_seconds": 0.05116760000055365
+    },
+    {
+      "index": 6,
+      "file": "batch_0006.npy",
+      "sha256": "f7f59e1b993baebe7aa51033aad7785c25495aff40e1de0d30ba5caaba81daef",
+      "tokens": 192,
+      "inference_seconds": 0.049362400000063644
+    },
+    {
+      "index": 7,
+      "file": "batch_0007.npy",
+      "sha256": "154fdea9092039c6117391ee64e55ee464feecfa33b0a921eaf32f5d0f2c0cc0",
+      "tokens": 192,
+      "inference_seconds": 0.048859300000003714
+    },
+    {
+      "index": 8,
+      "file": "batch_0008.npy",
+      "sha256": "c8c9ce7f18dc92c905fa9b9358e958d10bb188e06a41595bf1d25d034885cf2e",
+      "tokens": 192,
+      "inference_seconds": 0.048913200000242796
+    },
+    {
+      "index": 9,
+      "file": "batch_0009.npy",
+      "sha256": "7c1d9f26e14ed39e857e7dcfa19fcaeeb9be43d182e5f1b8271726bbb47b8f10",
+      "tokens": 192,
+      "inference_seconds": 0.05088470000009693
+    },
+    {
+      "index": 10,
+      "file": "batch_0010.npy",
+      "sha256": "85dc99ba6456d5fc82df482e9e9af9c20068a9adca1b276fedab32deffac232b",
+      "tokens": 192,
+      "inference_seconds": 0.07805830000052083
+    },
+    {
+      "index": 11,
+      "file": "batch_0011.npy",
+      "sha256": "3f09c4314012ec43797e6335dc777fefb0855cf45f0d8802afef768186c65d4c",
+      "tokens": 192,
+      "inference_seconds": 0.059066900000289024
+    },
+    {
+      "index": 12,
+      "file": "batch_0012.npy",
+      "sha256": "49dcfe7290dd2f7ce39974b925ef5631377c5c5eb4583a28d1d07854d62b44e4",
+      "tokens": 192,
+      "inference_seconds": 0.05171710000013263
+    },
+    {
+      "index": 13,
+      "file": "batch_0013.npy",
+      "sha256": "b67d0a80aa48fac9b998a637665fd84a7a7b3fb1019e10cea822c6669c9d8792",
+      "tokens": 192,
+      "inference_seconds": 0.05534819999957108
+    },
+    {
+      "index": 14,
+      "file": "batch_0014.npy",
+      "sha256": "3cc90f1ddb3d8cf04b1fc7945f50e2f279605ccb1aec86f57e4d33251a3c0f14",
+      "tokens": 192,
+      "inference_seconds": 0.05200330000025133
+    },
+    {
+      "index": 15,
+      "file": "batch_0015.npy",
+      "sha256": "988301c1d0b534e3b91f872db64d4a2b7d36d0cdc8e23f06e7e8d7306053457e",
+      "tokens": 192,
+      "inference_seconds": 0.053158499999881315
+    },
+    {
+      "index": 16,
+      "file": "batch_0016.npy",
+      "sha256": "3a6192dfd28a0d7218a1025d95b2a8aaf599838893333256ba419c2987313d61",
+      "tokens": 192,
+      "inference_seconds": 0.05017689999931463
+    },
+    {
+      "index": 17,
+      "file": "batch_0017.npy",
+      "sha256": "ceb07a035888f5418422b27ed717b2ae891b770a26260268999c8c63e2033e1b",
+      "tokens": 191,
+      "inference_seconds": 0.0545124999998734
+    },
+    {
+      "index": 18,
+      "file": "batch_0018.npy",
+      "sha256": "564c125d7028a9642c9ada2fb1270b4fc496c32ada8a3e0e6122198681f73c92",
+      "tokens": 192,
+      "inference_seconds": 0.05026689999976952
+    },
+    {
+      "index": 19,
+      "file": "batch_0019.npy",
+      "sha256": "97eab9e49e6abd130fa57f683c7d2f4bf577d79e8903f54571ca6a9b26fbdf67",
+      "tokens": 192,
+      "inference_seconds": 0.05043720000048779
+    },
+    {
+      "index": 20,
+      "file": "batch_0020.npy",
+      "sha256": "8e52caf82ab08f9bbe77f1b0fcdc72e22271240ce9ebbe396c8940e5062112c6",
+      "tokens": 192,
+      "inference_seconds": 0.050865000000158034
+    },
+    {
+      "index": 21,
+      "file": "batch_0021.npy",
+      "sha256": "b6c71a58889c497153051fb84692c3b7a82eadb34e871864d2331fdf08e3f1a3",
+      "tokens": 192,
+      "inference_seconds": 0.04965170000014041
+    },
+    {
+      "index": 22,
+      "file": "batch_0022.npy",
+      "sha256": "074f4f1f96628538a111d4659982d318a9f9d3f2445dee4e60d0f22595aa8a46",
+      "tokens": 192,
+      "inference_seconds": 0.05006240000057005
+    },
+    {
+      "index": 23,
+      "file": "batch_0023.npy",
+      "sha256": "756815678354163fe1f306c1d4d46fe2beb9cca56738b284476480a6255a4c88",
+      "tokens": 192,
+      "inference_seconds": 0.05221259999962058
+    },
+    {
+      "index": 24,
+      "file": "batch_0024.npy",
+      "sha256": "9c7e5b5c4f1ff3fcf2bde8213e2c7d7a927a45b177bfaddf8414efa3ef925d33",
+      "tokens": 192,
+      "inference_seconds": 0.050103400000807596
+    },
+    {
+      "index": 25,
+      "file": "batch_0025.npy",
+      "sha256": "91452b2b5dc0430579d62ccd45075abfd5c50c3218554b5cb484c3406c1ffb10",
+      "tokens": 192,
+      "inference_seconds": 0.048543400000198744
+    },
+    {
+      "index": 26,
+      "file": "batch_0026.npy",
+      "sha256": "4a07af38fe4081a9bc4aeb7da17862e79f996185b4d05fb757522a9adf1af298",
+      "tokens": 191,
+      "inference_seconds": 0.04887680000047112
+    },
+    {
+      "index": 27,
+      "file": "batch_0027.npy",
+      "sha256": "2fa42f747c338b48d7844a607b7e617f2e64765d48dacc26e1ec105368d8bd07",
+      "tokens": 192,
+      "inference_seconds": 0.051437999999507156
+    },
+    {
+      "index": 28,
+      "file": "batch_0028.npy",
+      "sha256": "7905fbc667218f115fd6a640a03e3d10097c2e929cd15f2cd091f698d7713ef6",
+      "tokens": 192,
+      "inference_seconds": 0.05080790000010893
+    },
+    {
+      "index": 29,
+      "file": "batch_0029.npy",
+      "sha256": "2681dcf00be05489e373b86f7d042e52eb02ba258e6172ecb292766d0b14bd1c",
+      "tokens": 192,
+      "inference_seconds": 0.048204799999439274
+    },
+    {
+      "index": 30,
+      "file": "batch_0030.npy",
+      "sha256": "f04198acfe12b4761161037b6237d6e18eec673fb3ea18ae51e6ed057fae3757",
+      "tokens": 192,
+      "inference_seconds": 0.04835649999949965
+    },
+    {
+      "index": 31,
+      "file": "batch_0031.npy",
+      "sha256": "e2961118b491aba5e523861c5e8731ae2f79d3002d901ec2367f17e6be8e30e0",
+      "tokens": 192,
+      "inference_seconds": 0.050394199999573175
+    },
+    {
+      "index": 32,
+      "file": "batch_0032.npy",
+      "sha256": "33fca6923d14f2d60c0506a6ab4cd6edd75f18bdc76a2f3c43f3dd1f0238c3f0",
+      "tokens": 192,
+      "inference_seconds": 0.05081289999998262
+    },
+    {
+      "index": 33,
+      "file": "batch_0033.npy",
+      "sha256": "4edb1e582af1417fd311c1e4f19330b1e0b1c9a0822d4c9c057a87881147cd82",
+      "tokens": 192,
+      "inference_seconds": 0.04969439999968017
+    },
+    {
+      "index": 34,
+      "file": "batch_0034.npy",
+      "sha256": "adac5ff81d4f272d0e5e27398911fbc3ae8afa982f3c42868f14400bde46d642",
+      "tokens": 192,
+      "inference_seconds": 0.05585429999973712
+    },
+    {
+      "index": 35,
+      "file": "batch_0035.npy",
+      "sha256": "036dc28a068fbdc53a54c3d54fb45f727cdfe12090ae7f948a5075ba51f8407a",
+      "tokens": 192,
+      "inference_seconds": 0.04831449999983306
+    },
+    {
+      "index": 36,
+      "file": "batch_0036.npy",
+      "sha256": "1de644d24908b4d0682a905d098ea63cdece066e539ce9d3db80ddcc43f29190",
+      "tokens": 192,
+      "inference_seconds": 0.05455000000074506
+    },
+    {
+      "index": 37,
+      "file": "batch_0037.npy",
+      "sha256": "83b8b7f553adfce1d62c367f3a3c4a1e3a73d2459228c663272cdd44dee1689d",
+      "tokens": 192,
+      "inference_seconds": 0.059740400000009686
+    },
+    {
+      "index": 38,
+      "file": "batch_0038.npy",
+      "sha256": "04e3ee73d29a707b3469ef70c43c72bee245c8ba1ea299e2fac5f173e10e9dcc",
+      "tokens": 192,
+      "inference_seconds": 0.0513213000003816
+    },
+    {
+      "index": 39,
+      "file": "batch_0039.npy",
+      "sha256": "e3270c021aaae31c57d7eaa43319ff9b723eeac4f5fd5ea7777cb6985b1fe5ce",
+      "tokens": 192,
+      "inference_seconds": 0.05299099999956525
+    },
+    {
+      "index": 40,
+      "file": "batch_0040.npy",
+      "sha256": "efdb7e2235e72030b26e878f540de0a7dedea59e6ae2c4a2fd3b9ec96f32ebaf",
+      "tokens": 191,
+      "inference_seconds": 0.047604299999875366
+    },
+    {
+      "index": 41,
+      "file": "batch_0041.npy",
+      "sha256": "aa1df0423136dc43005f8df565c7a39d7086dc28599a121405d3f7e43c55f72a",
+      "tokens": 192,
+      "inference_seconds": 0.05123199999979988
+    },
+    {
+      "index": 42,
+      "file": "batch_0042.npy",
+      "sha256": "de88c8a7ead453a3d2ffba19aedffd8116a6828de798ebd195b765d973e5cde4",
+      "tokens": 192,
+      "inference_seconds": 0.04917250000016793
+    },
+    {
+      "index": 43,
+      "file": "batch_0043.npy",
+      "sha256": "b7cfa0287e3c7e178ad2c6f603cb6c1aa187d3aef7f96e513607b65dde2dbc28",
+      "tokens": 192,
+      "inference_seconds": 0.048538600000028964
+    },
+    {
+      "index": 44,
+      "file": "batch_0044.npy",
+      "sha256": "b16490b3a09784b5a4a905b0dec0c27a26b978563fc74e41416be169eae74529",
+      "tokens": 192,
+      "inference_seconds": 0.05057850000048347
+    },
+    {
+      "index": 45,
+      "file": "batch_0045.npy",
+      "sha256": "c632704dc35b6dcc63b11e19ea0df3a3eb777c085290938ab851e036e9ba77ba",
+      "tokens": 192,
+      "inference_seconds": 0.04888539999956265
+    },
+    {
+      "index": 46,
+      "file": "batch_0046.npy",
+      "sha256": "5d492f5d62b589d46ff9afd071e6d140a116572db584564a80c65e9480bdd807",
+      "tokens": 191,
+      "inference_seconds": 0.05319899999994959
+    },
+    {
+      "index": 47,
+      "file": "batch_0047.npy",
+      "sha256": "9d0567c4c5c23cea8c231d58da16e025a22d7b7df418970788834e82c2d6ae06",
+      "tokens": 191,
+      "inference_seconds": 0.05193989999952464
+    },
+    {
+      "index": 48,
+      "file": "batch_0048.npy",
+      "sha256": "3213b533bfb7ccc3e5bf717b804fa87f28d28f41f76b68a7d4b52030f32d6a64",
+      "tokens": 192,
+      "inference_seconds": 0.05478600000060396
+    },
+    {
+      "index": 49,
+      "file": "batch_0049.npy",
+      "sha256": "5417edd748e7a596af202aa6fee7b70a372d26d46e84682685411a4f859005ba",
+      "tokens": 192,
+      "inference_seconds": 0.04944379999960802
+    },
+    {
+      "index": 50,
+      "file": "batch_0050.npy",
+      "sha256": "4f6603d5322c7abdf377d90cda26e888f8613ff0b00d2f9d450a11d76802698e",
+      "tokens": 192,
+      "inference_seconds": 0.049541400000634894
+    },
+    {
+      "index": 51,
+      "file": "batch_0051.npy",
+      "sha256": "1b2d5e77d48cfc8d016fa558a55abe53817de87dab6d2a8c4a424170457925bd",
+      "tokens": 192,
+      "inference_seconds": 0.04816140000002633
+    },
+    {
+      "index": 52,
+      "file": "batch_0052.npy",
+      "sha256": "f5860c09098f005a1d7e3409db0f694e12ff070571a6409017190c308d59c74c",
+      "tokens": 192,
+      "inference_seconds": 0.05854570000064996
+    },
+    {
+      "index": 53,
+      "file": "batch_0053.npy",
+      "sha256": "ca791ede4c3d4d9be636aa7a731a8d71b792e1c911c555e7a4fff5df99a2f690",
+      "tokens": 192,
+      "inference_seconds": 0.049057400000492635
+    },
+    {
+      "index": 54,
+      "file": "batch_0054.npy",
+      "sha256": "995a404c7feb83cb77970d96eacacdc067d4bbef496a1ea59a21b180295503d9",
+      "tokens": 192,
+      "inference_seconds": 0.04878960000041843
+    },
+    {
+      "index": 55,
+      "file": "batch_0055.npy",
+      "sha256": "ae564b03a6179926bc46083651108ceb377dade534d4cf40faaebdcb0aa64bf2",
+      "tokens": 192,
+      "inference_seconds": 0.04871089999960532
+    },
+    {
+      "index": 56,
+      "file": "batch_0056.npy",
+      "sha256": "04bb98139d7adb286fa76260b945edb9f1fd5e3c850831915c3b3e679833e52a",
+      "tokens": 192,
+      "inference_seconds": 0.04981760000009672
+    },
+    {
+      "index": 57,
+      "file": "batch_0057.npy",
+      "sha256": "83243216d7297da2179e559e121ab0c99ea316362eb4db26c569c5f3b030c5d4",
+      "tokens": 192,
+      "inference_seconds": 0.04786119999971561
+    },
+    {
+      "index": 58,
+      "file": "batch_0058.npy",
+      "sha256": "8ba6b17551c141d7f8c4617cc9b6c6256304a7de0285e0cccb171630929cf28e",
+      "tokens": 192,
+      "inference_seconds": 0.06210549999923387
+    },
+    {
+      "index": 59,
+      "file": "batch_0059.npy",
+      "sha256": "0fb94cb8317a4031468677b6b13841cc8926c0486d9b035a59d0fdec9e8240c3",
+      "tokens": 191,
+      "inference_seconds": 0.06260609999935696
+    },
+    {
+      "index": 60,
+      "file": "batch_0060.npy",
+      "sha256": "943b3bbfdba5fff69824c19af1062e278dcbc43fdb99f2debe301a2f33f00255",
+      "tokens": 192,
+      "inference_seconds": 0.04916040000080102
+    },
+    {
+      "index": 61,
+      "file": "batch_0061.npy",
+      "sha256": "97d726e3e76e7b489bcb79a465be0fa4d6c4ad088fa3a22cda70c7a837348126",
+      "tokens": 191,
+      "inference_seconds": 0.04861960000016552
+    },
+    {
+      "index": 62,
+      "file": "batch_0062.npy",
+      "sha256": "bcdee394cba36e8aa74528fd624bef98bee45f944f89ffa27e9dcc58d4255484",
+      "tokens": 192,
+      "inference_seconds": 0.055327500000203145
+    },
+    {
+      "index": 63,
+      "file": "batch_0063.npy",
+      "sha256": "f8c2c8eb3f1a7457875d10f189e1af63e91a487a1557000a0ac667f745295312",
+      "tokens": 192,
+      "inference_seconds": 0.0492285999998785
+    },
+    {
+      "index": 64,
+      "file": "batch_0064.npy",
+      "sha256": "68849f88ab383357a01b066346bfb55f99630ae3967472a6c2756fb8b6028b52",
+      "tokens": 192,
+      "inference_seconds": 0.049166499999955704
+    },
+    {
+      "index": 65,
+      "file": "batch_0065.npy",
+      "sha256": "4194edc74017f823d4958dbe466ff4e8de62aa71933bf751202271c39509d62a",
+      "tokens": 192,
+      "inference_seconds": 0.06308960000023944
+    },
+    {
+      "index": 66,
+      "file": "batch_0066.npy",
+      "sha256": "6a4c5700c16740269f7256df2aa9ad60d291b725dfcafddb0ac976babced7c5b",
+      "tokens": 187,
+      "inference_seconds": 0.04793840000002092
+    },
+    {
+      "index": 67,
+      "file": "batch_0067.npy",
+      "sha256": "a3f169922f46658b14458262a7bb4ffab764f30fe7d2f1840fcdbaf18a19c965",
+      "tokens": 192,
+      "inference_seconds": 0.04852389999996376
+    },
+    {
+      "index": 68,
+      "file": "batch_0068.npy",
+      "sha256": "179ef906737ac01da32228757e6ab4c2949734b7a1e3eeae56a013bebb3498d9",
+      "tokens": 192,
+      "inference_seconds": 0.04726399999981368
+    },
+    {
+      "index": 69,
+      "file": "batch_0069.npy",
+      "sha256": "9c0487ed6a3e2b41fed4c9d5aa4c72eea12dd09bc2136eef057a889bad9a76fa",
+      "tokens": 192,
+      "inference_seconds": 0.054769700000179
+    },
+    {
+      "index": 70,
+      "file": "batch_0070.npy",
+      "sha256": "6246556837b3c2ae6d4007962d8e49204f321b4476d29a9f2f0f722b8e8d6dc9",
+      "tokens": 192,
+      "inference_seconds": 0.06096510000043054
+    },
+    {
+      "index": 71,
+      "file": "batch_0071.npy",
+      "sha256": "6a7e77e439617e6f7a31a278350fcb3764e4a541c1e46bdd0c24492ca49047ad",
+      "tokens": 192,
+      "inference_seconds": 0.05448259999957372
+    },
+    {
+      "index": 72,
+      "file": "batch_0072.npy",
+      "sha256": "ac08703ee2802ad7809d6f7d1b4a7dbe7a38522b3075c17f61f317dc626a549d",
+      "tokens": 192,
+      "inference_seconds": 0.04808409999986907
+    },
+    {
+      "index": 73,
+      "file": "batch_0073.npy",
+      "sha256": "b221f37c5be2afffc5667e7d4eef1554d606f96f85d3f060b538ca886db333d9",
+      "tokens": 188,
+      "inference_seconds": 0.047694899999441986
+    },
+    {
+      "index": 74,
+      "file": "batch_0074.npy",
+      "sha256": "21b995b075b616d295aea2819f47aafb646d6eb6cb5e5987bb956716c1987a8c",
+      "tokens": 192,
+      "inference_seconds": 0.048548099999607075
+    },
+    {
+      "index": 75,
+      "file": "batch_0075.npy",
+      "sha256": "61f3269ff71c696bd7c11e10afb2854ba804067909a7d0ff69a81fbd3e2af077",
+      "tokens": 192,
+      "inference_seconds": 0.06781359999968117
+    },
+    {
+      "index": 76,
+      "file": "batch_0076.npy",
+      "sha256": "9679e92c1def6652e336a7afff904d82dd64c4a551d51b4141f5d734adfed3dd",
+      "tokens": 192,
+      "inference_seconds": 0.054038799999943876
+    },
+    {
+      "index": 77,
+      "file": "batch_0077.npy",
+      "sha256": "be0fe0880b2458404fc1adc1258831b0ed613fa59d1fc75e84bbd7811d2f7a59",
+      "tokens": 192,
+      "inference_seconds": 0.04818539999996574
+    },
+    {
+      "index": 78,
+      "file": "batch_0078.npy",
+      "sha256": "9e5603076edb6a8219dc706322a53e0ccd14cf1d258843133d8658564948c8a1",
+      "tokens": 192,
+      "inference_seconds": 0.07467079999969428
+    },
+    {
+      "index": 79,
+      "file": "batch_0079.npy",
+      "sha256": "5e4f5ba9be787267778d6ab9918a52f57a0c32fe6b7cdfbfa9b752042f4948ea",
+      "tokens": 192,
+      "inference_seconds": 0.054892999999538006
+    },
+    {
+      "index": 80,
+      "file": "batch_0080.npy",
+      "sha256": "f9de77a5ef8dcfe2830d574b5597d06476c31673a640e1fdd43f1665b898b58d",
+      "tokens": 188,
+      "inference_seconds": 0.05261030000019673
+    },
+    {
+      "index": 81,
+      "file": "batch_0081.npy",
+      "sha256": "7eaf5e82712024380ed53e77c1c79692caa69fb01b70ba2927c0ab180f60178b",
+      "tokens": 102,
+      "inference_seconds": 0.048663000000487955
+    }
+  ],
+  "sessions": [
+    {
+      "started_at": "2026-11-14T17:33:25.313968+00:00",
+      "first_batch": 0,
+      "runtime_pooling": {
+        "embedding_dimension": 1024,
+        "pooling_mode": "lasttoken",
+        "include_prompt": true
+      },
+      "model_load_seconds": 1.8697544999995444,
+      "warmup_seconds": 0.40401769999971293,
+      "checkpoint_loop_seconds": 13.694727400000374,
+      "peak_allocated_bytes": 2446091264,
+      "peak_reserved_bytes": 2472542208,
+      "torch": "2.14.1+cu130",
+      "cuda": "13.0",
+      "device": "NVIDIA GeForce RTX 3070",
+      "aggregation_and_batch_validation_seconds": 0.08538189999944734,
+      "completed_at": "2026-11-14T17:33:42.157759+00:00",
+      "telemetry_seconds": 8.73051609999402,
+      "saving_and_checkpoint_seconds": 0.782464600001731,
+      "inference_seconds": 4.287161500000366,
+      "runner_seconds": 28.906201699999656
+    }
+  ],
+  "status": "document_complete",
+  "document_sha256": "de0b5f5695082716e6106d3258f7acb4c9f63466abaa0ea858b9fc37346822b4",
+  "original_outputs_unchanged": true,
+  "inference_seconds": 4.287161500000366,
+  "validation": {
+    "full_contiguous_coverage": true,
+    "exact_token_counts": true,
+    "no_truncation": true,
+    "chunk_dimensions": 1024,
+    "finite_normalized_chunks": true,
+    "normalized_document": true,
+    "model_parameters_float32": true,
+    "chunk_dtype": "float32",
+    "document_dtype": "float64"
+  }
+}

@@ -1,6 +1,6 @@
 # Research roadmap: robustness and financial outcomes
 
-Current direction, November 27, 2026. This supersedes the immediate final-paper schedule in the November 14 three-week sprint. Preserve older plans as historical records.
+Current direction, December 1, 2026. This supersedes the immediate final-paper schedule in the November 14 three-week sprint. Preserve older plans as historical records.
 
 ## Objective
 
@@ -17,10 +17,10 @@ These are research directions, not a frozen or executed protocol. Faculty guidan
 
 ## Milestone 1: synchronize and establish the executable baseline
 
-- Push the local sprint branch, retaining all committed history.
-- Integrate this documentation update without overwriting local scientific code or QA policies.
+- Completed: local sprint through `569ac4a` published and integrated with the documentation, preserving both histories.
+- Bring the desktop checkout up to date without overwriting scientific code or QA policies.
 - Audit the tracked diff for secrets, raw/provider data, licensed data, environments and model weights.
-- Verify tests against the actual integrated checkout.
+- Integration source-snapshot verification: 153 Python tests passed; the historical 157-test Windows receipt remains separately attributed. No GPU or PowerShell runtime reproduction is implied.
 - Keep the evidence ledger synchronized with completed operations.
 
 ## Milestone 2: historical representations

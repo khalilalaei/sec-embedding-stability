@@ -1,0 +1,79 @@
+{
+    "scope":  "Final offline sampled-QA and conditional preparation; no outcomes or faculty endorsement",
+    "summary":  {
+                    "policy_id":  "sampling_qa_v1_2026-11-22",
+                    "candidates":  143,
+                    "automated_pass":  143,
+                    "policy_excluded":  14,
+                    "automated_failed":  0,
+                    "in_scope":  129,
+                    "scoped_human_reviewed":  6,
+                    "automated_only":  123,
+                    "text_qa_included":  0,
+                    "sample_complete":  false,
+                    "sample_missing_strata":  [
+                                                  "character:html5_c1_numeric",
+                                                  "cleanup:navigation_label",
+                                                  "cleanup:repeated_company_footer",
+                                                  "cleanup:repeated_report_footer",
+                                                  "cleanup:repeated_section_header",
+                                                  "cleanup:running_item_header",
+                                                  "cleanup:running_section_header",
+                                                  "issuer:0000018230",
+                                                  "issuer:0000200406",
+                                                  "issuer:0000310158",
+                                                  "issuer:0000789019",
+                                                  "issuer:0001341439",
+                                                  "year:2016",
+                                                  "year:2017",
+                                                  "year:2018",
+                                                  "year:2019",
+                                                  "year:2020",
+                                                  "year:2021",
+                                                  "year:2022",
+                                                  "year:2023",
+                                                  "year:2024",
+                                                  "year:2025",
+                                                  "year:2026"
+                                              ],
+                    "minimum_additional_reviews":  11,
+                    "quarantined_method_classes":  [
+
+                                                   ],
+                    "financial_admitted":  0,
+                    "runtime_seconds":  162.92797680000058
+                },
+    "policy_path":  "configs\\corpus_qa.sampling_v1.json",
+    "policy_sha256":  "39e55315ddb1e79f3a11e4857409568eabf4b88f89d8e32702d337e21d35fe1d",
+    "qa_receipt_path":  "data/history/sampling_qa_2026-11-22_v3/receipt.json",
+    "qa_receipt_sha256":  "e0568fd208f63e0686f3fca478b6e6eac55a242bef81d86e4fbcb35d40447927",
+    "qa_output_hashes":  {
+                             "candidate_ledger.json":  "5477c57663fa00dbe88c86a20f572172a38182e8bad2d1934f3938a889afe0c8",
+                             "minimum_review_batch.json":  "1eae2fc60093b3a0600fa67eedad55254d8f2a5876e1a6567918a709186a5112",
+                             "text_qa_corpus.json":  "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f",
+                             "offline_preparation.json":  "7ad64fef3f2c44a8fc0699d8795f392e4f180728fa8296afa8fe9695a770fb29"
+                         },
+    "limitations":  "Same-parser reconstruction and documented pattern checks; not independent semantic verification. Sample coverage is a quality gate, not statistical proof of document correctness. Original manifests/admission states are unchanged.",
+    "preparation_path":  "data/market/sampling_preparation_2026-11-22_v2",
+    "preparation_receipt_sha256":  "a6d4023b09e457cd81ac9a4c49629991f9dd6e0c619ea84f07324c58625bafd6",
+    "preparation_summary":  {
+                                "filings":  143,
+                                "conditional_in_scope":  129,
+                                "formations":  92,
+                                "issuers":  11,
+                                "conditional_assignments":  1012,
+                                "missing_candidate_assignments":  13,
+                                "mapping_window_pass":  999,
+                                "financial_eligible":  0,
+                                "returns_loaded":  false,
+                                "outcome_comparisons":  false
+                            },
+    "missing_assignment_explanation":  "13 JNJ slots January 2016-January 2017 remain empty because unresolved exhibits are excluded; no backfill",
+    "tests":  {
+                  "command":  ".venv/Scripts/python.exe -m unittest discover -s tests -q",
+                  "passed":  157,
+                  "seconds":  18.986
+              },
+    "scope_gate":  "General packet review cannot resolve targeted boundary anomaly; character conversion needs explicit source inspection",
+    "approvals":  "Only explicit user statements recorded; all new sample entries pending; availability rule proposed; financial eligibility false"
+}

@@ -3,6 +3,9 @@ __pycache__/
 .venv/
 .venv-gpu/
 .env
+.pgpass
+pgpass.conf
+*.pgpass
 *.egg-info/
 data/raw/
 data/text/
