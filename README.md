@@ -51,6 +51,8 @@ Stability outcomes are Spearman correlation of off-diagonal company similarities
 
 Evidence: [pilot report](reports/pilot_stability_2026-11-03.md), [comparison CSV](results/pilot_2026-11-03_complete/comparison_summary.csv), and [peer-count sensitivity](reports/peer_count_2026-11-03.md).
 
+A new [peer economics pilot](reports/pilot_peer_economics_results.md) compares industry recovery, return and variance rank correlations, and subsequent co-movement across all seven representations. TF–IDF recovered all 12 originally designated nearest partners. Trailing return-correlation peers led the text arms on average return rank IC and subsequent co-movement across three previously inspected windows.
+
 Earlier Yahoo-based risk diagnostics did **not establish incremental financial value**. In three already-inspected windows, the calibrated text methods did not beat a text-free diagonal-shrinkage control on aggregate portfolio/covariance losses. These are exploratory method-development results, not a fresh holdout. See [risk accuracy](reports/risk_accuracy_2026-11-14.md) and [calibration](reports/risk_calibration_2026-11-14.md).
 
 ## Research direction

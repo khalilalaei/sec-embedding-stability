@@ -1,0 +1,1133 @@
+{
+  "scope": "exploratory follow-up on frozen pilot configurations and previously inspected Yahoo windows",
+  "input_sha256": {
+    "results/pilot_2026-11-03_complete/verified_evidence.json": "eeee2707fba9245266990308eb3bb55eace0fc58d360ef0af4a4dfda11b08323",
+    "configs/universe.json": "aee8460a8f16c77c594126ad13c655f227265ad50dc086bacd51b382a18ea26c",
+    "results/market_audit_2026-11-14/audit_receipt.json": "77d894c58511b93e5f6f629aaaa0c5ff80538a9927c277ef27baa5d483cf47be",
+    "results/risk_accuracy_2026-11-14/windows.json": "d8b9a6993971d164a2fc7d71fbeaf0229c4b6d7dbd6ef663c43c0fb1614dbe17",
+    "results/risk_accuracy_2026-11-14/assumed_eligibility.json": "84690aeba8735d40da052aed601865910ceafab6bcac0aa0df0f9d8045e0c69f",
+    "reports/pilot_peer_economics_design.md": "ec07d63cdaeb310ef7b5ca3740867d7bcc6399fbb050a3c589355972692e50e0",
+    "yahoo_manifest": "51745c19fbe5e24984919fee3e4afba01c92c70e046c5996ead712aabc1a0012",
+    "yahoo_security_links.csv": "53ae7661e3906d056c1ec064195a53c4c2c7a0a498035df069cade91855e718b",
+    "yahoo_trading_calendar.csv": "ad78313d391ab18b78fe257e4e57e021ab1913e7113a18a9d0cd08df195ec502",
+    "yahoo_returns.csv": "f78b4feae1d42c211b90a670e57ab7837d36bbd4662e97c268b6f61486b1ebff",
+    "analysis_script": "ed0028779a992af474a7d417262b7bf74a1dcd4f8d95ea93d522ce49edddbdc2"
+  },
+  "tickers": [
+    "MSFT",
+    "ORCL",
+    "JPM",
+    "BAC",
+    "XOM",
+    "CVX",
+    "JNJ",
+    "MRK",
+    "CAT",
+    "DE",
+    "WMT",
+    "TGT"
+  ],
+  "windows": [
+    {
+      "candidate_month_end": "2026-07-31",
+      "decision_date": "2026-07-31",
+      "decision_close": "2026-07-31T20:00:00+00:00",
+      "train_start": "2025-07-31",
+      "train_end": "2026-07-31",
+      "test_start": "2026-08-03",
+      "test_end": "2026-08-31",
+      "train_days": 252,
+      "test_days": 21
+    },
+    {
+      "candidate_month_end": "2026-08-31",
+      "decision_date": "2026-08-31",
+      "decision_close": "2026-08-31T20:00:00+00:00",
+      "train_start": "2025-08-29",
+      "train_end": "2026-08-31",
+      "test_start": "2026-09-01",
+      "test_end": "2026-09-30",
+      "train_days": 252,
+      "test_days": 21
+    },
+    {
+      "candidate_month_end": "2026-09-30",
+      "decision_date": "2026-09-30",
+      "decision_close": "2026-09-30T20:00:00+00:00",
+      "train_start": "2025-09-30",
+      "train_end": "2026-09-30",
+      "test_start": "2026-10-01",
+      "test_end": "2026-10-29",
+      "train_days": 252,
+      "test_days": 21
+    }
+  ],
+  "stability": [
+    {
+      "a": "E5 192",
+      "b": "E5 320",
+      "similarity_spearman": 0.9915666423129111,
+      "top2_memberships_retained": 21,
+      "unchanged_firms": 9,
+      "changed_firms": [
+        "JNJ",
+        "CAT",
+        "TGT"
+      ]
+    },
+    {
+      "a": "E5 192",
+      "b": "BGE 192",
+      "similarity_spearman": 0.9798768395783324,
+      "top2_memberships_retained": 21,
+      "unchanged_firms": 10,
+      "changed_firms": [
+        "CAT",
+        "DE"
+      ]
+    },
+    {
+      "a": "E5 192",
+      "b": "BGE 320",
+      "similarity_spearman": 0.9724454649827786,
+      "top2_memberships_retained": 21,
+      "unchanged_firms": 9,
+      "changed_firms": [
+        "JNJ",
+        "CAT",
+        "DE"
+      ]
+    },
+    {
+      "a": "E5 192",
+      "b": "Qwen 192",
+      "similarity_spearman": 0.9682705354347146,
+      "top2_memberships_retained": 19,
+      "unchanged_firms": 7,
+      "changed_firms": [
+        "XOM",
+        "JNJ",
+        "MRK",
+        "CAT",
+        "DE"
+      ]
+    },
+    {
+      "a": "E5 192",
+      "b": "Qwen 320",
+      "similarity_spearman": 0.9524475524475525,
+      "top2_memberships_retained": 18,
+      "unchanged_firms": 6,
+      "changed_firms": [
+        "XOM",
+        "JNJ",
+        "MRK",
+        "CAT",
+        "DE",
+        "TGT"
+      ]
+    },
+    {
+      "a": "E5 192",
+      "b": "TF-IDF",
+      "similarity_spearman": 0.7175242667779983,
+      "top2_memberships_retained": 18,
+      "unchanged_firms": 6,
+      "changed_firms": [
+        "JPM",
+        "BAC",
+        "CVX",
+        "JNJ",
+        "MRK",
+        "CAT"
+      ]
+    },
+    {
+      "a": "E5 320",
+      "b": "BGE 192",
+      "similarity_spearman": 0.9726124621647012,
+      "top2_memberships_retained": 20,
+      "unchanged_firms": 9,
+      "changed_firms": [
+        "JNJ",
+        "DE",
+        "TGT"
+      ]
+    },
+    {
+      "a": "E5 320",
+      "b": "BGE 320",
+      "similarity_spearman": 0.9680200396618307,
+      "top2_memberships_retained": 21,
+      "unchanged_firms": 9,
+      "changed_firms": [
+        "JNJ",
+        "DE",
+        "TGT"
+      ]
+    },
+    {
+      "a": "E5 320",
+      "b": "Qwen 192",
+      "similarity_spearman": 0.9629683749086735,
+      "top2_memberships_retained": 19,
+      "unchanged_firms": 7,
+      "changed_firms": [
+        "XOM",
+        "JNJ",
+        "MRK",
+        "DE",
+        "TGT"
+      ]
+    },
+    {
+      "a": "E5 320",
+      "b": "Qwen 320",
+      "similarity_spearman": 0.956914727063981,
+      "top2_memberships_retained": 19,
+      "unchanged_firms": 7,
+      "changed_firms": [
+        "XOM",
+        "JNJ",
+        "MRK",
+        "DE",
+        "TGT"
+      ]
+    },
+    {
+      "a": "E5 320",
+      "b": "TF-IDF",
+      "similarity_spearman": 0.7392756497234111,
+      "top2_memberships_retained": 18,
+      "unchanged_firms": 6,
+      "changed_firms": [
+        "JPM",
+        "BAC",
+        "CVX",
+        "MRK",
+        "CAT",
+        "TGT"
+      ]
+    },
+    {
+      "a": "BGE 192",
+      "b": "BGE 320",
+      "similarity_spearman": 0.9954910760880912,
+      "top2_memberships_retained": 22,
+      "unchanged_firms": 10,
+      "changed_firms": [
+        "JNJ",
+        "DE"
+      ]
+    },
+    {
+      "a": "BGE 192",
+      "b": "Qwen 192",
+      "similarity_spearman": 0.9839265212399542,
+      "top2_memberships_retained": 19,
+      "unchanged_firms": 8,
+      "changed_firms": [
+        "XOM",
+        "JNJ",
+        "MRK",
+        "DE"
+      ]
+    },
+    {
+      "a": "BGE 192",
+      "b": "Qwen 320",
+      "similarity_spearman": 0.9738649410291202,
+      "top2_memberships_retained": 18,
+      "unchanged_firms": 7,
+      "changed_firms": [
+        "XOM",
+        "JNJ",
+        "MRK",
+        "DE",
+        "TGT"
+      ]
+    },
+    {
+      "a": "BGE 192",
+      "b": "TF-IDF",
+      "similarity_spearman": 0.7314267821730509,
+      "top2_memberships_retained": 16,
+      "unchanged_firms": 5,
+      "changed_firms": [
+        "JPM",
+        "BAC",
+        "CVX",
+        "JNJ",
+        "MRK",
+        "CAT",
+        "DE"
+      ]
+    },
+    {
+      "a": "BGE 320",
+      "b": "Qwen 192",
+      "similarity_spearman": 0.9812545663291933,
+      "top2_memberships_retained": 21,
+      "unchanged_firms": 9,
+      "changed_firms": [
+        "XOM",
+        "MRK",
+        "DE"
+      ]
+    },
+    {
+      "a": "BGE 320",
+      "b": "Qwen 320",
+      "similarity_spearman": 0.9752009184845007,
+      "top2_memberships_retained": 20,
+      "unchanged_firms": 8,
+      "changed_firms": [
+        "XOM",
+        "MRK",
+        "DE",
+        "TGT"
+      ]
+    },
+    {
+      "a": "BGE 320",
+      "b": "TF-IDF",
+      "similarity_spearman": 0.7476672581150193,
+      "top2_memberships_retained": 17,
+      "unchanged_firms": 5,
+      "changed_firms": [
+        "JPM",
+        "BAC",
+        "CVX",
+        "JNJ",
+        "MRK",
+        "CAT",
+        "DE"
+      ]
+    },
+    {
+      "a": "Qwen 192",
+      "b": "Qwen 320",
+      "similarity_spearman": 0.9900219183801274,
+      "top2_memberships_retained": 23,
+      "unchanged_firms": 11,
+      "changed_firms": [
+        "TGT"
+      ]
+    },
+    {
+      "a": "Qwen 192",
+      "b": "TF-IDF",
+      "similarity_spearman": 0.7302995511950737,
+      "top2_memberships_retained": 17,
+      "unchanged_firms": 5,
+      "changed_firms": [
+        "JPM",
+        "BAC",
+        "XOM",
+        "CVX",
+        "JNJ",
+        "CAT",
+        "DE"
+      ]
+    },
+    {
+      "a": "Qwen 320",
+      "b": "TF-IDF",
+      "similarity_spearman": 0.75163344118568,
+      "top2_memberships_retained": 16,
+      "unchanged_firms": 4,
+      "changed_firms": [
+        "JPM",
+        "BAC",
+        "XOM",
+        "CVX",
+        "JNJ",
+        "CAT",
+        "DE",
+        "TGT"
+      ]
+    }
+  ],
+  "industry": [
+    {
+      "arm": "E5 192",
+      "partner_top1": 10,
+      "partner_top2": 11,
+      "matched_pair_mean_rank_percentile": 0.8000000000000002,
+      "matching_reference_at_least_as_high": 1,
+      "matching_reference_count": 10395
+    },
+    {
+      "arm": "E5 320",
+      "partner_top1": 9,
+      "partner_top2": 11,
+      "matched_pair_mean_rank_percentile": 0.8102564102564104,
+      "matching_reference_at_least_as_high": 1,
+      "matching_reference_count": 10395
+    },
+    {
+      "arm": "BGE 192",
+      "partner_top1": 9,
+      "partner_top2": 10,
+      "matched_pair_mean_rank_percentile": 0.8102564102564104,
+      "matching_reference_at_least_as_high": 1,
+      "matching_reference_count": 10395
+    },
+    {
+      "arm": "BGE 320",
+      "partner_top1": 10,
+      "partner_top2": 11,
+      "matched_pair_mean_rank_percentile": 0.8230769230769232,
+      "matching_reference_at_least_as_high": 1,
+      "matching_reference_count": 10395
+    },
+    {
+      "arm": "Qwen 192",
+      "partner_top1": 11,
+      "partner_top2": 11,
+      "matched_pair_mean_rank_percentile": 0.8102564102564104,
+      "matching_reference_at_least_as_high": 1,
+      "matching_reference_count": 10395
+    },
+    {
+      "arm": "Qwen 320",
+      "partner_top1": 11,
+      "partner_top2": 11,
+      "matched_pair_mean_rank_percentile": 0.8205128205128206,
+      "matching_reference_at_least_as_high": 1,
+      "matching_reference_count": 10395
+    },
+    {
+      "arm": "TF-IDF",
+      "partner_top1": 12,
+      "partner_top2": 12,
+      "matched_pair_mean_rank_percentile": 0.9384615384615386,
+      "matching_reference_at_least_as_high": 1,
+      "matching_reference_count": 10395
+    }
+  ],
+  "financial_by_window": [
+    {
+      "sample": "original_12",
+      "decision": "2026-07-31",
+      "arm": "E5 192",
+      "return_rank_ic": 0.2521895286018047,
+      "variance_rank_ic": -0.042031588100300776,
+      "mean_peer_future_correlation": 0.25210027557955467,
+      "partial_rank_future_correlation": 0.136209198432886
+    },
+    {
+      "sample": "original_12",
+      "decision": "2026-07-31",
+      "arm": "E5 320",
+      "return_rank_ic": 0.0,
+      "variance_rank_ic": -0.2491243405669889,
+      "mean_peer_future_correlation": 0.22325199553376396,
+      "partial_rank_future_correlation": 0.1333522725502257
+    },
+    {
+      "sample": "original_12",
+      "decision": "2026-07-31",
+      "arm": "BGE 192",
+      "return_rank_ic": 0.22377622377622378,
+      "variance_rank_ic": -0.30069930069930073,
+      "mean_peer_future_correlation": 0.2108182944200553,
+      "partial_rank_future_correlation": 0.09972488426314534
+    },
+    {
+      "sample": "original_12",
+      "decision": "2026-07-31",
+      "arm": "BGE 320",
+      "return_rank_ic": 0.034965034965034975,
+      "variance_rank_ic": -0.32867132867132864,
+      "mean_peer_future_correlation": 0.1976922411208133,
+      "partial_rank_future_correlation": 0.1021883472574303
+    },
+    {
+      "sample": "original_12",
+      "decision": "2026-07-31",
+      "arm": "Qwen 192",
+      "return_rank_ic": 0.21678321678321683,
+      "variance_rank_ic": -0.4895104895104896,
+      "mean_peer_future_correlation": 0.18050887044453637,
+      "partial_rank_future_correlation": 0.08223087770138181
+    },
+    {
+      "sample": "original_12",
+      "decision": "2026-07-31",
+      "arm": "Qwen 320",
+      "return_rank_ic": 0.1398601398601399,
+      "variance_rank_ic": -0.46153846153846156,
+      "mean_peer_future_correlation": 0.1683274421877706,
+      "partial_rank_future_correlation": 0.08550591532828254
+    },
+    {
+      "sample": "original_12",
+      "decision": "2026-07-31",
+      "arm": "TF-IDF",
+      "return_rank_ic": -0.014010529366766925,
+      "variance_rank_ic": 0.143607926009361,
+      "mean_peer_future_correlation": 0.270743488428188,
+      "partial_rank_future_correlation": 0.18453515791718633
+    },
+    {
+      "sample": "original_12",
+      "decision": "2026-07-31",
+      "arm": "Trailing-correlation peers",
+      "return_rank_ic": 0.07017587058225039,
+      "variance_rank_ic": 0.11929897998982567,
+      "mean_peer_future_correlation": 0.34531475170442216,
+      "partial_rank_future_correlation": null
+    },
+    {
+      "sample": "original_12",
+      "decision": "2026-07-31",
+      "arm": "All other firms",
+      "return_rank_ic": -0.04195804195804196,
+      "variance_rank_ic": -0.7622377622377624,
+      "mean_peer_future_correlation": 0.051808383471687966,
+      "partial_rank_future_correlation": null
+    },
+    {
+      "sample": "original_12",
+      "decision": "2026-07-31",
+      "arm": "Own trailing history",
+      "return_rank_ic": 0.04195804195804196,
+      "variance_rank_ic": 0.7622377622377624,
+      "mean_peer_future_correlation": null,
+      "partial_rank_future_correlation": null
+    },
+    {
+      "sample": "without_XOM_11",
+      "decision": "2026-07-31",
+      "arm": "E5 192",
+      "return_rank_ic": 0.2779050490227052,
+      "variance_rank_ic": -0.13211879379767952,
+      "mean_peer_future_correlation": 0.1993260658928248,
+      "partial_rank_future_correlation": 0.13732500230048283
+    },
+    {
+      "sample": "without_XOM_11",
+      "decision": "2026-07-31",
+      "arm": "E5 320",
+      "return_rank_ic": 0.059361349447039004,
+      "variance_rank_ic": -0.31963803548405617,
+      "mean_peer_future_correlation": 0.1678552149337804,
+      "partial_rank_future_correlation": 0.132911141329478
+    },
+    {
+      "sample": "without_XOM_11",
+      "decision": "2026-07-31",
+      "arm": "BGE 192",
+      "return_rank_ic": 0.28181818181818186,
+      "variance_rank_ic": -0.3727272727272728,
+      "mean_peer_future_correlation": 0.14447992085992495,
+      "partial_rank_future_correlation": 0.08911461784603389
+    },
+    {
+      "sample": "without_XOM_11",
+      "decision": "2026-07-31",
+      "arm": "BGE 320",
+      "return_rank_ic": 0.09090909090909091,
+      "variance_rank_ic": -0.4272727272727273,
+      "mean_peer_future_correlation": 0.1301605899880246,
+      "partial_rank_future_correlation": 0.08838800271437043
+    },
+    {
+      "sample": "without_XOM_11",
+      "decision": "2026-07-31",
+      "arm": "Qwen 192",
+      "return_rank_ic": 0.26363636363636367,
+      "variance_rank_ic": -0.5,
+      "mean_peer_future_correlation": 0.12297119088302519,
+      "partial_rank_future_correlation": 0.06766014007738698
+    },
+    {
+      "sample": "without_XOM_11",
+      "decision": "2026-07-31",
+      "arm": "Qwen 320",
+      "return_rank_ic": 0.20000000000000004,
+      "variance_rank_ic": -0.5,
+      "mean_peer_future_correlation": 0.10968236005746249,
+      "partial_rank_future_correlation": 0.075001168866934
+    },
+    {
+      "sample": "without_XOM_11",
+      "decision": "2026-07-31",
+      "arm": "TF-IDF",
+      "return_rank_ic": -0.013667461427346159,
+      "variance_rank_ic": 0.086560589039859,
+      "mean_peer_future_correlation": 0.2098528597778879,
+      "partial_rank_future_correlation": 0.179104958753249
+    },
+    {
+      "sample": "without_XOM_11",
+      "decision": "2026-07-31",
+      "arm": "Trailing-correlation peers",
+      "return_rank_ic": 0.13698772949316693,
+      "variance_rank_ic": 0.03196380354840562,
+      "mean_peer_future_correlation": 0.2976171598852472,
+      "partial_rank_future_correlation": null
+    },
+    {
+      "sample": "without_XOM_11",
+      "decision": "2026-07-31",
+      "arm": "All other firms",
+      "return_rank_ic": -0.06363636363636364,
+      "variance_rank_ic": -0.7272727272727273,
+      "mean_peer_future_correlation": 0.05601679796852703,
+      "partial_rank_future_correlation": null
+    },
+    {
+      "sample": "without_XOM_11",
+      "decision": "2026-07-31",
+      "arm": "Own trailing history",
+      "return_rank_ic": 0.06363636363636364,
+      "variance_rank_ic": 0.7272727272727273,
+      "mean_peer_future_correlation": null,
+      "partial_rank_future_correlation": null
+    },
+    {
+      "sample": "original_12",
+      "decision": "2026-08-31",
+      "arm": "E5 192",
+      "return_rank_ic": 0.5008764248619176,
+      "variance_rank_ic": 0.39930008695285735,
+      "mean_peer_future_correlation": 0.3203514382104871,
+      "partial_rank_future_correlation": 0.19494025377600005
+    },
+    {
+      "sample": "original_12",
+      "decision": "2026-08-31",
+      "arm": "E5 320",
+      "return_rank_ic": 0.3789497011441521,
+      "variance_rank_ic": -0.09473742528603803,
+      "mean_peer_future_correlation": 0.2900178925864182,
+      "partial_rank_future_correlation": 0.19325626731619108
+    },
+    {
+      "sample": "original_12",
+      "decision": "2026-08-31",
+      "arm": "BGE 192",
+      "return_rank_ic": 0.2937062937062937,
+      "variance_rank_ic": -0.06993006993006995,
+      "mean_peer_future_correlation": 0.36646948622506725,
+      "partial_rank_future_correlation": 0.2506529779644662
+    },
+    {
+      "sample": "original_12",
+      "decision": "2026-08-31",
+      "arm": "BGE 320",
+      "return_rank_ic": 0.3426573426573427,
+      "variance_rank_ic": -0.07692307692307693,
+      "mean_peer_future_correlation": 0.3505972980843781,
+      "partial_rank_future_correlation": 0.26748048352081855
+    },
+    {
+      "sample": "original_12",
+      "decision": "2026-08-31",
+      "arm": "Qwen 192",
+      "return_rank_ic": 0.10489510489510491,
+      "variance_rank_ic": -0.1328671328671329,
+      "mean_peer_future_correlation": 0.3368149146834205,
+      "partial_rank_future_correlation": 0.21041820080541399
+    },
+    {
+      "sample": "original_12",
+      "decision": "2026-08-31",
+      "arm": "Qwen 320",
+      "return_rank_ic": 0.2027972027972028,
+      "variance_rank_ic": -0.15384615384615385,
+      "mean_peer_future_correlation": 0.3172177756477728,
+      "partial_rank_future_correlation": 0.2074380912416051
+    },
+    {
+      "sample": "original_12",
+      "decision": "2026-08-31",
+      "arm": "TF-IDF",
+      "return_rank_ic": 0.30472901372718064,
+      "variance_rank_ic": 0.17162898474289487,
+      "mean_peer_future_correlation": 0.28784669141378183,
+      "partial_rank_future_correlation": 0.2844896102597217
+    },
+    {
+      "sample": "original_12",
+      "decision": "2026-08-31",
+      "arm": "Trailing-correlation peers",
+      "return_rank_ic": 0.3894760817314897,
+      "variance_rank_ic": 0.26315951468343896,
+      "mean_peer_future_correlation": 0.36227325459359455,
+      "partial_rank_future_correlation": null
+    },
+    {
+      "sample": "original_12",
+      "decision": "2026-08-31",
+      "arm": "All other firms",
+      "return_rank_ic": 0.16783216783216784,
+      "variance_rank_ic": -0.6923076923076924,
+      "mean_peer_future_correlation": 0.11823135491760171,
+      "partial_rank_future_correlation": null
+    },
+    {
+      "sample": "original_12",
+      "decision": "2026-08-31",
+      "arm": "Own trailing history",
+      "return_rank_ic": -0.16783216783216784,
+      "variance_rank_ic": 0.6923076923076924,
+      "mean_peer_future_correlation": null,
+      "partial_rank_future_correlation": null
+    },
+    {
+      "sample": "without_XOM_11",
+      "decision": "2026-08-31",
+      "arm": "E5 192",
+      "return_rank_ic": 0.42824712472351295,
+      "variance_rank_ic": 0.523919354714936,
+      "mean_peer_future_correlation": 0.26350438598650955,
+      "partial_rank_future_correlation": 0.18452787311805915
+    },
+    {
+      "sample": "without_XOM_11",
+      "decision": "2026-08-31",
+      "arm": "E5 320",
+      "return_rank_ic": 0.33333680843337293,
+      "variance_rank_ic": -0.027397545898633392,
+      "mean_peer_future_correlation": 0.230413245305707,
+      "partial_rank_future_correlation": 0.15783961051719553
+    },
+    {
+      "sample": "without_XOM_11",
+      "decision": "2026-08-31",
+      "arm": "BGE 192",
+      "return_rank_ic": 0.20000000000000004,
+      "variance_rank_ic": 0.06363636363636364,
+      "mean_peer_future_correlation": 0.31729695708078465,
+      "partial_rank_future_correlation": 0.20153807348773103
+    },
+    {
+      "sample": "without_XOM_11",
+      "decision": "2026-08-31",
+      "arm": "BGE 320",
+      "return_rank_ic": 0.3454545454545455,
+      "variance_rank_ic": 0.0,
+      "mean_peer_future_correlation": 0.29998184274548734,
+      "partial_rank_future_correlation": 0.21322373867123007
+    },
+    {
+      "sample": "without_XOM_11",
+      "decision": "2026-08-31",
+      "arm": "Qwen 192",
+      "return_rank_ic": 0.20909090909090913,
+      "variance_rank_ic": -0.13636363636363638,
+      "mean_peer_future_correlation": 0.31031867963166443,
+      "partial_rank_future_correlation": 0.16424555344283243
+    },
+    {
+      "sample": "without_XOM_11",
+      "decision": "2026-08-31",
+      "arm": "Qwen 320",
+      "return_rank_ic": 0.2545454545454546,
+      "variance_rank_ic": -0.1272727272727273,
+      "mean_peer_future_correlation": 0.28893998250186703,
+      "partial_rank_future_correlation": 0.1273476403328449
+    },
+    {
+      "sample": "without_XOM_11",
+      "decision": "2026-08-31",
+      "arm": "TF-IDF",
+      "return_rank_ic": 0.20956774188597443,
+      "variance_rank_ic": 0.1913444599828462,
+      "mean_peer_future_correlation": 0.23152663546847319,
+      "partial_rank_future_correlation": 0.15982282021484528
+    },
+    {
+      "sample": "without_XOM_11",
+      "decision": "2026-08-31",
+      "arm": "Trailing-correlation peers",
+      "return_rank_ic": 0.3287705507836007,
+      "variance_rank_ic": 0.4200957037790453,
+      "mean_peer_future_correlation": 0.2962471564483131,
+      "partial_rank_future_correlation": null
+    },
+    {
+      "sample": "without_XOM_11",
+      "decision": "2026-08-31",
+      "arm": "All other firms",
+      "return_rank_ic": 0.17272727272727276,
+      "variance_rank_ic": -0.7545454545454545,
+      "mean_peer_future_correlation": 0.1507650916841681,
+      "partial_rank_future_correlation": null
+    },
+    {
+      "sample": "without_XOM_11",
+      "decision": "2026-08-31",
+      "arm": "Own trailing history",
+      "return_rank_ic": -0.17272727272727276,
+      "variance_rank_ic": 0.7545454545454545,
+      "mean_peer_future_correlation": null,
+      "partial_rank_future_correlation": null
+    },
+    {
+      "sample": "original_12",
+      "decision": "2026-09-30",
+      "arm": "E5 192",
+      "return_rank_ic": -0.08406317620060155,
+      "variance_rank_ic": -0.16462372005951137,
+      "mean_peer_future_correlation": 0.2082264153423429,
+      "partial_rank_future_correlation": -0.1033812586693223
+    },
+    {
+      "sample": "original_12",
+      "decision": "2026-09-30",
+      "arm": "E5 320",
+      "return_rank_ic": -0.056140696465800305,
+      "variance_rank_ic": -0.3228090046783518,
+      "mean_peer_future_correlation": 0.14483356015879378,
+      "partial_rank_future_correlation": -0.12950572141885225
+    },
+    {
+      "sample": "original_12",
+      "decision": "2026-09-30",
+      "arm": "BGE 192",
+      "return_rank_ic": -0.006993006993006993,
+      "variance_rank_ic": -0.6013986013986015,
+      "mean_peer_future_correlation": 0.2207715529218803,
+      "partial_rank_future_correlation": -0.1219462621079024
+    },
+    {
+      "sample": "original_12",
+      "decision": "2026-09-30",
+      "arm": "BGE 320",
+      "return_rank_ic": 0.006993006993006993,
+      "variance_rank_ic": -0.5664335664335665,
+      "mean_peer_future_correlation": 0.18440970048932037,
+      "partial_rank_future_correlation": -0.13575158130626847
+    },
+    {
+      "sample": "original_12",
+      "decision": "2026-09-30",
+      "arm": "Qwen 192",
+      "return_rank_ic": -0.02097902097902098,
+      "variance_rank_ic": -0.7412587412587414,
+      "mean_peer_future_correlation": 0.15710626669827424,
+      "partial_rank_future_correlation": -0.1194686869443202
+    },
+    {
+      "sample": "original_12",
+      "decision": "2026-09-30",
+      "arm": "Qwen 320",
+      "return_rank_ic": 0.02097902097902098,
+      "variance_rank_ic": -0.7272727272727274,
+      "mean_peer_future_correlation": 0.13171232632911362,
+      "partial_rank_future_correlation": -0.13051793187867716
+    },
+    {
+      "sample": "original_12",
+      "decision": "2026-09-30",
+      "arm": "TF-IDF",
+      "return_rank_ic": -0.2241684698682708,
+      "variance_rank_ic": -0.014010529366766925,
+      "mean_peer_future_correlation": 0.1348183034019684,
+      "partial_rank_future_correlation": -0.14539929506261445
+    },
+    {
+      "sample": "original_12",
+      "decision": "2026-09-30",
+      "arm": "Trailing-correlation peers",
+      "return_rank_ic": 0.2882289622262841,
+      "variance_rank_ic": 0.007029974688445953,
+      "mean_peer_future_correlation": 0.31150832914711385,
+      "partial_rank_future_correlation": null
+    },
+    {
+      "sample": "original_12",
+      "decision": "2026-09-30",
+      "arm": "All other firms",
+      "return_rank_ic": -0.04895104895104895,
+      "variance_rank_ic": -0.41958041958041964,
+      "mean_peer_future_correlation": 0.014895686912505588,
+      "partial_rank_future_correlation": null
+    },
+    {
+      "sample": "original_12",
+      "decision": "2026-09-30",
+      "arm": "Own trailing history",
+      "return_rank_ic": 0.04895104895104895,
+      "variance_rank_ic": 0.41958041958041964,
+      "mean_peer_future_correlation": null,
+      "partial_rank_future_correlation": null
+    },
+    {
+      "sample": "without_XOM_11",
+      "decision": "2026-09-30",
+      "arm": "E5 192",
+      "return_rank_ic": -0.30979579235317956,
+      "variance_rank_ic": -0.3143516128289616,
+      "mean_peer_future_correlation": 0.12878198503989763,
+      "partial_rank_future_correlation": -0.08015399467798186
+    },
+    {
+      "sample": "without_XOM_11",
+      "decision": "2026-09-30",
+      "arm": "E5 320",
+      "return_rank_ic": -0.27397545898633385,
+      "variance_rank_ic": -0.46119202262699543,
+      "mean_peer_future_correlation": 0.059626143021480414,
+      "partial_rank_future_correlation": -0.10345119959617928
+    },
+    {
+      "sample": "without_XOM_11",
+      "decision": "2026-09-30",
+      "arm": "BGE 192",
+      "return_rank_ic": -0.10000000000000002,
+      "variance_rank_ic": -0.7272727272727273,
+      "mean_peer_future_correlation": 0.16080893857107043,
+      "partial_rank_future_correlation": -0.10750139150632561
+    },
+    {
+      "sample": "without_XOM_11",
+      "decision": "2026-09-30",
+      "arm": "BGE 320",
+      "return_rank_ic": -0.08181818181818183,
+      "variance_rank_ic": -0.7090909090909092,
+      "mean_peer_future_correlation": 0.12114146319009596,
+      "partial_rank_future_correlation": -0.11473529813534133
+    },
+    {
+      "sample": "without_XOM_11",
+      "decision": "2026-09-30",
+      "arm": "Qwen 192",
+      "return_rank_ic": -0.09090909090909091,
+      "variance_rank_ic": -0.7545454545454545,
+      "mean_peer_future_correlation": 0.10780366185362057,
+      "partial_rank_future_correlation": -0.09590460615270213
+    },
+    {
+      "sample": "without_XOM_11",
+      "decision": "2026-09-30",
+      "arm": "Qwen 320",
+      "return_rank_ic": -0.03636363636363637,
+      "variance_rank_ic": -0.7818181818181819,
+      "mean_peer_future_correlation": 0.08010118145089987,
+      "partial_rank_future_correlation": -0.11420926997352046
+    },
+    {
+      "sample": "without_XOM_11",
+      "decision": "2026-09-30",
+      "arm": "TF-IDF",
+      "return_rank_ic": -0.1913444599828462,
+      "variance_rank_ic": -0.11845133237033335,
+      "mean_peer_future_correlation": 0.06704175727662108,
+      "partial_rank_future_correlation": -0.15408246219508062
+    },
+    {
+      "sample": "without_XOM_11",
+      "decision": "2026-09-30",
+      "arm": "Trailing-correlation peers",
+      "return_rank_ic": 0.16934037482871675,
+      "variance_rank_ic": -0.10526563840704016,
+      "mean_peer_future_correlation": 0.27062657464895473,
+      "partial_rank_future_correlation": null
+    },
+    {
+      "sample": "without_XOM_11",
+      "decision": "2026-09-30",
+      "arm": "All other firms",
+      "return_rank_ic": 0.0,
+      "variance_rank_ic": -0.44545454545454555,
+      "mean_peer_future_correlation": 0.01897465703595922,
+      "partial_rank_future_correlation": null
+    },
+    {
+      "sample": "without_XOM_11",
+      "decision": "2026-09-30",
+      "arm": "Own trailing history",
+      "return_rank_ic": 0.0,
+      "variance_rank_ic": 0.44545454545454555,
+      "mean_peer_future_correlation": null,
+      "partial_rank_future_correlation": null
+    }
+  ],
+  "financial_equal_window_means": [
+    {
+      "sample": "original_12",
+      "arm": "E5 192",
+      "window_count": 3,
+      "return_rank_ic": 0.22300092575437358,
+      "variance_rank_ic": 0.0642149262643484,
+      "mean_peer_future_correlation": 0.2602260430441282,
+      "partial_rank_future_correlation": 0.07592273117985458
+    },
+    {
+      "sample": "original_12",
+      "arm": "E5 320",
+      "window_count": 3,
+      "return_rank_ic": 0.10760300155945061,
+      "variance_rank_ic": -0.22222359017712623,
+      "mean_peer_future_correlation": 0.21936781609299197,
+      "partial_rank_future_correlation": 0.06570093948252152
+    },
+    {
+      "sample": "original_12",
+      "arm": "BGE 192",
+      "window_count": 3,
+      "return_rank_ic": 0.17016317016317017,
+      "variance_rank_ic": -0.32400932400932403,
+      "mean_peer_future_correlation": 0.2660197778556676,
+      "partial_rank_future_correlation": 0.07614386670656971
+    },
+    {
+      "sample": "original_12",
+      "arm": "BGE 320",
+      "window_count": 3,
+      "return_rank_ic": 0.12820512820512822,
+      "variance_rank_ic": -0.32400932400932403,
+      "mean_peer_future_correlation": 0.24423307989817059,
+      "partial_rank_future_correlation": 0.07797241649066013
+    },
+    {
+      "sample": "original_12",
+      "arm": "Qwen 192",
+      "window_count": 3,
+      "return_rank_ic": 0.10023310023310024,
+      "variance_rank_ic": -0.4545454545454546,
+      "mean_peer_future_correlation": 0.22481001727541036,
+      "partial_rank_future_correlation": 0.05772679718749186
+    },
+    {
+      "sample": "original_12",
+      "arm": "Qwen 320",
+      "window_count": 3,
+      "return_rank_ic": 0.12121212121212123,
+      "variance_rank_ic": -0.44755244755244766,
+      "mean_peer_future_correlation": 0.20575251472155234,
+      "partial_rank_future_correlation": 0.05414202489707015
+    },
+    {
+      "sample": "original_12",
+      "arm": "TF-IDF",
+      "window_count": 3,
+      "return_rank_ic": 0.022183338164047633,
+      "variance_rank_ic": 0.10040879379516299,
+      "mean_peer_future_correlation": 0.23113616108131277,
+      "partial_rank_future_correlation": 0.10787515770476452
+    },
+    {
+      "sample": "original_12",
+      "arm": "Trailing-correlation peers",
+      "window_count": 3,
+      "return_rank_ic": 0.24929363818000805,
+      "variance_rank_ic": 0.12982948978723688,
+      "mean_peer_future_correlation": 0.3396987784817102,
+      "partial_rank_future_correlation": null
+    },
+    {
+      "sample": "original_12",
+      "arm": "All other firms",
+      "window_count": 3,
+      "return_rank_ic": 0.025641025641025644,
+      "variance_rank_ic": -0.6247086247086248,
+      "mean_peer_future_correlation": 0.06164514176726509,
+      "partial_rank_future_correlation": null
+    },
+    {
+      "sample": "original_12",
+      "arm": "Own trailing history",
+      "window_count": 3,
+      "return_rank_ic": -0.025641025641025644,
+      "variance_rank_ic": 0.6247086247086248,
+      "mean_peer_future_correlation": null,
+      "partial_rank_future_correlation": null
+    },
+    {
+      "sample": "without_XOM_11",
+      "arm": "E5 192",
+      "window_count": 3,
+      "return_rank_ic": 0.13211879379767955,
+      "variance_rank_ic": 0.025816316029431612,
+      "mean_peer_future_correlation": 0.19720414563974398,
+      "partial_rank_future_correlation": 0.08056629358018673
+    },
+    {
+      "sample": "without_XOM_11",
+      "arm": "E5 320",
+      "window_count": 3,
+      "return_rank_ic": 0.0395742329646927,
+      "variance_rank_ic": -0.26940920133656165,
+      "mean_peer_future_correlation": 0.1526315344203226,
+      "partial_rank_future_correlation": 0.06243318408349809
+    },
+    {
+      "sample": "without_XOM_11",
+      "arm": "BGE 192",
+      "window_count": 3,
+      "return_rank_ic": 0.1272727272727273,
+      "variance_rank_ic": -0.34545454545454546,
+      "mean_peer_future_correlation": 0.20752860550392668,
+      "partial_rank_future_correlation": 0.06105043327581311
+    },
+    {
+      "sample": "without_XOM_11",
+      "arm": "BGE 320",
+      "window_count": 3,
+      "return_rank_ic": 0.11818181818181818,
+      "variance_rank_ic": -0.37878787878787884,
+      "mean_peer_future_correlation": 0.18376129864120264,
+      "partial_rank_future_correlation": 0.06229214775008638
+    },
+    {
+      "sample": "without_XOM_11",
+      "arm": "Qwen 192",
+      "window_count": 3,
+      "return_rank_ic": 0.1272727272727273,
+      "variance_rank_ic": -0.4636363636363636,
+      "mean_peer_future_correlation": 0.18036451078943672,
+      "partial_rank_future_correlation": 0.04533369578917242
+    },
+    {
+      "sample": "without_XOM_11",
+      "arm": "Qwen 320",
+      "window_count": 3,
+      "return_rank_ic": 0.1393939393939394,
+      "variance_rank_ic": -0.4696969696969697,
+      "mean_peer_future_correlation": 0.15957450800340978,
+      "partial_rank_future_correlation": 0.029379846408752814
+    },
+    {
+      "sample": "without_XOM_11",
+      "arm": "TF-IDF",
+      "window_count": 3,
+      "return_rank_ic": 0.0015186068252606988,
+      "variance_rank_ic": 0.05315123888412395,
+      "mean_peer_future_correlation": 0.16947375084099406,
+      "partial_rank_future_correlation": 0.061615105591004554
+    },
+    {
+      "sample": "without_XOM_11",
+      "arm": "Trailing-correlation peers",
+      "window_count": 3,
+      "return_rank_ic": 0.2116995517018281,
+      "variance_rank_ic": 0.11559795630680358,
+      "mean_peer_future_correlation": 0.288163630327505,
+      "partial_rank_future_correlation": null
+    },
+    {
+      "sample": "without_XOM_11",
+      "arm": "All other firms",
+      "window_count": 3,
+      "return_rank_ic": 0.03636363636363637,
+      "variance_rank_ic": -0.6424242424242425,
+      "mean_peer_future_correlation": 0.07525218222955145,
+      "partial_rank_future_correlation": null
+    },
+    {
+      "sample": "without_XOM_11",
+      "arm": "Own trailing history",
+      "window_count": 3,
+      "return_rank_ic": -0.03636363636363637,
+      "variance_rank_ic": 0.6424242424242425,
+      "mean_peer_future_correlation": null,
+      "partial_rank_future_correlation": null
+    }
+  ]
+}
