@@ -1,3 +1,5 @@
+> **Navigation update — December 1, 2026:** [RESEARCH_ROADMAP.md](RESEARCH_ROADMAP.md) is the concise current roadmap and [CURRENT_RESEARCH_STATUS.md](CURRENT_RESEARCH_STATUS.md) tracks evidence. The amendments and original plan below remain preserved. The next authorized processing task is provisional historical embeddings with truthful pending-QA labels; no financial outcomes are authorized by this integration.
+
 # Research roadmap: December progress milestone and next quarter
 
 **QA amendment:** project-owner-authorized [sampling policy](CORPUS_QA_POLICY.md) replaces blanket individual review with every-candidate automated checks, targeted anomalies and reproducible issuer/year/method sample coverage. No faculty endorsement. Continue offline preparation without JNJ exhibits/XOM and preserve review labels. Text QA and [proposed acceptance availability](ACCEPTANCE_AVAILABILITY_PROPOSAL.md) are separate; no outcome comparisons until remaining gates. This supersedes conflicting review/next-action wording below; prior file archived in history/pre_sampling_qa_2026-11-22.

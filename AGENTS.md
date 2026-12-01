@@ -1,6 +1,6 @@
 # SEC embedding stability research
 
-Independent project owned by Khalil Alaei. Read docs/LOCAL_CODEX_HANDOFF.md and docs/THREE_WEEK_SPRINT.md before changing the research workflow. Faculty direction updated November 22, 2026: returns primary, volatility secondary, covariance a secondary extension; robustness across models/processing remains central. December 5 is a progress milestone; research continues next quarter. No guaranteed publication or positive performance.
+Independent project owned by Khalil Alaei. Read docs/CURRENT_RESEARCH_STATUS.md, docs/RESEARCH_ROADMAP.md and docs/LOCAL_CODEX_HANDOFF.md before changing the research workflow. docs/THREE_WEEK_SPRINT.md preserves historical plans and amendments. Faculty direction updated November 22, 2026: returns primary, volatility secondary, covariance a secondary extension; robustness across models/processing remains central. December 5 is a progress milestone; research continues next quarter. No guaranteed publication or positive performance.
 
 ## Work autonomously within the requested task
 
@@ -22,6 +22,8 @@ Use local code and terminal tools to implement, test and execute authorized reve
 ## Environment and execution
 
 Windows project currently uses .venv (CPU Python 3.11.9) and .venv-gpu (CUDA). Recreate environments on a new computer; do not assume copied environments are portable. Confirm actual GPU/VRAM with nvidia-smi and torch. Run SEC requests sequentially under the existing delay/contact policy. Do not bypass a provider block.
+
+Preserve the desktop's verified 100 W GPU cap before inference, one model/process, float32, batch size 1 and two CPU threads. Provisional historical embeddings are authorized on explicitly labeled in-scope candidates before financial qualification, without bypassing financial-use gates or mislabeling human review. Check actual completed jobs before launching work; the 129-document historical run was not started in the last confirmed researcher update.
 
 Run meaningful tests for changed behavior: python -m unittest discover -s tests -q. Use the explicit environment python executable in PowerShell. Do not repeatedly rerun expensive inference unless changes or failures justify it. Use checkpoints/caches and log runtime/chunks/peak VRAM so scale estimates are measured.
 
