@@ -17,7 +17,11 @@ The exploratory CRSP forecast pilot and historical embedding stability run are c
 | CRSP pilot | 11 firms, 352 evaluation rows across 32 dates; eight matched ridge models | Retrieve and validate a broader historical CRSP frame |
 | Pilot finding | Trailing-price-peer ridge had the lowest average MSE, including every single-date omission | Test that ordering on the broader cohort |
 
-The December pilot commits and licensed inputs remain on the researcher's desktop. The published report uses the run's reported aggregates. See the [expansion runbook](docs/EXPANDED_CRSP_REPLICATION.md) for the first WRDS metadata job.
+**In progress.** The researcher has started the WRDS job for the broader historical security frame and dated issuer links. The expanded sample counts and forecast results are pending. See the [expansion runbook](docs/EXPANDED_CRSP_REPLICATION.md).
+
+**Pilot result.** Trailing-price-peer ridge had an MSE of **0.006910061**, versus **0.006920845** for price-only ridge. All six text variants had higher MSE than trailing-price peers, including after any single date was omitted. The figures are exploratory results from the local run. See the [full model table and date diagnostics](reports/crsp_return_pilot_results.md).
+
+The December pilot code and execution commits are still on the researcher's desktop as of this update. Commit intended code, tests, documentation and permitted aggregate summaries to the sprint branch, then push the branch to GitHub. Keep licensed CRSP data, credentials, model caches, vectors and row-level predictions in ignored local storage. See [local synchronization](docs/SYNC_LOCAL_PROGRESS.md).
 
 ## Models and stability measurements
 
