@@ -1,5 +1,7 @@
 # CRSP return pilot review worksheet
 
+The exploratory pilot now uses automated text QA. This worksheet preserves the earlier review evidence and sampled human-review scope. [Current pilot decision packet](crsp_return_feasibility_decisions_2026-12-02.md)
+
 Record the scope you actually checked and any findings. The 11 entries below are the outstanding reviews in the saved minimum batch. The existing six scoped reviews remain as recorded. XOM and the two JNJ exhibits remain excluded. [Decision packet](crsp_return_feasibility_decisions_2026-12-02.md) · [Minimum batch and exact hashes](../results/sampling_qa_2026-11-22_v2/minimum_review_batch.json)
 
 ## Filing review

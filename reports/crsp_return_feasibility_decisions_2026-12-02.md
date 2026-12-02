@@ -1,5 +1,24 @@
 # CRSP return feasibility pilot decision packet
 
+The exploratory pilot now uses the separate automated Item 1A audit documented below. The sampled human-review route and worksheet remain as evidence for the original QA policy and confirmatory study. Timing, dated identity, design and reserved-outcome approvals are still required.
+
+## Automated text QA for the exploratory pilot
+
+Run the independent streaming HTML audit against the saved source and compare it with the hashed text used by the six embedding variants. It detects adjacent body Item 1A/1B headings around sustained prose, checks the exclusive Item 1B boundary and final disclosure block, independently identifies the same ordered page-furniture removals, and compares every retained character after collapsing whitespace. Punctuation is decoded from source with HTML5 reference rules, including the documented Windows-1252 C1 mapping. There is no generic substitution of punctuation, deletion of repeated prose, or fuzzy similarity threshold. This compares parser-visible text and cannot resolve external CSS or attest to semantic fidelity.
+
+The audit keeps the original review labels and policy exclusions and records a reason for each unresolved disagreement. The runner selects the latest passing filing at formation, so an older already-eligible filing can replace an excluded one. The manifest is exploratory only and does not qualify confirmatory text or itself authorize financial use.
+
+The independent audit matched all **129** in-scope filings. There were zero new exclusions or earlier-filing substitutions. The 12 XOM and two JNJ exhibit exclusions remain in the manifest. JPM 2016 matched the recovered start and exclusive end and all 15 removals. Deere 2017 matched two retained en dashes and three retained em dashes against their numeric source references. All six embedding variants have the same projected coverage of 350 training, 231 validation and 352 reserved rows across 33, 21 and 32 dates, respectively, with 11 distinct firms in each split. The existing 13 JNJ slots without time-eligible filings remain missing.
+
+```powershell
+.\.venv\Scripts\python.exe scripts/run_matched_crsp_return_pilot.py audit-text --output data/history/crsp_pilot_automated_qa_2026-12-02_v1.json
+.\.venv\Scripts\python.exe scripts/run_matched_crsp_return_pilot.py metadata --pilot-automated-qa data/history/crsp_pilot_automated_qa_2026-12-02_v1.json
+```
+
+If timing, mappings, the frozen exploratory design and reserved-outcome access are approved, record those decisions against the contract hash from the **automated** metadata output. The run command then uses `--pilot-automated-qa` with that same manifest instead of `--qualified-qa`. The sampled human-review workflow below is preserved for reference.
+
+## Prior sampled human-review route
+
 The 11-company pilot is ready for synthetic and metadata review. Real execution requires a completed sampled QA audit, explicit adoption of the filing clock and dated mappings, and authorization of the frozen exploratory design and reserved outcome access. The firm-return panel stayed sealed. [Return experiment proposal](../docs/RETURN_EXPERIMENT_PROPOSAL.md)
 
 ## Text checks remaining

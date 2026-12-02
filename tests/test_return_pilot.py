@@ -129,3 +129,16 @@ class ReturnPilotTests(unittest.TestCase):
                 opened.assert_called_once()
                 self.assertEqual(len(json.loads((args.output / 'results.json').read_text())['scores']), 8)
                 self.assertTrue((args.output / 'freeze.json').exists())
+
+    def test_automated_gate_requires_explicit_route_and_frozen_approval(self):
+        report = {'qualified_qa_checked': False, 'pilot_automated_qa_checked': True,
+                  'freeze': {'text_qa_route': 'pilot_automated'}, 'contract_sha256': 'pilot-frozen'}
+        approval = dict(scope=runner.SCOPE, contract_sha256='pilot-frozen', decisions=runner.DECISIONS,
+                        approved_by='Synthetic tester', approved_on='2026-12-02')
+        runner.authorize(approval, report)
+        with self.assertRaisesRegex(ValueError, 'match the frozen'):
+            runner.authorize(dict(approval, contract_sha256='sampled-human-freeze'), report)
+        with self.assertRaisesRegex(ValueError, 'Explicit'):
+            runner.authorize(dict(approval, decisions={}), report)
+        with self.assertRaisesRegex(ValueError, 'before outcome access'):
+            runner.authorize(approval, dict(report, freeze={'text_qa_route': 'conditional_only'}))

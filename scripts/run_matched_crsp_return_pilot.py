@@ -9,7 +9,7 @@ import json
 from pathlib import Path
 
 import numpy as np
-from secstab import corpus_qa, dataset_prepare, return_pilot, wrds_panel
+from secstab import corpus_qa, dataset_prepare, pilot_text_qa, return_pilot, wrds_panel
 from secstab.cli import now
 from secstab.corpus_qa import read, require, sha
 from secstab.dataset_prepare import acceptance_anchor, latest_conditional, mapping_coverage
@@ -122,7 +122,8 @@ def prepare_plan(formations, rows, tickers, mapping, coverage, assignments, veri
     return plan, exclusions, potential
 
 
-def prepare(qualified_qa=None):
+def prepare(qualified_qa=None, pilot_automated_qa=None):
+    require(not (qualified_qa and pilot_automated_qa), 'Choose exactly one text QA route')
     candidates, qa_digest = verified_inputs()
     index = read(INDEX / 'receipt.json')
     require(index['audit_receipt_sha256'] == qa_digest, 'Conditional index did not use this candidate ledger')
@@ -148,6 +149,11 @@ def prepare(qualified_qa=None):
         eligible = corpus_qa.load_qualified(Path.cwd(), qualified_qa)
         qa_fingerprint = sha(qualified_qa / 'receipt.json')
         require(eligible, 'No qualified text')
+    automated = None
+    if pilot_automated_qa is not None:
+        eligible, automated = pilot_text_qa.accepted(
+            pilot_automated_qa, candidates, read(QA / 'candidate_ledger.json'), qa_digest)
+        qa_fingerprint = sha(pilot_automated_qa)
     original = {r['accession']: r for r in candidates}
     rows = []
     for r in eligible:
@@ -177,7 +183,7 @@ def prepare(qualified_qa=None):
     coverage = {row['ticker']: row for row in manifest['coverage']}
     tickers = sorted({r['ticker'] for r in candidates})
     plan, exclusions, potential = prepare_plan(formations, rows, tickers, mapping, coverage, assignments,
-                                               verify_conditional=qualified_qa is None)
+                                               verify_conditional=qualified_qa is None and automated is None)
     split_counts = {}
     for split in SPLITS:
         dates = potential[split]
@@ -185,24 +191,48 @@ def prepare(qualified_qa=None):
                                    rows=sum(len(firms) for _, firms in dates), purged_dates=purged.get(split, 0))
     freeze = dict(scope=SCOPE, arms=ARMS, splits=SPLITS, penalties=return_pilot.PENALTIES,
                   decisions=DECISIONS, qa_receipt=qa_fingerprint, embedding_qa_receipt=qa_digest,
+                  text_qa_route=('pilot_automated' if automated else
+                                 'sampled_human' if qualified_qa else 'conditional_only'),
                   calendar_dates=digest(sessions), availability_proposal=sha(Path('docs/ACCEPTANCE_AVAILABILITY_PROPOSAL.md')),
                   conditional_index=sha(INDEX / 'receipt.json'), panel_manifest=sha(manifest_path),
                   sealed_panel_expected_sha256=manifest['files']['resolved_panel.csv'],
                   model_lock=sha(MODELS), embeddings=manifests, checkpoint_records=digest(metadata),
                   proposal=sha(PROPOSAL),
                   code={Path(mod.__file__).stem: sha(mod.__file__) for mod in
-                        (corpus_qa, dataset_prepare, return_pilot, wrds_panel, run_historical_embeddings)},
+                        (corpus_qa, dataset_prepare, pilot_text_qa, return_pilot, wrds_panel, run_historical_embeddings)},
                   packages={name: version(name) for name in ('numpy', 'scipy', 'pandas')},
                   runner=sha(__file__))
     report = dict(scope=SCOPE, qualified_qa_checked=qualified_qa is not None, returns_opened=False,
                   current_financial_approval=False, split_counts=split_counts,
                   matched_row_counts_are_conditional=True, formation_exclusions=dict(Counter(r[2] for r in exclusions)),
                   contract_sha256=digest(freeze), freeze=freeze)
+    if automated:
+        original_rows = [by_accession[r['accession']] for r in candidates]
+        before, _, unfiltered = prepare_plan(formations, original_rows, tickers, mapping, coverage, assignments,
+                                             verify_conditional=True)
+        delta = {}
+        for split in SPLITS:
+            prior = unfiltered[split]
+            current = split_counts[split]
+            before_slots = {(w.formation, s.ticker): s.accession for w, slots in before if w.split == split for s in slots}
+            after_slots = {(w.formation, s.ticker): s.accession for w, slots in plan if w.split == split for s in slots}
+            delta[split] = dict(firms_lost=len({t for _, firms in prior for t in firms}) - current['firms'],
+                dates_lost=len(prior) - current['formation_dates'],
+                matched_rows_lost=sum(len(firms) for _, firms in prior) - current['rows'],
+                earlier_filing_substitutions=sum(before_slots[key] != value for key, value in after_slots.items()))
+        report.update(pilot_automated_qa_checked=True, automated_qa_counts=dict(Counter(r['status'] for r in automated['rows'])),
+                      automated_qa_exclusions=[{k: r[k] for k in ('accession', 'ticker', 'reasons')}
+                                               for r in automated['rows'] if r['status'] == 'pilot_automated_excluded'],
+                      exclusion_cost=delta)
+        keep = {r['accession'] for r in eligible}
+        metadata = {arm: {a: entry for a, entry in records.items() if a in keep} for arm, records in metadata.items()}
     return report, plan, metadata, exclusions
 
 
 def authorize(approval, report):
-    require(report['qualified_qa_checked'], 'Completed sampled QA required before outcome access')
+    require(report['qualified_qa_checked'] or
+            (report.get('pilot_automated_qa_checked') and report['freeze']['text_qa_route'] == 'pilot_automated'),
+            'Completed sampled QA or explicit automated pilot QA required before outcome access')
     require(approval.get('scope') == SCOPE and approval.get('contract_sha256') == report['contract_sha256'],
             'Approval must match the frozen qualified design')
     require(approval.get('decisions') == DECISIONS, 'Explicit timing, identity, design and outcome approvals required')
@@ -243,13 +273,15 @@ def write_json(path, value):
 
 
 def run(args):
-    require(args.qualified_qa is not None and args.qualified_qa.resolve().is_relative_to(Path('data/history').resolve()),
-            'Use a completed versioned QA audit under data/history')
+    pilot = getattr(args, 'pilot_automated_qa', None)
+    qualified = args.qualified_qa
+    require(bool(qualified) != bool(pilot) and (qualified or pilot).resolve().is_relative_to(Path('data/history').resolve()),
+            'Use exactly one completed versioned QA route under data/history')
     require(args.approval.resolve().is_relative_to(Path('data/market').resolve()), 'Keep the approval under data/market')
     output = args.output.resolve()
     require(output.is_relative_to(Path('data/market').resolve()) and output != Path('data/market').resolve()
             and not output.exists(), 'Choose a new ignored outcome output under data/market')
-    report, plan, metadata, excluded = prepare(args.qualified_qa)
+    report, plan, metadata, excluded = prepare(qualified, pilot)
     approval = read(args.approval)
     authorize(approval, report)
     vectors = load_analysis_vectors(metadata)
@@ -288,15 +320,28 @@ def run(args):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     modes = parser.add_subparsers(dest='mode', required=True)
+    audit_mode = modes.add_parser('audit-text')
+    audit_mode.add_argument('--output', type=Path, required=True)
     metadata = modes.add_parser('metadata')
-    metadata.add_argument('--qualified-qa', type=Path)
     real = modes.add_parser('run')
-    real.add_argument('--qualified-qa', type=Path, required=True)
+    for sub in (metadata, real):
+        qa = sub.add_mutually_exclusive_group(required=sub is real)
+        qa.add_argument('--qualified-qa', type=Path)
+        qa.add_argument('--pilot-automated-qa', type=Path)
     real.add_argument('--approval', type=Path, required=True)
     real.add_argument('--output', type=Path, required=True)
     args = parser.parse_args()
-    if args.mode == 'metadata':
-        report, _, _, _ = prepare(args.qualified_qa)
+    if args.mode == 'audit-text':
+        target = args.output.resolve()
+        require(target.is_relative_to(Path('data/history').resolve()), 'Use a versioned output under data/history')
+        candidates, prior = verified_inputs()
+        manifest = pilot_text_qa.audit(candidates, read(QA / 'candidate_ledger.json'), prior)
+        with target.open('x', encoding='utf-8') as stream:
+            json.dump(manifest, stream, ensure_ascii=False, indent=2)
+            stream.write('\n')
+        print(dict(Counter(r['status'] for r in manifest['rows'])))
+    elif args.mode == 'metadata':
+        report, _, _, _ = prepare(args.qualified_qa, args.pilot_automated_qa)
         print(json.dumps(report, indent=2))
     else:
         run(args)
