@@ -1,8 +1,16 @@
 # Current research status and evidence ledger
 
-Updated December 1, 2026. Owner: Khalil Alaei. Independent UCLA research project.
+Updated after the December CRSP pilot. Owner: Khalil Alaei. Independent UCLA research project.
 
-## Evidence levels and synchronization
+## Current position
+
+**The initial return pilot is complete. The project is now preparing an expanded historical cohort.** The desktop run reports 129 Item 1A filings embedded across six settings, 48 provisional annual stability comparisons, and eight matched CRSP forecasting models. The frozen return comparison contains 11 firms on each of 32 evaluation dates. Trailing-price-peer ridge had the lowest MSE. Its advantage over all six text arms survives every single-date omission. The complete [pilot report](../reports/crsp_return_pilot_results.md) records the numerical tables, sample, method, approvals, limitations and diagnostics.
+
+The 129-document automated cross-check approved text for the exploratory pilot under its separate scope. The pre-pilot corpus receipt below is preserved as a historical milestone. The local tests, audit commit `29a4056`, and execution log commit `2009716` are researcher-reported desktop evidence. Those newer objects were absent from the remote branch history at documentation time. Licensed inputs and row-level outputs stay local.
+
+The next executable task retrieves historical CRSP security metadata and candidate dated identity links. Cohort admission, expanded CRSP retrieval and financial scoring remain ahead. See the [expansion runbook](EXPANDED_CRSP_REPLICATION.md).
+
+## December 1 integration baseline
 
 The local sprint through `569ac4a3bfce09e8c83d7ef3eb683423a3806af1` is now pushed and integrated with main's documentation. Code, curated receipts, scoped review records and execution logs are inspectable remotely. Original ignored sources, CRSP rows and full model outputs remain on the user's computer; publishing reports is not a fresh independent audit of those raw data.
 
@@ -92,27 +100,11 @@ These execution commits are now reachable from GitHub history:
 
 Published evidence: [WRDS retrieval](../reports/wrds_retrieval_2026-11-19.md), [E5 document](../reports/pilot_document_100w_2026-11-14.md), [BGE/Qwen documents](../reports/pilot_bge_qwen_100w_2026-11-14.md), [execution log](LOCAL_EXECUTION_LOG.md), [QA policy](CORPUS_QA_POLICY.md), [final QA summary receipt](../results/sampling_qa_2026-11-22_v2/receipt.json), and [scoped review records](../results/human_review_2026-11-22/).
 
-## C. Approved direction and unexecuted work
+## Open decisions for the expanded study
 
-The researcher reported faculty guidance to prioritize returns, keep volatility/covariance secondary, and continue into next quarter. No final target, split, authorship agreement or completed manuscript is inferred.
+1. Validate the retrieved historical security frame, CIK mappings and historical industry provenance. Apply feasibility-based inclusion and document all exclusions, including unresolved successor and exhibit cases.
+2. Record expanded corpus QA coverage and the availability proxy and lag under the updated scope. Timestamp agreement supports the proxy without establishing public dissemination.
+3. Freeze horizon, controls, chronology, eligible dates, dependence-aware uncertainty and multiplicity before scoring. The completed CRSP pilot dates are now inspected for the pilot firms.
+4. Implement comparable volatility and covariance experiments after returns. Ownership and authorship arrangements remain to be documented if unresolved.
 
-The researcher explicitly reported not entering the latest processing prompt. Therefore:
-- 129-document historical inference is **not started / not confirmed complete**.
-- Expanded historical stability is not complete.
-- New CRSP return, volatility and covariance outcome experiments have not run.
-- Expansion beyond the original 12 requested companies has not occurred.
-- 50–100 firms over roughly eight years is a planning scope, not a completed dataset or fixed research standard.
-
-Next authorized processing task: compute provisional embeddings for the 129 in-scope candidates, starting E5/192 then BGE/Qwen after validation, preserving qualification labels and excluding unresolved cases. Computation must not silently promote data to financial eligibility. See [roadmap](RESEARCH_ROADMAP.md).
-
-## Remaining decisions
-
-1. Corpus sampling coverage/qualification criteria and targeted exception treatment.
-2. Acceptance timestamp as availability proxy, timezone evidence and lag convention; numerical agreement alone is not dissemination certification.
-3. JNJ exhibit inclusion policy and XOM dated mapping/carryover policy, if these cases are to be included.
-4. Return target/horizon, controls, feature construction, chronology, dependence-aware uncertainty and multiple-testing treatment.
-5. Historical universe/industry provenance, selection rule and survivorship limitations.
-6. Design freeze before new outcome comparisons; past-only learned preprocessing.
-7. Ownership/authorship expectations if not yet agreed.
-
-Unknown model training cutoffs remain unknown. Historic financial evaluation is retrospective; no investable forecasting, financial superiority, publication or institutional certification is claimed.
+Current evidence is retrospective and conditional on the cohort, time window, information rules and model representations. It supports an exploratory comparison of forecast losses.

@@ -8,18 +8,16 @@ The study connects **models → representation stability → financial outcomes*
 
 ## Current progress
 
-Updated December 1, 2026. See the [research status and evidence ledger](docs/CURRENT_RESEARCH_STATUS.md) for provenance, exclusions, local commit references, and pending decisions.
+The exploratory CRSP forecast pilot and historical embedding stability run are complete. The [pilot report](reports/crsp_return_pilot_results.md) records the full results, sample, methodology, audit, and date-level diagnostics. The [research status](docs/CURRENT_RESEARCH_STATUS.md) distinguishes the local evidence from the published repository snapshot.
 
-| Workstream | Completed | Remaining |
+| Workstream | Completed | Next |
 | --- | --- | --- |
-| Pilot representations | 12 company Risk Factors sections; E5, BGE, Qwen and TF–IDF; neural models at 192/320 total-token budgets | Expanded historical inference |
-| Pilot stability | Similarity-rank correlations, top-k overlap/Jaccard, peer margins; CPU/GPU-environment diagnostic | Longitudinal stability and uncertainty |
-| Historical text | 143 filings preserved; 129 in-scope candidates after 12 XOM and two JNJ exclusions | Complete corpus qualification under the sampling QA policy |
-| Financial data | 35,255 CRSP company-day rows for 11 issuers; 3,205 market-return rows and 3,205 factor rows; Jan. 2, 2014–Sept. 30, 2026 | Availability/design decisions and expanded universe |
-| Engineering | Resumable capped-GPU inference for E5/BGE/Qwen on one complete MSFT document each; 153 tests reproduced on the pushed snapshot | Provisional historical inference and remaining QA |
-| Formal financial study | Return-first protocol preparation | New CRSP outcome experiments have not run |
+| Historical text and embeddings | 143 sources; 129 in scope, embedded with E5, BGE and Qwen at 192 and 320 tokens | Collect and qualify filings for the expanded cohort |
+| Historical stability | 48 comparisons across eight annual snapshots | Test stability across more issuers |
+| CRSP pilot | 11 firms, 352 evaluation rows across 32 dates; eight matched ridge models | Retrieve and validate a broader historical CRSP frame |
+| Pilot finding | Trailing-price-peer ridge had the lowest average MSE, including every single-date omission | Test that ordering on the broader cohort |
 
-**Repository synchronization:** the local sprint through `569ac4a` is now published and integrated with the documentation refresh. Its implementation, execution log, QA receipts and review records are available in GitHub. Raw CRSP rows, original filing bundles and full inference vectors remain ignored and were not reretrieved or recomputed during integration. The earlier local receipt reports 157 tests; a separate Linux/Python 3.12 run reproduced 153 passing tests from the pushed snapshot. See the [integration report](reports/github_integration_2026-12-01.md). No licensed data, source bundles, environments, credentials, or model weights belong in Git.
+The December pilot commits and licensed inputs remain on the researcher's desktop. The published report uses the run's reported aggregates. See the [expansion runbook](docs/EXPANDED_CRSP_REPLICATION.md) for the first WRDS metadata job.
 
 ## Models and stability measurements
 
@@ -57,12 +55,11 @@ Earlier Yahoo-based risk diagnostics did **not establish incremental financial v
 
 ## Research direction
 
-1. Validate historical text, identifiers and acceptance-based availability assumptions.
-2. Compute provisional historical embeddings with truthful QA labels; qualification is separate from computation.
-3. Specify the return target, controls, chronological splits and uncertainty treatment before new outcome comparisons.
-4. Expand the universe using a documented rule independent of observed performance.
-5. Evaluate returns first, then volatility and covariance, repeating fixed experiments across embedding settings.
-6. Produce a reproducible working paper, tables, figures and limitations, including null/adverse results.
+1. Build the expansion cohort from dated security history and source/identity feasibility.
+2. Qualify new filing and return inputs, preserving pilot artifacts and exclusions.
+3. Freeze the expanded return experiment and its uncertainty and timing treatment before scoring.
+4. Repeat matched return comparisons across all embedding settings and stronger baselines.
+5. Evaluate volatility and covariance as secondary outcomes and prepare the manuscript.
 
 See the [current roadmap](docs/RESEARCH_ROADMAP.md). Historic evaluation with modern models of unknown training cutoff remains retrospective; filing timestamps alone do not remove model-training look-ahead.
 
