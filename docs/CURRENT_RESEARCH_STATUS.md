@@ -8,7 +8,9 @@ Updated after the December CRSP pilot. Owner: Khalil Alaei. Independent UCLA res
 
 The 129-document automated cross-check approved text for the exploratory pilot under its separate scope. The pre-pilot corpus receipt below is preserved as a historical milestone. The local tests, audit commit `29a4056`, and execution log commit `2009716` are researcher-reported desktop evidence. Those newer objects were absent from the remote branch history at documentation time. Licensed inputs and row-level outputs stay local.
 
-The next executable task retrieves historical CRSP security metadata and candidate dated identity links. Cohort admission, expanded CRSP retrieval and financial scoring remain ahead. See the [expansion runbook](EXPANDED_CRSP_REPLICATION.md).
+The historical CRSP security and dated-link metadata are verified locally. After interval review, the first 100 preliminary passes end at numeric-CIK rank 111, down from 136. The shortlist retains 21 issuers that exited the eligible frame before the final formation. Six earlier ranks remain unresolved, starting at rank 47. A qualifying earlier issuer would displace a lower-ranked preliminary pass.
+
+The provisional source queue contains 794 distinct original 10-Ks for 8,199 conditional issuer-formation assignments, including 97 filings before 2016. The first 100 filing attempts produced 99 verified primary HTML files and 85 Item 1A candidates across 85 issuers. Fourteen files need boundary review, one SEC header returned HTTP 404, and 694 filings are still queued. Expanded filing availability, corpus QA and cohort admission remain pending. Expanded returns remain sealed. See the [expansion runbook](EXPANDED_CRSP_REPLICATION.md).
 
 ## December 1 integration baseline
 
