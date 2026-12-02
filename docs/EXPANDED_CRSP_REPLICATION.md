@@ -20,6 +20,20 @@ The requests return dated CIZ security-history rows and all candidate CCM/Compus
 
 These two requests retrieve metadata only. Keep CSVs, manifests and query results in the ignored local session directory. Credentials and authentication stay in the user's terminal. The script has been tested against synthetic catalogs and queues. Live WRDS output is pending.
 
+To retrieve the matching Compustat issue identifiers and CUSIPs alongside the four CIZ flag definitions, queue the supporting metadata in the same session.
+
+```powershell
+.\.venv\Scripts\python.exe scripts/queue_wrds_expansion_frame.py --session data/market/wrds_expansion_frame_v1 --support
+```
+
+When the frame and links are complete, verify the receipts and start the local ledger.
+
+```powershell
+.\.venv\Scripts\python.exe scripts/validate_wrds_expansion_frame.py --session data/market/wrds_expansion_frame_v1 --output data/market/wrds_expansion_validation_v1
+```
+
+The validator counts distinct eligible PERMNOs and candidate CIKs on the saved formation calendar. It retains missing and competing identity evidence and ranks all candidate CIKs numerically, including rows that need to be skipped or reviewed. It reuses the audited SEC inventory where available and records the remaining filing inventory as pending. Compustat issue/CUSIP matches are supporting evidence for identity review. Historical CIK corroboration and class or corporate-action decisions are still needed for admission.
+
 ## Freeze the cohort and information dates
 
 1. Archive the frame, raw query receipts, data dictionary and interval coverage. Inspect gaps and open-ended records. Resolve candidates using historical CCM primary LC/LU links, date intervals, Compustat issue evidence, CUSIP, and SEC issuer identity. Apply the proposal's primary-issue rule and document any residual ties. Record rejected, ambiguous and unavailable cases. A backlink to a current Compustat CIK is candidate evidence and requires corroboration.

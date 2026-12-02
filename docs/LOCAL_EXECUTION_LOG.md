@@ -167,3 +167,8 @@
 - Actual matched counts were 350 training, 231 validation and 352 reserved rows, with 11 distinct firms per split and 11 firms on each of the 32 reserved dates. Two Qwen variants slightly improved on price-only MSE. Trailing-price-peer ridge had the lowest MSE. The findings are retrospective and exploratory. Licensed returns, outcome artifacts and vectors remain outside Git.
 
 - Analyzed the saved CRSP date-level losses with predictions fixed. Verified 384 paired differences and 384 leave-one-date-out means across the six text variants and two baselines. Saved aggregate diagnostics only in ignored `data/market/crsp_return_feasibility_diagnostics_v1.md`. All four original run file hashes remained unchanged.
+
+## 2026-12-02 - Expanded CRSP metadata preparation
+
+- Fetched origin and merged main at `b78d8ff` in `a320f5a`, preserving local pilot commits and pre-existing workspace edits. Prior WRDS sessions are closed or stopped. Requested a fresh interactive WRDS login in the user's terminal. Expanded counts remain pending live metadata.
+- Added catalog-led requests for issue/CUSIP corroboration and CIZ code definitions, plus an offline validator that verifies receipts, intersects the dated frame and CCM intervals, flags unresolved and competing identities, and starts a numeric-CIK ledger from saved SEC filing metadata. It reads only the date column of the prior market calendar and leaves cohort eligibility pending. Synthetic end-to-end validation and the full 173-test Windows suite passed.
