@@ -1,5 +1,6 @@
 """Report provisional stability on common August snapshots from the saved index."""
 import csv
+from io import StringIO
 from itertools import combinations
 import json
 from pathlib import Path
@@ -110,7 +111,10 @@ def render_figure(table):
     for ax in axes:
         ax.grid(axis='y', alpha=.25)
     fig.suptitle('Provisional historical Item 1A peer stability')
-    fig.savefig(RESULTS / 'stability.svg', metadata={'Date': None})
+    svg = StringIO()
+    fig.savefig(svg, format='svg', metadata={'Date': None})
+    svg_text = '\n'.join(line.rstrip() for line in svg.getvalue().splitlines()) + '\n'
+    (RESULTS / 'stability.svg').write_text(svg_text, encoding='utf-8', newline='\n')
     plt.close(fig)
 
 
@@ -130,6 +134,14 @@ def write_report(table, summary, counts, selected, qa_hash):
                       f'correlations had a range of {rho_range} and top-two retention '
                       f'ranged from **{min(retentions):.1%} to {max(retentions):.1%}**. '
                       'The original 12-company pilot reported 0.968–0.984 and 79.2%–87.5%, respectively.', '']
+            cross_summary = [r for r in summary if r['arm_b'].endswith('_192') and r['mean_spearman'] is not None]
+            if len(cross_summary) == 3:
+                highest_rank = max(cross_summary, key=lambda r: r['mean_spearman'])
+                if highest_rank == min(cross_summary, key=lambda r: r['mean_retention']):
+                    a, b = (highest_rank[k].split('_')[0].upper() for k in ('arm_a', 'arm_b'))
+                    lines += [f'{a} and {b} had the highest mean rank agreement '
+                              f'({highest_rank["mean_spearman"]:.3f}) and the lowest mean top-two '
+                              f'retention ({highest_rank["mean_retention"]:.1%}).', '']
         budget = [r for r in complete if r['arm_b'].endswith('_320')]
         if budget:
             least = min(budget, key=lambda r: r['retention'])
@@ -168,6 +180,10 @@ def write_report(table, summary, counts, selected, qa_hash):
               'so it provides no snapshots for 2015 or 2024–2026.', '',
               'Spearman correlations use the upper triangle of the cosine-similarity matrices. Top-two retention '
               'counts common directed peer memberships divided by twice the issuer count. Exact ties use ticker order.',
+              '', 'The pinned models shared the full contiguous span plan within each budget. Each model used its '
+              'pinned prefix and pooling, including prefixes and special tokens in the budget. The runner averaged '
+              'unit-normalized chunk vectors equally, then normalized the document vector. It ran one model per '
+              'process in float32 with batch size one and two CPU threads.',
               '', '| Arm | Complete | Chunks | Pilot docs reused | Inference s | Session s | CUDA peak allocated MiB | Sampled board W |',
               '| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |']
     for r in counts:
@@ -180,7 +196,7 @@ def write_report(table, summary, counts, selected, qa_hash):
               'work inside each inference child, including input checks, model loading, tokenization, checkpoint writes '
               'and verification. Inference time counts newly encoded chunks. CUDA peak is allocator telemetry. '
               'The runner required an enforced 100 W limit at startup and before and after each newly encoded filing. '
-              'Board power is the largest recorded sample around a filing.', '',
+              'Board power is the largest recorded sample around a filing and can differ from the enforced limit.', '',
               f'QA receipt SHA-256 `{qa_hash}`. The cohort contains 129 provisional candidates '
               '(six scoped human reviews and 123 automated-only), with XOM and both unresolved JNJ exhibits excluded. '
               'Timing remains conditional, text qualification and financial eligibility remain pending, and this analysis '
