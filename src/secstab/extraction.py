@@ -156,6 +156,11 @@ def artifact_reason(text, counts):
 def extract(raw):
     tape, lines, fragments, excluded = visible_document(raw)
     bounds, rejected = find_section(lines)
+    return render_section(tape, lines, fragments, excluded, bounds, rejected)
+
+
+def render_section(tape, lines, fragments, excluded, bounds, rejected, *, version=VERSION,
+                   cleanup=artifact_reason):
     start, end = bounds['start_line'], bounds['end_line']
     counts = Counter(line['text'] for line in lines[start:end])
     retained, removed = [], []
@@ -163,7 +168,7 @@ def extract(raw):
     offset = 0
     for i in range(start, end):
         line = lines[i]
-        reason = artifact_reason(line['text'], counts) if i > bounds['heading_end_line'] else None
+        reason = cleanup(line['text'], counts) if i > bounds['heading_end_line'] else None
         if reason:
             removed.append({'line_index':i, **line, 'reason':reason})
             continue
@@ -177,7 +182,7 @@ def extract(raw):
     lo, hi = lines[start]['visible_start'], lines[end]['visible_start']
     mapping = [fragment for fragment in fragments if fragment['end'] > lo and fragment['start'] < hi]
     return text, {
-        'extractor_version':VERSION,
+        'extractor_version':version,
         'character_reference_policy':'HTML5 Windows-1252 mapping for defined C1 numeric references only; original source bytes preserved',
         'offset_units':'zero-based Unicode characters, end exclusive; visible offsets are not HTML byte offsets',
         'boundary':bounds,

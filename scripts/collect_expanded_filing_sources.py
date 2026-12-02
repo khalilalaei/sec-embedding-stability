@@ -2,12 +2,14 @@
 import argparse
 from bisect import bisect_left
 from collections import Counter, defaultdict
+from copy import deepcopy
 import csv
 from datetime import datetime
 import html
 import os
 from pathlib import Path
 import re
+from shutil import copyfile
 from urllib.error import HTTPError, URLError
 
 from review_ranked_expansion_batch import prior_inventories
@@ -186,15 +188,21 @@ def collect(queue, output, limit, resume, reuse=None):
             state['failures'].append(dict(key=key,stage=stage,http=error.code))
             if error.code not in (404,410):
                 atomic_json(m,state)
+                checkpoint(output, inventory, state)
                 raise
             item.update(status='source_unavailable',stage=stage,reason=f'HTTP {error.code}')
         except (URLError, TimeoutError) as error:
             state['failures'].append(dict(key=key,stage=stage,error_type=type(error).__name__))
             atomic_json(m,state)
+            checkpoint(output, inventory, state)
             raise
         except ValueError as error:
             item.update(status='candidate_flagged',stage=stage,reason=str(error))
         atomic_json(m,state)
+    checkpoint(output, inventory, state)
+
+
+def checkpoint(output, inventory, state):
     summary = dict(needed=len(inventory), headers=sum('header' in r for r in state['items'].values()),
                    downloaded=sum(r.get('source',{}).get('origin')=='SEC_download' for r in state['items'].values()),
                    reused=sum(r.get('source',{}).get('origin')=='verified_cache' for r in state['items'].values()),
@@ -203,6 +211,48 @@ def collect(queue, output, limit, resume, reuse=None):
     summary['network_failures'] = len(state['failures'])
     atomic_json(output/'progress.json',summary)
     print(summary,flush=True)
+
+
+def seed(queue, output, prior_queue, prior_output):
+    """Carry verified terminal work into a revised queue without mutating its predecessor."""
+    output = output.resolve()
+    require(output.is_relative_to(HISTORY) and not output.exists(), 'Use a fresh source output')
+    old_digest = SESSION.digest(prior_queue/'filings.json')
+    new_digest = SESSION.digest(queue/'filings.json')
+    prior = read(prior_output/'manifest.json')
+    require(old_digest == prior['queue_sha256'] == read(prior_queue/'receipt.json')['queue_sha256'],
+            'Prior queue or source manifest differs')
+    require(new_digest == read(queue/'receipt.json')['queue_sha256'], 'Revised queue differs')
+    records = read(queue/'filings.json')
+    by_key = {r['cik']+'/'+r['accession']:r for r in read(prior_queue/'filings.json')}
+    fields = ('primary_document','source_url','filing_header_url','filing_date','report_date','accepted_at_api')
+    items = {}
+    output.mkdir(parents=True)
+    for record in records:
+        key = record['cik']+'/'+record['accession']
+        previous = prior['items'].get(key)
+        if not previous or not previous.get('status'):
+            continue
+        require(all(record.get(f) == by_key[key].get(f) for f in fields), 'Carried filing metadata changed: '+key)
+        item = deepcopy(previous)
+        for kind in ('header','source','text','map'):
+            if kind not in item:
+                continue
+            entry = item[kind]
+            destination = output/entry['path']
+            require(destination.resolve().is_relative_to(output), 'Carried file outside output')
+            destination.parent.mkdir(parents=True, exist_ok=True)
+            copyfile(prior_output/entry['path'], destination)
+            require(SESSION.digest(destination) == entry['sha256'], 'Carried file hash differs: '+key)
+            if kind in ('header','source'):
+                entry['origin'] = 'verified_cache'
+        items[key] = item
+    state = dict(queue_sha256=new_digest, items=items,
+                 failures=[failure for failure in prior['failures'] if failure['key'] in items],
+                 scope=prior['scope'], prior_queue_sha256=old_digest,
+                 prior_manifest_sha256=SESSION.digest(prior_output/'manifest.json'))
+    atomic_json(output/'manifest.json', state)
+    checkpoint(output, records, state)
 
 
 if __name__ == '__main__':
@@ -218,8 +268,13 @@ if __name__ == '__main__':
     c.add_argument('--limit',type=int,default=3)
     c.add_argument('--resume',action='store_true')
     c.add_argument('--reuse',type=Path)
+    s = modes.add_parser('seed')
+    for option in ('queue','output','prior-queue','prior-output'):
+        s.add_argument('--'+option, type=Path, required=True)
     args = cli.parse_args()
     if args.mode=='plan':
         plan(args.batches,args.shortlist,args.output)
-    else:
+    elif args.mode=='collect':
         collect(args.queue,args.output,args.limit,args.resume,args.reuse)
+    else:
+        seed(args.queue,args.output,args.prior_queue,args.prior_output)
