@@ -1,6 +1,12 @@
 # Research roadmap: robustness and financial outcomes
 
-Current direction, December 1, 2026. This supersedes the immediate final-paper schedule in the November 14 three-week sprint. Preserve older plans as historical records.
+Current direction after the December CRSP pilot. This supersedes the immediate final-paper schedule in the November 14 three-week sprint. Preserve older plans as historical records.
+
+## Current milestone
+
+The 11-firm return pilot, 129-filing longitudinal stability run, and date-level diagnostics are complete on the desktop sprint. The [results report](../reports/crsp_return_pilot_results.md) records the full pilot findings and scope. The completed milestone entries below preserve the build-up; dataset expansion is now active.
+
+Start with the [expanded CRSP runbook](EXPANDED_CRSP_REPLICATION.md). It queues historical security and candidate identity metadata. Later phases resolve the cohort, qualify the expanded panel, freeze the financial analysis, and run the matched replication. No expanded outcomes have been evaluated.
 
 ## Objective
 
