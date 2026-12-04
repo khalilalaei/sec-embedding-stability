@@ -1,32 +1,14 @@
 # Keep the local research checkout synchronized
 
-Updated December 1, 2026.
+Updated December 3, 2026.
 
-The sprint branch `sprint/2026-11-14-local-rtx3070` through `569ac4a` was successfully pushed. Its code, reports, execution logs, scoped review records and QA receipts are now integrated with main's November 27 documentation refresh, retaining both histories.
+The published sprint history previously ended at `569ac4a`. The desktop checkpoint through `47d26e7` includes the completed return pilot, WRDS expansion, a provisional 100-issuer shortlist, and source verification for 805 filings. [Current research status](CURRENT_RESEARCH_STATUS.md) records the desktop results. The later desktop commits must be pushed from the checkout that contains them.
 
-## Next local session
+## Publish the desktop sprint
 
-Give local Codex this task:
+From the desktop repository, have local Codex fetch the remote, inspect the branch and history, and audit the outgoing commits for credentials, raw or licensed files, model weights, environments, vectors, and row-level results. Preserve local edits. Push the existing sprint branch normally after confirming the tracked files are appropriate to share. Verify that the remote branch contains `47d26e7` or its successor. GitHub's default branch documentation can be reconciled with the pushed sprint in a subsequent merge that preserves both histories.
 
-> Inspect git status and preserve unrelated or uncommitted changes. Fetch origin. On the existing research sprint branch, merge origin/main without force or history rewriting. The integration preserves the sprint implementation and current sampling QA policy while updating the README, evidence ledger, roadmap, handoff and power-cap instructions. Inspect any conflicts instead of choosing one whole side blindly. Verify the resulting history and code state, and report the checked-out commit. Do not rerun source collection, inference or financial experiments as part of synchronization. Once synchronized, resume the owner's authorized provisional historical embedding task from the current handoff, preserving pending-QA/financial-ineligible labels and the 100 W cap.
-
-If doing this manually, run one command at a time in the project folder:
-
-```powershell
-git status
-```
-
-If there are uncommitted changes, preserve them before proceeding; ask local Codex to handle that safely. From the intended sprint branch with a clean worktree:
-
-```powershell
-git fetch origin
-```
-
-```powershell
-git merge origin/main
-```
-
-Do not use force-push or hard reset. The merged main history contains the original sprint tip, so a clean local branch at that tip can normally fast-forward. If it has later local work, a normal merge may be required.
+If a merge is needed later, resolve documentation conflicts using the latest verified desktop findings and preserve the frozen pilot evidence. Synchronization does not require rerunning source collection, inference, or financial evaluation.
 
 ## Data and evidence boundaries
 

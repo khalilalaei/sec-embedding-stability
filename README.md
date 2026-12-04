@@ -8,20 +8,20 @@ The study connects **models → representation stability → financial outcomes*
 
 ## Current progress
 
-The exploratory CRSP forecast pilot and historical embedding stability run are complete. The [pilot report](reports/crsp_return_pilot_results.md) records the full results, sample, methodology, audit, and date-level diagnostics. The [research status](docs/CURRENT_RESEARCH_STATUS.md) distinguishes the local evidence from the published repository snapshot.
+**December 3, 2026 checkpoint.** The exploratory 11-issuer CRSP return pilot is complete. The broader WRDS security-frame retrieval and filing collection are complete. The expanded study is now at corpus QA and usable formation-date coverage.
 
 | Workstream | Completed | Next |
 | --- | --- | --- |
-| Historical text and embeddings | 143 sources; 129 in scope, embedded with E5, BGE and Qwen at 192 and 320 tokens | Collect and qualify filings for the expanded cohort |
-| Historical stability | 48 comparisons across eight annual snapshots | Test stability across more issuers |
-| CRSP pilot | 11 firms, 352 evaluation rows across 32 dates; eight matched ridge models | Retrieve and validate a broader historical CRSP frame |
-| Pilot finding | Trailing-price-peer ridge had the lowest average MSE, including every single-date omission | Test that ordering on the broader cohort |
+| Historical embedding stability | 129 filings embedded with E5, BGE and Qwen at 192 and 320 tokens. 48 comparisons across eight annual snapshots | Repeat on the larger qualified corpus |
+| CRSP return pilot | Eight matched ridge models evaluated on 352 firm-dates across 11 firms and 32 dates | Freeze the expanded sample and repeat the comparison |
+| Expansion cohort | WRDS metadata verified. Provisional shortlist of 100 issuers, including 21 that exited eligibility before the last formation date | Confirm date coverage and apply the documented entry rule |
+| Expansion filings | 805 primary 10-K HTML files verified. 749 Item 1A candidates across 97 issuers and 56 extraction exceptions | Audit the candidates, quantify usable firm-dates, and benchmark embedding throughput |
 
-**In progress.** The researcher has started the WRDS job for the broader historical security frame and dated issuer links. The expanded sample counts and forecast results are pending. See the [expansion runbook](docs/EXPANDED_CRSP_REPLICATION.md).
+**Stability finding.** At 192 tokens, BGE and Qwen had a mean Spearman similarity-rank correlation of **0.971** and retained **74.7%** of top-two peer memberships across annual snapshots.
 
-**Pilot result.** Trailing-price-peer ridge had an MSE of **0.006910061**, versus **0.006920845** for price-only ridge. All six text variants had higher MSE than trailing-price peers, including after any single date was omitted. The figures are exploratory results from the local run. See the [full model table and date diagnostics](reports/crsp_return_pilot_results.md).
+**Return pilot finding.** Trailing-price-peer ridge had the lowest MSE at **0.006910061**, versus **0.006920845** for price-only ridge. All six text-peer variants had higher MSE than trailing-price-peer ridge in the full pilot and after each single-date omission. These are exploratory, retrospective results. See the [pilot report](reports/crsp_return_pilot_results.md).
 
-The December pilot code and execution commits are still on the researcher's desktop as of this update. Commit intended code, tests, documentation and permitted aggregate summaries to the sprint branch, then push the branch to GitHub. Keep licensed CRSP data, credentials, model caches, vectors and row-level predictions in ignored local storage. See [local synchronization](docs/SYNC_LOCAL_PROGRESS.md).
+The cohort remains provisional and candidate text awaits QA. Expanded return outcomes remain sealed. See the [research status](docs/CURRENT_RESEARCH_STATUS.md) and [expansion runbook](docs/EXPANDED_CRSP_REPLICATION.md). The documentation reflects desktop work through local commit `47d26e7`. See [local synchronization](docs/SYNC_LOCAL_PROGRESS.md) for the state of the implementation branch and the repository's data boundaries.
 
 ## Models and stability measurements
 

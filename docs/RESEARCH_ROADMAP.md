@@ -6,7 +6,7 @@ Current direction after the December CRSP pilot. This supersedes the immediate f
 
 The 11-firm return pilot, 129-filing longitudinal stability run, and date-level diagnostics are complete on the desktop sprint. The [results report](../reports/crsp_return_pilot_results.md) records the full pilot findings and scope. The completed milestone entries below preserve the build-up; dataset expansion is now active.
 
-Start with the [expanded CRSP runbook](EXPANDED_CRSP_REPLICATION.md). It queues historical security and candidate identity metadata. Later phases resolve the cohort, qualify the expanded panel, freeze the financial analysis, and run the matched replication. No expanded outcomes have been evaluated.
+The WRDS metadata and SEC source collection stages are complete. The [expanded CRSP runbook](EXPANDED_CRSP_REPLICATION.md) resumes at corpus QA and formation-date coverage for the provisional 100-issuer shortlist. The matched replication follows cohort qualification and a frozen evaluation design. Expanded outcomes remain sealed.
 
 ## Objective
 

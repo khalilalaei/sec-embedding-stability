@@ -1,14 +1,34 @@
 # Current research status and evidence ledger
 
-Updated after the December CRSP pilot. Owner: Khalil Alaei. Independent UCLA research project.
+Updated December 3, 2026. Owner: Khalil Alaei. Independent UCLA research project.
 
-## Current position
+## Completed pilot
 
-**The initial return pilot is complete. The project is now preparing an expanded historical cohort.** The desktop run reports 129 Item 1A filings embedded across six settings, 48 provisional annual stability comparisons, and eight matched CRSP forecasting models. The frozen return comparison contains 11 firms on each of 32 evaluation dates. Trailing-price-peer ridge had the lowest MSE. Its advantage over all six text arms survives every single-date omission. The complete [pilot report](../reports/crsp_return_pilot_results.md) records the numerical tables, sample, method, approvals, limitations and diagnostics.
+The desktop run embedded 129 Item 1A filings across six settings and completed 48 annual stability comparisons. At 192 tokens, BGE and Qwen had mean Spearman similarity-rank agreement of 0.971 and mean top-two peer retention of 74.7%, weighting each year equally. The frozen return pilot scored eight matched ridge models on 352 firm-dates across 11 firms and 32 dates. Trailing-price-peer ridge had the lowest mean MSE and its lead over all six text settings survived each single-date omission. See the [pilot report](../reports/crsp_return_pilot_results.md) for methods, limitations and diagnostics.
 
-The 129-document automated cross-check approved text for the exploratory pilot under its separate scope. The pre-pilot corpus receipt below is preserved as a historical milestone. The local tests, audit commit `29a4056`, and execution log commit `2009716` are researcher-reported desktop evidence. Those newer objects were absent from the remote branch history at documentation time. Licensed inputs and row-level outputs stay local.
+The 129-document automated cross-check qualified the text for the exploratory pilot under its separate audit scope. The pre-pilot corpus receipt below is retained as a historical milestone.
 
-The next executable task retrieves historical CRSP security metadata and candidate dated identity links. Cohort admission, expanded CRSP retrieval and financial scoring remain ahead. See the [expansion runbook](EXPANDED_CRSP_REPLICATION.md).
+## Current position: expanded corpus QA and coverage
+
+The desktop run completed four WRDS metadata exports and verified the SQL and export hashes. The candidate frame contains 7,438 distinct eligible securities from January 2016 to August 2023 and 7,198 candidate issuer CIKs with dated primary links. The provisional 100-issuer shortlist currently ends at rank 107 and retains 21 issuers that exited eligibility before the final formation date. Rank 87 is the remaining unresolved candidate ahead of the cutoff. Its identity is corroborated and its first two formation dates lack a prior original 10-K.
+
+| Revised filing queue | Count |
+| --- | ---: |
+| Verified primary 10-K HTML | 805 |
+| Downloaded in the revised run | 619 |
+| Reused from verified cache | 186 |
+| Item 1A candidates extracted by base parser | 710 |
+| Additional candidates recovered in boundary review | 39 |
+| Total Item 1A candidates | 749 |
+| Issuers with at least one extracted section | 97 |
+| Text exceptions | 56 |
+| Filings still queued | 0 |
+
+Ranks 29, 45 and 72 have no extracted Item 1A section. The covered-bond registrant at rank 57 was excluded after all seven queued filings explicitly omitted Item 1A. For one accession with an unavailable raw header, the SEC filing detail corroborated the acceptance clock. First public dissemination remains unverified and the expanded-study timing proxy awaits approval.
+
+The next desktop task is to audit the extracted text against the verified source HTML, measure how filing and timing gaps affect usable firm-dates, and benchmark resumable embedding throughput on a representative batch. Use the [expansion runbook](EXPANDED_CRSP_REPLICATION.md). The shortlist and text counts precede expanded corpus qualification. Expanded outcomes remain sealed.
+
+These counts, the matching frozen pilot checksum, and **182 passing tests** are from desktop commit `47d26e7` and its local execution report. GitHub's documentation records the results while the newer implementation commits and underlying licensed evidence remain on the desktop. See [local synchronization](SYNC_LOCAL_PROGRESS.md).
 
 ## December 1 integration baseline
 
@@ -52,7 +72,7 @@ The three risk windows contain only 63 evaluation dates. None of the primary cal
 - Latest audit: 143 automated-check passes; 12 XOM mapping exclusions and two unresolved JNJ exhibit exclusions; **129 in-scope candidates**.
 - Six filings have scoped human-author review: JPM 2015 plus CVX, TGT, DE, WMT and BAC 2015. The five-filing statement was recorded verbatim; do not infer unreported checks.
 - The other 123 in-scope candidates are automated-only. AI-assisted inspection of 52 samples is distinct from human review; overlapping queues are not additive counts.
-- **Zero currently qualified historical text inclusions and zero financial admissions** in the latest reported QA receipt. Sampling criteria remain incomplete.
+- The November sampling QA receipt recorded **zero qualified historical text inclusions and zero financial admissions**. The later automated qualification applied to the exploratory return pilot only.
 - A sampling-based QA policy now documents every-candidate checks, targeted exceptions, scoped samples, quarantine/recheck and accurate review labels. The local policy selected 11 further reviews under issuer/year/method coverage criteria; this is a policy-derived requirement, not a universal scientific minimum or faculty endorsement.
 
 ### WRDS / CRSP
@@ -102,7 +122,7 @@ Published evidence: [WRDS retrieval](../reports/wrds_retrieval_2026-11-19.md), [
 
 ## Open decisions for the expanded study
 
-1. Validate the retrieved historical security frame, CIK mappings and historical industry provenance. Apply feasibility-based inclusion and document all exclusions, including unresolved successor and exhibit cases.
+1. Close the remaining cohort entry and filing-coverage cases and document industry provenance. Record formation-date coverage, exclusions, and any unresolved successor and exhibit cases.
 2. Record expanded corpus QA coverage and the availability proxy and lag under the updated scope. Timestamp agreement supports the proxy without establishing public dissemination.
 3. Freeze horizon, controls, chronology, eligible dates, dependence-aware uncertainty and multiplicity before scoring. The completed CRSP pilot dates are now inspected for the pilot firms.
 4. Implement comparable volatility and covariance experiments after returns. Ownership and authorship arrangements remain to be documented if unresolved.
